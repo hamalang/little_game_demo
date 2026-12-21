@@ -1,0 +1,33 @@
+{
+  "region": "United States",
+  "snapshotDate": "2026-12-21",
+  "markets": [
+    {
+      "id": "ios",
+      "name": "Apple App Store",
+      "snapshotDate": "2026-12-21",
+      "chartName": "Top Free Games",
+      "chartUrl": "https://apps.apple.com/us/charts/iphone/top-free-games/6014",
+      "feedUrl": "https://itunes.apple.com/us/rss/topfreeapplications/limit=100/genre=6014/json",
+      "methodology": "Record original chart positions from Apple's US Top Free Games feed and retain the first 20 games whose primary experience is casual. The chart is broader than the casual genre; excluded non-casual chart entries are logged in the methodology report."
+    },
+    {
+      "id": "google",
+      "name": "Google Play",
+      "snapshotDate": "2026-12-20",
+      "chartName": "Top Free Casual",
+      "chartUrl": "https://www.appbrain.com/stats/google-play-rankings/top_free/casual/us",
+      "officialCategoryUrl": "https://play.google.com/store/apps/category/GAME_CASUAL",
+      "methodology": "Use AppBrain's daily US Top Free Casual ranking because Google Play's public category page does not expose numbered chart positions. AppBrain reports that its ranking refreshes from Google Play daily. Preserve its published order and capture date."
+    },
+    {
+      "id": "steam",
+      "name": "Steam",
+      "snapshotDate": "2026-12-21",
+      "chartName": "Most Played Casual-tagged games, screened",
+      "chartUrl": "https://steamdb.info/charts/?tagid=597",
+      "officialPlayersApi": "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/",
+      "methodology": "Use SteamDB's Casual-tagged concurrent-player order as a discovery chart, preserve each source position, then exclude clear AAA and games whose primary loop is a competitive shooter, survival MMO, or social platform. The Steam Casual tag is community-applied and broad; every inclusion is screened manually."
+    }
+  ]
+}
