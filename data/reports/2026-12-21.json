@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T18:03:41Z",
+  "generatedAt": "2026-12-21T18:25:55Z",
   "title": "休闲游戏每日榜单观察",
   "summary": "本期跟踪固定研究队列中的 60 款游戏：App Store 与 Google Play 按各自公开榜单顺序回查样本，Steam 按该固定样本的实时在线人数排序。 Apple 当前榜单返回 99 条记录，Google Play 返回 100 条记录；Steam 当前在线人数成功读取 20 / 20 款。 当前深度分析覆盖 ios 20/20、google 20/20、steam 20/20 款；每日排名监控独立使用完整 60 款固定队列。",
   "signals": [
@@ -14,7 +14,7 @@
     },
     {
       "label": "STEAM",
-      "text": "跟踪的 Steam 休闲样本共有 20 款返回在线人数；当前领先为 Bongo Cat（191,412 人）。"
+      "text": "跟踪的 Steam 休闲样本共有 20 款返回在线人数；当前领先为 Bongo Cat（190,098 人）。"
     },
     {
       "label": "CROSS MARKET",
@@ -475,7 +475,7 @@
       "sourceRank": 1,
       "currentRank": 1,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 191412,
+      "currentPlayers": 190098,
       "previousRank": null,
       "movement": null
     },
@@ -486,7 +486,7 @@
       "sourceRank": 3,
       "currentRank": 2,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 59231,
+      "currentPlayers": 58467,
       "previousRank": null,
       "movement": null
     },
@@ -497,7 +497,7 @@
       "sourceRank": 6,
       "currentRank": 4,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 45707,
+      "currentPlayers": 43911,
       "previousRank": null,
       "movement": null
     },
@@ -508,7 +508,7 @@
       "sourceRank": 7,
       "currentRank": 5,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 38303,
+      "currentPlayers": 38992,
       "previousRank": null,
       "movement": null
     },
@@ -519,7 +519,7 @@
       "sourceRank": 8,
       "currentRank": 3,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 55272,
+      "currentPlayers": 55838,
       "previousRank": null,
       "movement": null
     },
@@ -530,7 +530,7 @@
       "sourceRank": 10,
       "currentRank": 6,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 23376,
+      "currentPlayers": 23492,
       "previousRank": null,
       "movement": null
     },
@@ -541,7 +541,7 @@
       "sourceRank": 15,
       "currentRank": 7,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 12647,
+      "currentPlayers": 12858,
       "previousRank": null,
       "movement": null
     },
@@ -552,7 +552,7 @@
       "sourceRank": 20,
       "currentRank": 10,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 9335,
+      "currentPlayers": 9324,
       "previousRank": null,
       "movement": null
     },
@@ -563,7 +563,7 @@
       "sourceRank": 23,
       "currentRank": 8,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 10160,
+      "currentPlayers": 10389,
       "previousRank": null,
       "movement": null
     },
@@ -574,7 +574,7 @@
       "sourceRank": 25,
       "currentRank": 12,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 8441,
+      "currentPlayers": 8296,
       "previousRank": null,
       "movement": null
     },
@@ -585,7 +585,7 @@
       "sourceRank": 26,
       "currentRank": 9,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 9408,
+      "currentPlayers": 9396,
       "previousRank": null,
       "movement": null
     },
@@ -596,7 +596,7 @@
       "sourceRank": 29,
       "currentRank": 11,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 9296,
+      "currentPlayers": 9316,
       "previousRank": null,
       "movement": null
     },
@@ -605,9 +605,9 @@
       "title": "Abyssal Lapidary",
       "market": "steam",
       "sourceRank": 30,
-      "currentRank": 13,
+      "currentRank": 14,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 7195,
+      "currentPlayers": 7158,
       "previousRank": null,
       "movement": null
     },
@@ -616,9 +616,9 @@
       "title": "Balatro",
       "market": "steam",
       "sourceRank": 31,
-      "currentRank": 14,
+      "currentRank": 13,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 7126,
+      "currentPlayers": 7205,
       "previousRank": null,
       "movement": null
     },
@@ -629,7 +629,7 @@
       "sourceRank": 33,
       "currentRank": 17,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 6300,
+      "currentPlayers": 6268,
       "previousRank": null,
       "movement": null
     },
@@ -640,7 +640,7 @@
       "sourceRank": 41,
       "currentRank": 18,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 6048,
+      "currentPlayers": 6207,
       "previousRank": null,
       "movement": null
     },
@@ -651,7 +651,7 @@
       "sourceRank": 46,
       "currentRank": 19,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 4338,
+      "currentPlayers": 4669,
       "previousRank": null,
       "movement": null
     },
@@ -662,7 +662,7 @@
       "sourceRank": 49,
       "currentRank": 15,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 6774,
+      "currentPlayers": 6718,
       "previousRank": null,
       "movement": null
     },
@@ -673,7 +673,7 @@
       "sourceRank": 51,
       "currentRank": 16,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 6345,
+      "currentPlayers": 6325,
       "previousRank": null,
       "movement": null
     },
@@ -684,7 +684,7 @@
       "sourceRank": 53,
       "currentRank": 20,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 3543,
+      "currentPlayers": 3159,
       "previousRank": null,
       "movement": null
     }
