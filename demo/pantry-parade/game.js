@@ -1,0 +1,5 @@
+const foods=['🍅','🍅','🍅','🥖','🥖','🥖','🧀','🧀','🧀','🍇','🍇','🍇'];
+let items=[],chosen=[],score=0,moves=0;const $=s=>document.querySelector(s);const root=$('#items');
+function draw(){root.replaceChildren();items.forEach((food,i)=>{const b=document.createElement('button');b.className='item';b.textContent=food;b.dataset.picked=chosen.includes(i);b.onclick=()=>pick(i);root.append(b)});$('#score').textContent=score;$('#moves').textContent=moves}
+function pick(i){if(chosen.includes(i))return;chosen.push(i);draw();if(chosen.length<3)return;moves++;const same=chosen.every(n=>items[n]===items[chosen[0]]);if(same){items=items.filter((_,i)=>!chosen.includes(i));score++;$('#notice').textContent=items.length?'配对成功，寻找下一组三连。':'传送带清空！再摆一轮挑战更高连组。'}else $('#notice').textContent='这三件不是同类，重新观察颜色和形状。';chosen=[];draw()}
+function start(){items=[...foods].sort(()=>Math.random()-.5);chosen=[];score=0;moves=0;$('#notice').textContent='每次选三件相同食材，错误选择会清空当前组合。';draw()}$('#restart').onclick=start;start();

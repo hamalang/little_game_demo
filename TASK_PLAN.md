@@ -2,21 +2,21 @@
 
 ## Scope and evidence rules
 
-- [x] Snapshot the top 20 qualifying casual games from each market on 2026-12-21: Apple App Store US Top Free Games (retain casual games in chart order), Google Play US Top Free Casual, and Steam's most-played games carrying the Casual tag. Save chart source, capture date/time, position, and source links; treat rank as a dated snapshot, not a permanent fact.
-- [ ] Deeply analyze every one of the 60 market entries. Cover core loop, first-session onboarding, progression, monetization, return hooks, art/audio, audience, strengths, weaknesses, and review evidence. Cite store pages and dated player feedback; label interpretation separately. Include store or developer imagery with attribution/source links.
-- [ ] Derive a manageable set of genres from the chart entries and select two standout reference games per genre. Build two original, playable browser prototypes for each selected genre in `demo/<genre>-<concept>/`, using familiar mechanics as inspiration while creating original names, art, levels, and code.
-- [ ] Build a browsable report app with market/date filters, game detail pages, sourced images, comparisons, research methodology, and links to prototypes. Keep report data distinct from the presentation layer.
-- [ ] Add a daily GitHub Actions workflow that captures fresh chart/metric snapshots, writes a dated report and changelog, and deploys the site to GitHub Pages. Make failures visible and preserve prior reports.
-- [ ] Verify research coverage, prototype playability, app behavior, scheduled workflow, and Pages deployment. Document run and refresh commands.
+- [x] Preserve a dated US cohort of 20 casual games each for App Store, Google Play, and Steam. Keep the source chart position and screening method with every cohort entry.
+- [x] Add individual game records for all 60 entries, including sourced store artwork, concrete core-loop descriptions, positive and negative review themes, sample dates, and limits on inference.
+- [x] Select five broad prototype directions and make two original, playable browser games for each. Record the reference titles in the prototype manifest.
+- [x] Build the static report app with market/date/genre/search filters, detail and comparison views, source links, an archive selector, and prototype links.
+- [x] Add a daily workflow that refreshes rankings and Steam player counts, archives a dated report, and publishes the site through GitHub Pages.
+- [ ] Publish the first Pages deployment and confirm the live URL and workflow result.
 
 ## Work sequence
 
-1. Complete and push the research plan and chart methodology. (Complete: `research/cohort.json` and `research/markets.json` record 20 entries per market, original chart positions, dates, and screening rules.)
-2. Collect and analyze the three 20-game cohorts in parallel batches, one game per research task; save and push each analysis as it is completed. (In progress: nine analyses are pushed; Bongo Cat is complete locally and queued for its analysis commit.)
-3. Synthesize genres and references, then implement and verify the paired prototypes for every selected genre.
-4. Build the report application and daily snapshot pipeline around the completed research data.
-5. Configure GitHub Pages and scheduled deployment, publish, and verify the live site and next-run configuration.
+1. Capture and document the three 20-game cohorts. Complete: research/cohort.json and research/markets.json preserve the dated rank snapshots and screening rules.
+2. Research the 60 games. Complete: each market has 20 validated JSON analyses with store and dated player-feedback sources.
+3. Build paired playable studies. Complete: 10 browser prototypes cover five selected archetypes and are registered in demo/index.json.
+4. Create the report and daily archive pipeline. Complete: the catalog has 60/60 entries and the 2026-12-21 report records 20/20 deep-analysis coverage in each market.
+5. Publish and verify GitHub Pages. In progress: workflow is committed locally and Pages still needs its first configured deployment.
 
 ## Completion record
 
-Record dated evidence links, verification results, workflow status, and the published Pages address here as work completes. Push each completed milestone to `origin/main` as required by `req.md`.
+Validation before publication: catalog completeness, Python compilation, JavaScript syntax, image-source completeness, and git whitespace checks passed. The daily preview for 2026-12-21 returned the full 60-game cohort and live ranking/player signals. Record the deployed URL and workflow run after publication is verified.

@@ -1,0 +1,133 @@
+{
+  "id": "steam-crab-game",
+  "market": "steam",
+  "rank": 7,
+  "rankContext": "固定美国休闲游戏研究队列原始位置 #7；快照日期 2026-12-21。",
+  "snapshotDate": "2026-12-21",
+  "title": "Crab Game",
+  "developer": "Dani",
+  "storeUrl": "https://store.steampowered.com/app/1782210/",
+  "genre": "多人派对竞技",
+  "subgenre": "与多人在儿童游戏改编的淘汰赛中争夺胜利",
+  "summary": "《Crab Game》是多人派对竞技。参加随机小游戏并在移动、躲避、跳跃等挑战中淘汰对手。 榜单队列第 7 位（快照 2026-12-21）。",
+  "rating": "Very Positive",
+  "ratingCount": "82,810 条 Steam 评价（76008 正面 / 6802 负面）",
+  "analysis": {
+    "coreLoop": "参加随机小游戏并在移动、躲避、跳跃等挑战中淘汰对手。",
+    "onboarding": "官方商店页可确认的起始动作是：参加随机小游戏并在移动、躲避、跳跃等挑战中淘汰对手。 商店描述先说明人数/胜负或合作目标。设计判断：把角色目标、讨论规则和开局动作压缩在首局，才能避免新玩家被社交流程劝退。",
+    "progression": "设计推断：一局应快速解释角色目标，压缩等待并尽快进入讨论/表演；在线稳定性和好友连接是体验组成部分。 当前证据中，好友同玩和近距离语音带来滑稽社交时刻。",
+    "monetization": "Steam 商店将 Crab Game 列为免费游玩，未标记应用内购买或广告。商业循环主要依赖在线小游戏和好友语音带来的重复组局；近期评价更关注玩法是否有趣和好友房体验，样本不足以确认其他付费点。",
+    "retention": "可见回访理由来自参加随机小游戏并在移动、躲避、跳跃等挑战中淘汰对手。 玩家近期正面评价提到：好友同玩和近距离语音带来滑稽社交时刻。。 这是基于商店信息和有限评价样本的设计判断，不代表所有玩家的动机。",
+    "presentation": "官方商店图文把主要视觉焦点放在多人派对竞技的操作结果上；本作的辨识度由“参加随机小游戏并在移动、躲避、跳跃等挑战中淘汰对手。”这一明确画面目标支撑。静态截图能证明主题与界面层级，不能证明动画手感、音效质量或帧率。",
+    "audience": "喜欢和朋友一起讨论、表演或淘汰对手的玩家；依赖在线连接，单人玩家的内容可能有限。",
+    "strengths": [
+      "好友同玩和近距离语音带来滑稽社交时刻。",
+      "免费且短局的竞技组合降低入场门槛。"
+    ],
+    "risks": [
+      "短样本中负面评价多为“无聊/粗糙”，缺少具体稳定主题。",
+      "玩法依赖在线人数和好友组队。"
+    ],
+    "evidenceBasis": "玩法描述来自官方商店页及公开截图；玩家反馈来自下列注明日期的近期评价样本。首局流程与长期留存机制未能由静态商店信息完全验证，相关判断按设计推断理解。"
+  },
+  "feedback": {
+    "summary": "截至 2026-12-21，Steam 评价服务记录 82,810 条总体评价（Very Positive）；同时读取最近 20 条英文评价，并分别查看最多 4 条正面/负面近期样本。小样本和英文筛选不代表全部玩家。正面主题：好友同玩和近距离语音带来滑稽社交时刻。；免费且短局的竞技组合降低入场门槛。；负面主题：短样本中负面评价多为“无聊/粗糙”，缺少具体稳定主题。；玩法依赖在线人数和好友组队。",
+    "positiveThemes": [
+      "好友同玩和近距离语音带来滑稽社交时刻。",
+      "免费且短局的竞技组合降低入场门槛。"
+    ],
+    "negativeThemes": [
+      "短样本中负面评价多为“无聊/粗糙”，缺少具体稳定主题。",
+      "玩法依赖在线人数和好友组队。"
+    ],
+    "sample": {
+      "capturedAt": "2026-12-21",
+      "sampleSize": 20,
+      "method": "Steam 评价服务记录 82,810 条总体评价（Very Positive）；同时读取最近 20 条英文评价，并分别查看最多 4 条正面/负面近期样本。小样本和英文筛选不代表全部玩家。"
+    },
+    "sources": [
+      {
+        "label": "Steam Community 近期评价",
+        "url": "https://steamcommunity.com/app/1782210/reviews/?filterLanguage=english&browsefilter=mostrecent",
+        "date": "2026-12-21 抽样",
+        "accessedAt": "2026-12-21",
+        "supports": "最近英文玩家评价；正负面样本用于发现主题，不代表总体比例。"
+      },
+      {
+        "label": "Steam 用户评价 API 文档",
+        "url": "https://partner.steamgames.com/doc/webapi/IUserReviewsService",
+        "date": "2026-12-21",
+        "accessedAt": "2026-12-21",
+        "supports": "评价总数、正负面合计及近期样本的官方接口说明。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "市场榜单来源",
+      "url": "https://steamdb.info/charts/?tagid=597",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "固定研究队列中的原始位置 #7。"
+    },
+    {
+      "label": "官方商店产品页",
+      "url": "https://store.steampowered.com/app/1782210/",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "产品名称、开发者、商店描述、分类和公开素材入口。"
+    },
+    {
+      "label": "玩家评价入口",
+      "url": "https://steamcommunity.com/app/1782210/reviews/?filterLanguage=english&browsefilter=mostrecent",
+      "date": "2026-12-21 页面抽样",
+      "accessedAt": "2026-12-21",
+      "supports": "读取 Steam Community 近期页面的 10 条可见评价（Recommended 9 / Not Recommended 1）；页面只显示月日，主题按文本归纳。"
+    }
+  ],
+  "artwork": {
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782210/header.jpg?t=1638221608",
+    "sourceUrl": "https://store.steampowered.com/app/1782210/",
+    "credit": "Dani / Steam Store",
+    "alt": "Crab Game Steam 商店图"
+  },
+  "images": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782210/ss_335391df766a29348223d1093551a52c0695b06c.1920x1080.jpg?t=1638221608",
+      "sourceUrl": "https://store.steampowered.com/app/1782210/",
+      "credit": "Dani / Steam Store",
+      "caption": "Crab Game 的 Steam 游戏画面 1"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782210/ss_fef8f54f0447e49d62564ca8f1cbfdb73801d2f2.1920x1080.jpg?t=1638221608",
+      "sourceUrl": "https://store.steampowered.com/app/1782210/",
+      "credit": "Dani / Steam Store",
+      "caption": "Crab Game 的 Steam 游戏画面 2"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782210/ss_68030009c572cb7a4f6824e18fcc56d9becb5b28.1920x1080.jpg?t=1638221608",
+      "sourceUrl": "https://store.steampowered.com/app/1782210/",
+      "credit": "Dani / Steam Store",
+      "caption": "Crab Game 的 Steam 游戏画面 3"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782210/ss_6fd12552e2216d1d02f9f82b97fb3c3f65106e81.1920x1080.jpg?t=1638221608",
+      "sourceUrl": "https://store.steampowered.com/app/1782210/",
+      "credit": "Dani / Steam Store",
+      "caption": "Crab Game 的 Steam 游戏画面 4"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782210/ss_fe41849b5606af46fb2748780860588af800955f.1920x1080.jpg?t=1638221608",
+      "sourceUrl": "https://store.steampowered.com/app/1782210/",
+      "credit": "Dani / Steam Store",
+      "caption": "Crab Game 的 Steam 游戏画面 5"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1782210/ss_eeccaa822648c450ad432637c2ec1b4ae4052e67.1920x1080.jpg?t=1638221608",
+      "sourceUrl": "https://store.steampowered.com/app/1782210/",
+      "credit": "Dani / Steam Store",
+      "caption": "Crab Game 的 Steam 游戏画面 6"
+    }
+  ],
+  "ratingSnapshotDate": "2026-12-21"
+}

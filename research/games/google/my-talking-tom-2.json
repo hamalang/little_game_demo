@@ -1,0 +1,133 @@
+{
+  "id": "google-my-talking-tom-2",
+  "market": "google",
+  "rank": 19,
+  "rankContext": "固定美国休闲游戏研究队列原始位置 #19；快照日期 2026-12-20。",
+  "snapshotDate": "2026-12-20",
+  "title": "My Talking Tom 2: Pet Game",
+  "developer": "Outfit7 Limited",
+  "storeUrl": "https://play.google.com/store/apps/details?id=com.outfit7.mytalkingtom2",
+  "genre": "虚拟宠物",
+  "subgenre": "喂养、照料、换装并与会复述声音的 Tom 互动",
+  "summary": "《My Talking Tom 2: Pet Game》是虚拟宠物。满足 Tom 的吃饭、休息和卫生需求，穿搭并切换小游戏/探索活动。 榜单队列第 19 位（快照 2026-12-20）。",
+  "rating": "4.2/5",
+  "ratingCount": "6.76M 条 Google Play 评分",
+  "analysis": {
+    "coreLoop": "满足 Tom 的吃饭、休息和卫生需求，穿搭并切换小游戏/探索活动。",
+    "onboarding": "官方商店页可确认的起始动作是：满足 Tom 的吃饭、休息和卫生需求，穿搭并切换小游戏/探索活动。 商店描述先给玩家一个具体身份和可执行订单/生产动作。设计判断：从一次收获、维修或服务开始，比先展示复杂菜单更容易建立因果关系。",
+    "progression": "设计推断：内容应沿着“完成当前订单/照料—获得资源—解锁新区域或项目”形成可见进度，同时保留玩家自己的安排空间。 当前证据中，家长和孩子喜欢多样互动与宠物反应。",
+    "monetization": "近期玩家评价直接提及广告压力：评论批评随机广告、付费解锁和衣物价格。 这类摩擦会影响玩家是否愿意继续尝试；实际展示频次可能因地区、版本和是否购买而异。",
+    "retention": "可见回访理由来自满足 Tom 的吃饭、休息和卫生需求，穿搭并切换小游戏/探索活动。 玩家近期正面评价提到：家长和孩子喜欢多样互动与宠物反应。。 这是基于商店信息和有限评价样本的设计判断，不代表所有玩家的动机。",
+    "presentation": "官方商店图文把主要视觉焦点放在虚拟宠物的操作结果上；本作的辨识度由“满足 Tom 的吃饭、休息和卫生需求，穿搭并切换小游戏/探索活动。”这一明确画面目标支撑。静态截图能证明主题与界面层级，不能证明动画手感、音效质量或帧率。",
+    "audience": "喜欢慢节奏经营、收集和可见空间变化的玩家；只想快速通关或不愿等待生产进度的人可能感到拖沓。",
+    "strengths": [
+      "家长和孩子喜欢多样互动与宠物反应。",
+      "玩家肯定更新后更直观的成长方式。"
+    ],
+    "risks": [
+      "评论批评随机广告、付费解锁和衣物价格。",
+      "有老玩家不满需求计时/版本改动改变了陪伴感。"
+    ],
+    "evidenceBasis": "玩法描述来自官方商店页及公开截图；玩家反馈来自下列注明日期的评价样本样本。首局流程与长期留存机制未能由静态商店信息完全验证，相关判断按设计推断理解。"
+  },
+  "feedback": {
+    "summary": "截至 2026-12-21，Google Play 页面返回的 20 条页面展示的公开评价中，按 4–5 星与 1–2 星各抽取最多 3 条归纳；商家回复未作为玩家评价。样本非随机抽样。正面主题：家长和孩子喜欢多样互动与宠物反应。；玩家肯定更新后更直观的成长方式。；负面主题：评论批评随机广告、付费解锁和衣物价格。；有老玩家不满需求计时/版本改动改变了陪伴感。",
+    "positiveThemes": [
+      "家长和孩子喜欢多样互动与宠物反应。",
+      "玩家肯定更新后更直观的成长方式。"
+    ],
+    "negativeThemes": [
+      "评论批评随机广告、付费解锁和衣物价格。",
+      "有老玩家不满需求计时/版本改动改变了陪伴感。"
+    ],
+    "sample": {
+      "capturedAt": "2026-12-21",
+      "sampleSize": 20,
+      "method": "Google Play 页面返回的 20 条页面展示的公开评价中，按 4–5 星与 1–2 星各抽取最多 3 条归纳；商家回复未作为玩家评价。样本非随机抽样。"
+    },
+    "sources": [
+      {
+        "label": "Google Play 可见评价",
+        "url": "https://play.google.com/store/apps/details?id=com.outfit7.mytalkingtom2&showAllReviews=true&hl=en_US",
+        "date": "2026-12-21 抽样",
+        "accessedAt": "2026-12-21",
+        "supports": "页面中近期玩家文字评价及其星级；总结主题，不逐字引用。"
+      },
+      {
+        "label": "Google Play 官方商店页",
+        "url": "https://play.google.com/store/apps/details?id=com.outfit7.mytalkingtom2",
+        "date": "2026-12-21",
+        "accessedAt": "2026-12-21",
+        "supports": "游戏名称、开发者、玩法简介、当前公开评分和商店截图。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "市场榜单来源",
+      "url": "https://www.appbrain.com/stats/google-play-rankings/top_free/casual/us",
+      "date": "2026-12-20",
+      "accessedAt": "2026-12-20",
+      "supports": "固定研究队列中的原始位置 #19。"
+    },
+    {
+      "label": "官方商店产品页",
+      "url": "https://play.google.com/store/apps/details?id=com.outfit7.mytalkingtom2",
+      "date": "2026-12-20",
+      "accessedAt": "2026-12-20",
+      "supports": "产品名称、开发者、商店描述、分类和公开素材入口。"
+    },
+    {
+      "label": "玩家评价入口",
+      "url": "https://play.google.com/store/apps/details?id=com.outfit7.mytalkingtom2&showAllReviews=true",
+      "date": "2026-12-20 页面可见内容",
+      "accessedAt": "2026-12-20",
+      "supports": "评价样本主题的可追溯入口；归纳结果已标注为反馈而非普遍性统计。"
+    }
+  ],
+  "artwork": {
+    "url": "https://play-lh.googleusercontent.com/pcsb/AEecphYGvWH3XMCATNb5eJB3V1sQUu6s0E8Gixifbi-T9h6wMzumpPiLykBu5m52gzMjM9qckVMdbHhHYCW0WNFv6ypfRE2wLQii=s0-br30",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=com.outfit7.mytalkingtom2",
+    "credit": "Outfit7 Limited / Google Play",
+    "alt": "My Talking Tom 2: Pet Game 商店图标"
+  },
+  "images": [
+    {
+      "url": "https://play-lh.googleusercontent.com/yA-wuJ4R_rpGxHiytHne4T09IZITesfrWGaWQwVCuBlBWHk5MOImrE1wSiko26wLuWg1iqzpDdNh-Lt7ZjFuUg=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.outfit7.mytalkingtom2",
+      "credit": "Outfit7 Limited / Google Play",
+      "caption": "My Talking Tom 2: Pet Game 的 Google Play 商店展示画面 1"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/pcsb/AEecphbX5e4W9jx1_FjymRRI3F4FQQcdToS-zSp5YQhTCP__PSLCRq5GKFCmY7Szn1aG63NMqzbIcT8o3d2CB1oGrYEamHIDqbiK=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.outfit7.mytalkingtom2",
+      "credit": "Outfit7 Limited / Google Play",
+      "caption": "My Talking Tom 2: Pet Game 的 Google Play 商店展示画面 2"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/pcsb/AEecphbPvgApTYRtGQEr67BZC72m2kyRpw_BQfrvVy8O781IQsEJWFopB3DVL4pxzTH5hnlwn-htAn6h7-TBmw1d2H0K1UdKCQ=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.outfit7.mytalkingtom2",
+      "credit": "Outfit7 Limited / Google Play",
+      "caption": "My Talking Tom 2: Pet Game 的 Google Play 商店展示画面 3"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/pcsb/AEecphbJqHn1P_jjzNDYYJU-0zt2BMHMFsoztRJrdFJ1ZMcyKp4lineu6I4nlnSEVC1TEoIkD5gRPCR7grIAwXIWejw7KBIcb0s=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.outfit7.mytalkingtom2",
+      "credit": "Outfit7 Limited / Google Play",
+      "caption": "My Talking Tom 2: Pet Game 的 Google Play 商店展示画面 4"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/pcsb/AEecphb2HVp3LFbx3YZwKgv8hdOXNS1crJDjiv5waknTIwJjRXXJZS9GV7D3W3MsxAwfv9J92XGvnVy5Z9WJzdf88Ov-u0m1kxs=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.outfit7.mytalkingtom2",
+      "credit": "Outfit7 Limited / Google Play",
+      "caption": "My Talking Tom 2: Pet Game 的 Google Play 商店展示画面 5"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/pcsb/AEecpha2jJrvGkZlgWFWNciDu9_5FQ0P6GJVNGJiLiqxM9a4N2zEgd4DFZPskB6BIl_6yrwzO0ihzqRlQPdo4BJneg-26KKR-Q=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.outfit7.mytalkingtom2",
+      "credit": "Outfit7 Limited / Google Play",
+      "caption": "My Talking Tom 2: Pet Game 的 Google Play 商店展示画面 6"
+    }
+  ],
+  "ratingSnapshotDate": "2026-12-21"
+}

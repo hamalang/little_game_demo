@@ -1,0 +1,4 @@
+let coins=0,level=1,rooms=[0,0,0,0];const $=s=>document.querySelector(s);const root=$('#rooms');
+function draw(){root.replaceChildren();rooms.forEach((v,i)=>{const b=document.createElement('button');b.className='item';b.textContent=v?'💡':'🧱';b.title=v?'已修复':'需要 '+(10+i*5)+' 灯油';b.onclick=()=>repair(i);root.append(b)});$('#coins').textContent=coins;$('#level').textContent=level}
+function repair(i){const cost=10+i*5;if(rooms[i]){coins+=level;level++;$('#notice').textContent='灯光稳定了，升级带来更快的收入。';draw();return}if(coins<cost){$('#notice').textContent='还差 '+(cost-coins)+' 灯油。';return}coins-=cost;rooms[i]=1;$('#notice').textContent='房间修复完成，点击灯泡收取灯油。';draw()}
+$('#collect').onclick=()=>{coins+=level;$('#notice').textContent='从灯塔收集了 '+level+' 灯油。';draw()};draw();

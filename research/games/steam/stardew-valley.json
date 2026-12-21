@@ -1,0 +1,133 @@
+{
+  "id": "steam-stardew-valley",
+  "market": "steam",
+  "rank": 6,
+  "rankContext": "固定美国休闲游戏研究队列原始位置 #6；快照日期 2026-12-21。",
+  "snapshotDate": "2026-12-21",
+  "title": "Stardew Valley",
+  "developer": "ConcernedApe",
+  "storeUrl": "https://store.steampowered.com/app/413150/",
+  "genre": "农场生活模拟",
+  "subgenre": "种植、采集、社交、探索并经营继承来的农场",
+  "summary": "《Stardew Valley》是农场生活模拟。在日历与体力约束下安排种植、采矿、钓鱼、社区关系和农场升级。 榜单队列第 6 位（快照 2026-12-21）。",
+  "rating": "Overwhelmingly Positive",
+  "ratingCount": "472,638 条 Steam 评价（467197 正面 / 5441 负面）",
+  "analysis": {
+    "coreLoop": "在日历与体力约束下安排种植、采矿、钓鱼、社区关系和农场升级。",
+    "onboarding": "官方商店页可确认的起始动作是：在日历与体力约束下安排种植、采矿、钓鱼、社区关系和农场升级。 商店描述先给玩家一个具体身份和可执行订单/生产动作。设计判断：从一次收获、维修或服务开始，比先展示复杂菜单更容易建立因果关系。",
+    "progression": "设计推断：内容应沿着“完成当前订单/照料—获得资源—解锁新区域或项目”形成可见进度，同时保留玩家自己的安排空间。 当前证据中，玩家称可按自己的节奏游玩，合作模式和舒适氛围受欢迎。",
+    "monetization": "Steam 商店将本作作为付费游戏发行；商店未标记应用内购买或广告；商业化应按一次性购买后的内容价值衡量。近期玩家反馈另外指出：部分新手觉得目标和教程不够清楚。",
+    "retention": "可见回访理由来自在日历与体力约束下安排种植、采矿、钓鱼、社区关系和农场升级。 玩家近期正面评价提到：玩家称可按自己的节奏游玩，合作模式和舒适氛围受欢迎。。 这是基于商店信息和有限评价样本的设计判断，不代表所有玩家的动机。",
+    "presentation": "官方商店图文把主要视觉焦点放在农场生活模拟的操作结果上；本作的辨识度由“在日历与体力约束下安排种植、采矿、钓鱼、社区关系和农场升级。”这一明确画面目标支撑。静态截图能证明主题与界面层级，不能证明动画手感、音效质量或帧率。",
+    "audience": "喜欢慢节奏经营、收集和可见空间变化的玩家；只想快速通关或不愿等待生产进度的人可能感到拖沓。",
+    "strengths": [
+      "玩家称可按自己的节奏游玩，合作模式和舒适氛围受欢迎。",
+      "内容与模组支持让长期目标丰富。"
+    ],
+    "risks": [
+      "部分新手觉得目标和教程不够清楚。",
+      "日程/体力管理和大量日常任务对只想轻松农耕的人形成压力。"
+    ],
+    "evidenceBasis": "玩法描述来自官方商店页及公开截图；玩家反馈来自下列注明日期的近期评价样本。首局流程与长期留存机制未能由静态商店信息完全验证，相关判断按设计推断理解。"
+  },
+  "feedback": {
+    "summary": "截至 2026-12-21，Steam 评价服务记录 472,638 条总体评价（Overwhelmingly Positive）；同时读取最近 20 条英文评价，并分别查看最多 4 条正面/负面近期样本。小样本和英文筛选不代表全部玩家。正面主题：玩家称可按自己的节奏游玩，合作模式和舒适氛围受欢迎。；内容与模组支持让长期目标丰富。；负面主题：部分新手觉得目标和教程不够清楚。；日程/体力管理和大量日常任务对只想轻松农耕的人形成压力。",
+    "positiveThemes": [
+      "玩家称可按自己的节奏游玩，合作模式和舒适氛围受欢迎。",
+      "内容与模组支持让长期目标丰富。"
+    ],
+    "negativeThemes": [
+      "部分新手觉得目标和教程不够清楚。",
+      "日程/体力管理和大量日常任务对只想轻松农耕的人形成压力。"
+    ],
+    "sample": {
+      "capturedAt": "2026-12-21",
+      "sampleSize": 20,
+      "method": "Steam 评价服务记录 472,638 条总体评价（Overwhelmingly Positive）；同时读取最近 20 条英文评价，并分别查看最多 4 条正面/负面近期样本。小样本和英文筛选不代表全部玩家。"
+    },
+    "sources": [
+      {
+        "label": "Steam Community 近期评价",
+        "url": "https://steamcommunity.com/app/413150/reviews/?filterLanguage=english&browsefilter=mostrecent",
+        "date": "2026-12-21 抽样",
+        "accessedAt": "2026-12-21",
+        "supports": "最近英文玩家评价；正负面样本用于发现主题，不代表总体比例。"
+      },
+      {
+        "label": "Steam 用户评价 API 文档",
+        "url": "https://partner.steamgames.com/doc/webapi/IUserReviewsService",
+        "date": "2026-12-21",
+        "accessedAt": "2026-12-21",
+        "supports": "评价总数、正负面合计及近期样本的官方接口说明。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "市场榜单来源",
+      "url": "https://steamdb.info/charts/?tagid=597",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "固定研究队列中的原始位置 #6。"
+    },
+    {
+      "label": "官方商店产品页",
+      "url": "https://store.steampowered.com/app/413150/",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "产品名称、开发者、商店描述、分类和公开素材入口。"
+    },
+    {
+      "label": "玩家评价入口",
+      "url": "https://steamcommunity.com/app/413150/reviews/?filterLanguage=english&browsefilter=mostrecent",
+      "date": "2026-12-21 页面抽样",
+      "accessedAt": "2026-12-21",
+      "supports": "读取 Steam Community 近期页面的 10 条可见评价（Recommended 10 / Not Recommended 0）；页面只显示月日，主题按文本归纳。"
+    }
+  ],
+  "artwork": {
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
+    "sourceUrl": "https://store.steampowered.com/app/413150/",
+    "credit": "ConcernedApe / Steam Store",
+    "alt": "Stardew Valley Steam 商店图"
+  },
+  "images": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/ss_b887651a93b0525739049eb4194f633de2df75be.1920x1080.jpg?t=1786554168",
+      "sourceUrl": "https://store.steampowered.com/app/413150/",
+      "credit": "ConcernedApe / Steam Store",
+      "caption": "Stardew Valley 的 Steam 游戏画面 1"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/ss_9ac899fe2cda15d48b0549bba77ef8c4a090a71c.1920x1080.jpg?t=1786554168",
+      "sourceUrl": "https://store.steampowered.com/app/413150/",
+      "credit": "ConcernedApe / Steam Store",
+      "caption": "Stardew Valley 的 Steam 游戏画面 2"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/ss_4fa0866709ede3753fdf2745349b528d5e8c4054.1920x1080.jpg?t=1786554168",
+      "sourceUrl": "https://store.steampowered.com/app/413150/",
+      "credit": "ConcernedApe / Steam Store",
+      "caption": "Stardew Valley 的 Steam 游戏画面 3"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/ss_d836f0a5b0447fb6a2bdb0a6ac5f954949d3c41e.1920x1080.jpg?t=1786554168",
+      "sourceUrl": "https://store.steampowered.com/app/413150/",
+      "credit": "ConcernedApe / Steam Store",
+      "caption": "Stardew Valley 的 Steam 游戏画面 4"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/ss_10628b4a811c0a925a1433d4323f78c7017dbbe4.1920x1080.jpg?t=1786554168",
+      "sourceUrl": "https://store.steampowered.com/app/413150/",
+      "credit": "ConcernedApe / Steam Store",
+      "caption": "Stardew Valley 的 Steam 游戏画面 5"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/ss_6422d297347258086b389e3d5d9c0e0c698312e4.1920x1080.jpg?t=1786554168",
+      "sourceUrl": "https://store.steampowered.com/app/413150/",
+      "credit": "ConcernedApe / Steam Store",
+      "caption": "Stardew Valley 的 Steam 游戏画面 6"
+    }
+  ],
+  "ratingSnapshotDate": "2026-12-21"
+}

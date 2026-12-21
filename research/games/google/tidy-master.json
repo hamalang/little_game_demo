@@ -1,0 +1,133 @@
+{
+  "id": "google-tidy-master",
+  "market": "google",
+  "rank": 18,
+  "rankContext": "固定美国休闲游戏研究队列原始位置 #18；快照日期 2026-12-20。",
+  "snapshotDate": "2026-12-20",
+  "title": "Tidy Master Puzzle",
+  "developer": "YOUGUAN NETWORK TECHNOLOGY LIMITED",
+  "storeUrl": "https://play.google.com/store/apps/details?id=com.tidymasterpuzzle1.gp",
+  "genre": "隐藏物分类解谜",
+  "subgenre": "从杂乱场景找物并放入匹配类别箱",
+  "summary": "《Tidy Master Puzzle》是隐藏物分类解谜。从堆叠物件中找出目标，把物件放入类别箱并管理有限空格。 榜单队列第 18 位（快照 2026-12-20）。",
+  "rating": "4.7/5",
+  "ratingCount": "2.73K 条 Google Play 评分",
+  "analysis": {
+    "coreLoop": "从堆叠物件中找出目标，把物件放入类别箱并管理有限空格。",
+    "onboarding": "官方商店页可确认的起始动作是：从堆叠物件中找出目标，把物件放入类别箱并管理有限空格。 商店描述给出“识别目标—安排次序—完成布局”的基本规则。设计判断：首关应先教一个约束，再让玩家亲自完成一次；公开资料没有逐屏教程证据。",
+    "progression": "设计推断：后续关卡应逐步增加类别、遮挡、容量或规则组合；真正的成长来自新决策，而不是单纯堆更多物件。 当前证据中，玩家喜欢清爽画面和可选择广告换奖励的节奏。",
+    "monetization": "近期玩家评价直接提及广告压力：离开关卡后进度重置和广告音效中断其他音频令人不满。 这类摩擦会影响玩家是否愿意继续尝试；实际展示频次可能因地区、版本和是否购买而异。",
+    "retention": "可见回访理由来自从堆叠物件中找出目标，把物件放入类别箱并管理有限空格。 玩家近期正面评价提到：玩家喜欢清爽画面和可选择广告换奖励的节奏。。 这是基于商店信息和有限评价样本的设计判断，不代表所有玩家的动机。",
+    "presentation": "官方商店图文把主要视觉焦点放在隐藏物分类解谜的操作结果上；本作的辨识度由“从堆叠物件中找出目标，把物件放入类别箱并管理有限空格。”这一明确画面目标支撑。静态截图能证明主题与界面层级，不能证明动画手感、音效质量或帧率。",
+    "audience": "喜欢低门槛规则、整理/推理和短局完成感的玩家；不喜欢被误判或被广告打断的人可能不适合。",
+    "strengths": [
+      "玩家喜欢清爽画面和可选择广告换奖励的节奏。",
+      "有用户肯定暂存规则比同类更宽松。"
+    ],
+    "risks": [
+      "物件分类标签有歧义，提示出现太快。",
+      "离开关卡后进度重置和广告音效中断其他音频令人不满。"
+    ],
+    "evidenceBasis": "玩法描述来自官方商店页及公开截图；玩家反馈来自下列注明日期的评价样本样本。首局流程与长期留存机制未能由静态商店信息完全验证，相关判断按设计推断理解。"
+  },
+  "feedback": {
+    "summary": "截至 2026-12-21，Google Play 页面返回的 20 条页面展示的公开评价中，按 4–5 星与 1–2 星各抽取最多 3 条归纳；商家回复未作为玩家评价。样本非随机抽样。正面主题：玩家喜欢清爽画面和可选择广告换奖励的节奏。；有用户肯定暂存规则比同类更宽松。；负面主题：物件分类标签有歧义，提示出现太快。；离开关卡后进度重置和广告音效中断其他音频令人不满。",
+    "positiveThemes": [
+      "玩家喜欢清爽画面和可选择广告换奖励的节奏。",
+      "有用户肯定暂存规则比同类更宽松。"
+    ],
+    "negativeThemes": [
+      "物件分类标签有歧义，提示出现太快。",
+      "离开关卡后进度重置和广告音效中断其他音频令人不满。"
+    ],
+    "sample": {
+      "capturedAt": "2026-12-21",
+      "sampleSize": 20,
+      "method": "Google Play 页面返回的 20 条页面展示的公开评价中，按 4–5 星与 1–2 星各抽取最多 3 条归纳；商家回复未作为玩家评价。样本非随机抽样。"
+    },
+    "sources": [
+      {
+        "label": "Google Play 可见评价",
+        "url": "https://play.google.com/store/apps/details?id=com.tidymasterpuzzle1.gp&showAllReviews=true&hl=en_US",
+        "date": "2026-12-21 抽样",
+        "accessedAt": "2026-12-21",
+        "supports": "页面中近期玩家文字评价及其星级；总结主题，不逐字引用。"
+      },
+      {
+        "label": "Google Play 官方商店页",
+        "url": "https://play.google.com/store/apps/details?id=com.tidymasterpuzzle1.gp",
+        "date": "2026-12-21",
+        "accessedAt": "2026-12-21",
+        "supports": "游戏名称、开发者、玩法简介、当前公开评分和商店截图。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "市场榜单来源",
+      "url": "https://www.appbrain.com/stats/google-play-rankings/top_free/casual/us",
+      "date": "2026-12-20",
+      "accessedAt": "2026-12-20",
+      "supports": "固定研究队列中的原始位置 #18。"
+    },
+    {
+      "label": "官方商店产品页",
+      "url": "https://play.google.com/store/apps/details?id=com.tidymasterpuzzle1.gp",
+      "date": "2026-12-20",
+      "accessedAt": "2026-12-20",
+      "supports": "产品名称、开发者、商店描述、分类和公开素材入口。"
+    },
+    {
+      "label": "玩家评价入口",
+      "url": "https://play.google.com/store/apps/details?id=com.tidymasterpuzzle1.gp&showAllReviews=true",
+      "date": "2026-12-20 页面可见内容",
+      "accessedAt": "2026-12-20",
+      "supports": "评价样本主题的可追溯入口；归纳结果已标注为反馈而非普遍性统计。"
+    }
+  ],
+  "artwork": {
+    "url": "https://play-lh.googleusercontent.com/qAhBtQkpQijD92XbV90eGwVVtQATOEjOGhaKzAW_WYEKgY-lEXIJ0E9tfCxxvvPC0WqzQXQlBfm3ms03voKJCkE=s0-br30",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=com.tidymasterpuzzle1.gp",
+    "credit": "YOUGUAN NETWORK TECHNOLOGY LIMITED / Google Play",
+    "alt": "Tidy Master Puzzle 商店图标"
+  },
+  "images": [
+    {
+      "url": "https://play-lh.googleusercontent.com/pcsb/AEecphbvThWWoRTQU5m1vjv3hag5Xthjj170B49-Cmq6uFJ_uVM0PD9P_IPTpVJsJ18MSE_nAU78CDH6IBKpmIAW-LDuaUwBmPU=w1296-h728",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.tidymasterpuzzle1.gp",
+      "credit": "YOUGUAN NETWORK TECHNOLOGY LIMITED / Google Play",
+      "caption": "Tidy Master Puzzle 的 Google Play 商店展示画面 1"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/pcsb/AEecphZZBa0QXDf-1GH9DxLEvFgbzDrTWmL0bmLDvNYtObq1Xhk7pxgfPVA2Wqg-QCI6j3LrqaMMqGF9HKDV_CA4inI2o8P6umbv=w1296-h728",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.tidymasterpuzzle1.gp",
+      "credit": "YOUGUAN NETWORK TECHNOLOGY LIMITED / Google Play",
+      "caption": "Tidy Master Puzzle 的 Google Play 商店展示画面 2"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/zBq-789Eb8cn-L3zlgE2wsXQvgBkfYY_XQF65e0yyIPP9KjGfHLJzXrRCwzq1F8Go21TpHuN05vPGFEAU8GzGw=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.tidymasterpuzzle1.gp",
+      "credit": "YOUGUAN NETWORK TECHNOLOGY LIMITED / Google Play",
+      "caption": "Tidy Master Puzzle 的 Google Play 商店展示画面 3"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/jz3qUyXrCbVd2-mGNbXKaJk3hdER6JOQ4FTrn_-ShcbUeCcSFJRxZPDkT19h105_VCHewMwuCgToH0kA-FLjog=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.tidymasterpuzzle1.gp",
+      "credit": "YOUGUAN NETWORK TECHNOLOGY LIMITED / Google Play",
+      "caption": "Tidy Master Puzzle 的 Google Play 商店展示画面 4"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/dkZPm1-5E-7X63KOSqVSnIoqWGlEIcEjWfjsnND7Y2Mo8K6G7sfJr6M5wwviDxmZe5jj4dMLYccMnIrrzQGVcg=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.tidymasterpuzzle1.gp",
+      "credit": "YOUGUAN NETWORK TECHNOLOGY LIMITED / Google Play",
+      "caption": "Tidy Master Puzzle 的 Google Play 商店展示画面 5"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/IwsU-dMgzjjrUoa_rmgjeAXtdUOLPLnApfDSQ5lm-LYjtYdY5IN0OAzrSwLn00g9PFt1wPhm9YAaIrb_nX5n=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.tidymasterpuzzle1.gp",
+      "credit": "YOUGUAN NETWORK TECHNOLOGY LIMITED / Google Play",
+      "caption": "Tidy Master Puzzle 的 Google Play 商店展示画面 6"
+    }
+  ],
+  "ratingSnapshotDate": "2026-12-21"
+}

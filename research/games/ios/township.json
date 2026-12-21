@@ -1,0 +1,133 @@
+{
+  "id": "ios-township",
+  "market": "ios",
+  "rank": 13,
+  "rankContext": "固定美国休闲游戏研究队列原始位置 #13；快照日期 2026-12-21。",
+  "snapshotDate": "2026-12-21",
+  "title": "Township",
+  "developer": "Playrix",
+  "storeUrl": "https://apps.apple.com/us/app/township/id638689075",
+  "genre": "农场经营",
+  "subgenre": "种植作物、运营工厂、建设城镇并参加限时活动",
+  "summary": "《Township》是农场经营。把农场生产接到工厂和城镇建设需求上，同时经营空间与活动目标。 榜单队列第 13 位（快照 2026-12-21）。",
+  "rating": "4.7/5",
+  "ratingCount": "2,260,367 条美国 App Store 评分",
+  "analysis": {
+    "coreLoop": "把农场生产接到工厂和城镇建设需求上，同时经营空间与活动目标。",
+    "onboarding": "官方商店页可确认的起始动作是：把农场生产接到工厂和城镇建设需求上，同时经营空间与活动目标。 商店描述先给玩家一个具体身份和可执行订单/生产动作。设计判断：从一次收获、维修或服务开始，比先展示复杂菜单更容易建立因果关系。",
+    "progression": "设计推断：内容应沿着“完成当前订单/照料—获得资源—解锁新区域或项目”形成可见进度，同时保留玩家自己的安排空间。 当前证据中，玩家喜欢逐步扩建城镇和丰富的活动内容。",
+    "monetization": "公开商店页和本次评价样本不足以确认完整广告/内购触发流程。收入设计应围绕把农场生产接到工厂和城镇建设需求上，同时经营空间与活动目标。，并避免在玩家完成目标的关键时刻打断操作。",
+    "retention": "可见回访理由来自把农场生产接到工厂和城镇建设需求上，同时经营空间与活动目标。 玩家近期正面评价提到：玩家喜欢逐步扩建城镇和丰富的活动内容。。 这是基于商店信息和有限评价样本的设计判断，不代表所有玩家的动机。",
+    "presentation": "官方商店图文把主要视觉焦点放在农场经营的操作结果上；本作的辨识度由“把农场生产接到工厂和城镇建设需求上，同时经营空间与活动目标。”这一明确画面目标支撑。静态截图能证明主题与界面层级，不能证明动画手感、音效质量或帧率。",
+    "audience": "喜欢慢节奏经营、收集和可见空间变化的玩家；只想快速通关或不愿等待生产进度的人可能感到拖沓。",
+    "strengths": [
+      "玩家喜欢逐步扩建城镇和丰富的活动内容。",
+      "部分评论称节奏流畅、娱乐性强。"
+    ],
+    "risks": [
+      "近期差评指出更新后卡顿、三消关卡过难或进展受限。",
+      "有玩家不满动物园等长期内容被移除。"
+    ],
+    "evidenceBasis": "玩法描述来自官方商店页及公开截图；玩家反馈来自下列注明日期的近期评价样本。首局流程与长期留存机制未能由静态商店信息完全验证，相关判断按设计推断理解。"
+  },
+  "feedback": {
+    "summary": "截至 2026-12-21，Apple 美国区近期顾客评价 RSS 返回 50 条书面评价；按 4–5 星与 1–2 星各抽取最多 3 条归纳主题。样本按近期/星级选取，非随机抽样。正面主题：玩家喜欢逐步扩建城镇和丰富的活动内容。；部分评论称节奏流畅、娱乐性强。；负面主题：近期差评指出更新后卡顿、三消关卡过难或进展受限。；有玩家不满动物园等长期内容被移除。",
+    "positiveThemes": [
+      "玩家喜欢逐步扩建城镇和丰富的活动内容。",
+      "部分评论称节奏流畅、娱乐性强。"
+    ],
+    "negativeThemes": [
+      "近期差评指出更新后卡顿、三消关卡过难或进展受限。",
+      "有玩家不满动物园等长期内容被移除。"
+    ],
+    "sample": {
+      "capturedAt": "2026-12-21",
+      "sampleSize": 50,
+      "method": "Apple 美国区近期顾客评价 RSS 返回 50 条书面评价；按 4–5 星与 1–2 星各抽取最多 3 条归纳主题。样本按近期/星级选取，非随机抽样。"
+    },
+    "sources": [
+      {
+        "label": "Apple 顾客评价页",
+        "url": "https://apps.apple.com/us/app/township/id638689075?platform=iphone&see-all=reviews",
+        "date": "2026-12-21 抽样",
+        "accessedAt": "2026-12-21",
+        "supports": "美国区近期书面评价；归纳好评与批评主题，不将其视为总体统计。"
+      },
+      {
+        "label": "Apple 顾客评价 RSS",
+        "url": "https://itunes.apple.com/us/rss/customerreviews/id=638689075/sortBy=mostRecent/json",
+        "date": "2026-12-21",
+        "accessedAt": "2026-12-21",
+        "supports": "最多 50 条近期书面评价的抽样入口。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "市场榜单来源",
+      "url": "https://apps.apple.com/us/charts/iphone/top-free-games/6014",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "固定研究队列中的原始位置 #13。"
+    },
+    {
+      "label": "官方商店产品页",
+      "url": "https://apps.apple.com/us/app/township/id638689075",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "产品名称、开发者、商店描述、分类和公开素材入口。"
+    },
+    {
+      "label": "玩家评价入口",
+      "url": "https://apps.apple.com/us/app/township/id638689075?platform=iphone&see-all=reviews",
+      "date": "2026-12-21 页面可见内容",
+      "accessedAt": "2026-12-21",
+      "supports": "近期评价主题的可追溯入口；归纳结果已标注为反馈而非普遍性统计。"
+    }
+  ],
+  "artwork": {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/40/03/c440038e-b48f-6048-442a-703b811ec14b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
+    "sourceUrl": "https://apps.apple.com/us/app/township/id638689075",
+    "credit": "Playrix / Apple App Store",
+    "alt": "Township 商店图标"
+  },
+  "images": [
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/31/0a/24/310a242a-3403-8be3-dbf3-83887dfabe3e/1284x2778_ts_aso_screenshot138_EN_v01_p1_as.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/township/id638689075",
+      "credit": "Playrix / Apple App Store",
+      "caption": "Township 的 App Store 游戏画面 1"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ad/33/0a/ad330a30-c305-9617-459a-2c0d1a609730/1284x2778_ts_aso_screenshot138_EN_v01_p2_as.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/township/id638689075",
+      "credit": "Playrix / Apple App Store",
+      "caption": "Township 的 App Store 游戏画面 2"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ff/e7/d4/ffe7d48b-dba8-7d04-f388-8a5bdfa71f44/1284x2778_ts_aso_screenshot138_EN_v01_p3_as.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/township/id638689075",
+      "credit": "Playrix / Apple App Store",
+      "caption": "Township 的 App Store 游戏画面 3"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/41/0e/2d410e65-7933-c776-3de2-cc4f8127b3b7/1284x2778_ts_aso_screenshot138_EN_v01_p4_as.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/township/id638689075",
+      "credit": "Playrix / Apple App Store",
+      "caption": "Township 的 App Store 游戏画面 4"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/a6/ff/8da6ff4a-fa27-bf13-0960-bc6098b6d21a/1284x2778_ts_aso_screenshot138_EN_v01_p5_as.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/township/id638689075",
+      "credit": "Playrix / Apple App Store",
+      "caption": "Township 的 App Store 游戏画面 5"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/b8/ed/edb8ed26-98c6-d6a7-54e8-19ccd0862b5b/1284x2778_ts_aso_screenshot138_EN_v01_p6_as.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/township/id638689075",
+      "credit": "Playrix / Apple App Store",
+      "caption": "Township 的 App Store 游戏画面 6"
+    }
+  ],
+  "ratingSnapshotDate": "2026-12-21"
+}

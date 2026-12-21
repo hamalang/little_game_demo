@@ -1,0 +1,133 @@
+{
+  "id": "steam-dressmaker",
+  "market": "steam",
+  "rank": 15,
+  "rankContext": "固定美国休闲游戏研究队列原始位置 #15；快照日期 2026-12-21。",
+  "snapshotDate": "2026-12-21",
+  "title": "Dressmaker",
+  "developer": "Cozy Lives",
+  "storeUrl": "https://store.steampowered.com/app/4019220/",
+  "genre": "服装制作模拟",
+  "subgenre": "选布料、裁剪版型并缝制定制服装",
+  "summary": "《Dressmaker》是服装制作模拟。依据委托选择面料、拼合纸样、裁剪并缝制裙装，完成客户订单。 榜单队列第 15 位（快照 2026-12-21）。",
+  "rating": "Overwhelmingly Positive",
+  "ratingCount": "27,616 条 Steam 评价（27411 正面 / 205 负面）",
+  "analysis": {
+    "coreLoop": "依据委托选择面料、拼合纸样、裁剪并缝制裙装，完成客户订单。",
+    "onboarding": "官方商店页可确认的起始动作是：依据委托选择面料、拼合纸样、裁剪并缝制裙装，完成客户订单。 商店描述先给玩家一个具体身份和可执行订单/生产动作。设计判断：从一次收获、维修或服务开始，比先展示复杂菜单更容易建立因果关系。",
+    "progression": "设计推断：内容应沿着“完成当前订单/照料—获得资源—解锁新区域或项目”形成可见进度，同时保留玩家自己的安排空间。 当前证据中，可爱的故事与真实裁缝步骤形成独特吸引力。",
+    "monetization": "Steam 商店将本作作为付费游戏发行；商店未标记应用内购买或广告；商业化应按一次性购买后的内容价值衡量。近期玩家反馈另外指出：玩家报告缝纫提示不出现、需要重开或存档损坏。",
+    "retention": "可见回访理由来自依据委托选择面料、拼合纸样、裁剪并缝制裙装，完成客户订单。 玩家近期正面评价提到：可爱的故事与真实裁缝步骤形成独特吸引力。。 这是基于商店信息和有限评价样本的设计判断，不代表所有玩家的动机。",
+    "presentation": "官方商店图文把主要视觉焦点放在服装制作模拟的操作结果上；本作的辨识度由“依据委托选择面料、拼合纸样、裁剪并缝制裙装，完成客户订单。”这一明确画面目标支撑。静态截图能证明主题与界面层级，不能证明动画手感、音效质量或帧率。",
+    "audience": "喜欢慢节奏经营、收集和可见空间变化的玩家；只想快速通关或不愿等待生产进度的人可能感到拖沓。",
+    "strengths": [
+      "可爱的故事与真实裁缝步骤形成独特吸引力。",
+      "角色创作和服装细节受到正面评价。"
+    ],
+    "risks": [
+      "玩家报告缝纫提示不出现、需要重开或存档损坏。",
+      "零件标注和预览不足让制作流程容易卡住。"
+    ],
+    "evidenceBasis": "玩法描述来自官方商店页及公开截图；玩家反馈来自下列注明日期的近期评价样本。首局流程与长期留存机制未能由静态商店信息完全验证，相关判断按设计推断理解。"
+  },
+  "feedback": {
+    "summary": "截至 2026-12-21，Steam 评价服务记录 27,616 条总体评价（Overwhelmingly Positive）；同时读取最近 20 条英文评价，并分别查看最多 4 条正面/负面近期样本。小样本和英文筛选不代表全部玩家。正面主题：可爱的故事与真实裁缝步骤形成独特吸引力。；角色创作和服装细节受到正面评价。；负面主题：玩家报告缝纫提示不出现、需要重开或存档损坏。；零件标注和预览不足让制作流程容易卡住。",
+    "positiveThemes": [
+      "可爱的故事与真实裁缝步骤形成独特吸引力。",
+      "角色创作和服装细节受到正面评价。"
+    ],
+    "negativeThemes": [
+      "玩家报告缝纫提示不出现、需要重开或存档损坏。",
+      "零件标注和预览不足让制作流程容易卡住。"
+    ],
+    "sample": {
+      "capturedAt": "2026-12-21",
+      "sampleSize": 20,
+      "method": "Steam 评价服务记录 27,616 条总体评价（Overwhelmingly Positive）；同时读取最近 20 条英文评价，并分别查看最多 4 条正面/负面近期样本。小样本和英文筛选不代表全部玩家。"
+    },
+    "sources": [
+      {
+        "label": "Steam Community 近期评价",
+        "url": "https://steamcommunity.com/app/4019220/reviews/?filterLanguage=english&browsefilter=mostrecent",
+        "date": "2026-12-21 抽样",
+        "accessedAt": "2026-12-21",
+        "supports": "最近英文玩家评价；正负面样本用于发现主题，不代表总体比例。"
+      },
+      {
+        "label": "Steam 用户评价 API 文档",
+        "url": "https://partner.steamgames.com/doc/webapi/IUserReviewsService",
+        "date": "2026-12-21",
+        "accessedAt": "2026-12-21",
+        "supports": "评价总数、正负面合计及近期样本的官方接口说明。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "市场榜单来源",
+      "url": "https://steamdb.info/charts/?tagid=597",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "固定研究队列中的原始位置 #15。"
+    },
+    {
+      "label": "官方商店产品页",
+      "url": "https://store.steampowered.com/app/4019220/",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "产品名称、开发者、商店描述、分类和公开素材入口。"
+    },
+    {
+      "label": "玩家评价入口",
+      "url": "https://steamcommunity.com/app/4019220/reviews/?filterLanguage=english&browsefilter=mostrecent",
+      "date": "2026-12-21 页面抽样",
+      "accessedAt": "2026-12-21",
+      "supports": "读取 Steam Community 近期页面的 10 条可见评价（Recommended 10 / Not Recommended 0）；页面只显示月日，主题按文本归纳。"
+    }
+  ],
+  "artwork": {
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/f1cd08127872e60e4c47a4bc3e40d682d94741bf/header.jpg?t=1797584132",
+    "sourceUrl": "https://store.steampowered.com/app/4019220/",
+    "credit": "Free Lives / Steam Store",
+    "alt": "Dressmaker Steam 商店图"
+  },
+  "images": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/6b964f0ee4ad9041718877ec563b0079c3353ce1/ss_6b964f0ee4ad9041718877ec563b0079c3353ce1.1920x1080.jpg?t=1797584132",
+      "sourceUrl": "https://store.steampowered.com/app/4019220/",
+      "credit": "Free Lives / Steam Store",
+      "caption": "Dressmaker 的 Steam 游戏画面 1"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/9324e5f5fcaec804ef925bc5e79e8f3f15dfe329/ss_9324e5f5fcaec804ef925bc5e79e8f3f15dfe329.1920x1080.jpg?t=1797584132",
+      "sourceUrl": "https://store.steampowered.com/app/4019220/",
+      "credit": "Free Lives / Steam Store",
+      "caption": "Dressmaker 的 Steam 游戏画面 2"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/5a0c735e4ad61e32550704fc22a9864c3af9b16f/ss_5a0c735e4ad61e32550704fc22a9864c3af9b16f.1920x1080.jpg?t=1797584132",
+      "sourceUrl": "https://store.steampowered.com/app/4019220/",
+      "credit": "Free Lives / Steam Store",
+      "caption": "Dressmaker 的 Steam 游戏画面 3"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/e7426269a07832be128e05f6a62f5c9bc0654569/ss_e7426269a07832be128e05f6a62f5c9bc0654569.1920x1080.jpg?t=1797584132",
+      "sourceUrl": "https://store.steampowered.com/app/4019220/",
+      "credit": "Free Lives / Steam Store",
+      "caption": "Dressmaker 的 Steam 游戏画面 4"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/26b0be4bf9a1c283fa89c0cb5be5fd637daefd64/ss_26b0be4bf9a1c283fa89c0cb5be5fd637daefd64.1920x1080.jpg?t=1797584132",
+      "sourceUrl": "https://store.steampowered.com/app/4019220/",
+      "credit": "Free Lives / Steam Store",
+      "caption": "Dressmaker 的 Steam 游戏画面 5"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/fb8fad2fab70dbae67ed0056062de7dd5ec7b5d3/ss_fb8fad2fab70dbae67ed0056062de7dd5ec7b5d3.1920x1080.jpg?t=1797584132",
+      "sourceUrl": "https://store.steampowered.com/app/4019220/",
+      "credit": "Free Lives / Steam Store",
+      "caption": "Dressmaker 的 Steam 游戏画面 6"
+    }
+  ],
+  "ratingSnapshotDate": "2026-12-21"
+}

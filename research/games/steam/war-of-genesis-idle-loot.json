@@ -1,0 +1,133 @@
+{
+  "id": "steam-war-of-genesis-idle-loot",
+  "market": "steam",
+  "rank": 33,
+  "rankContext": "固定美国休闲游戏研究队列原始位置 #33；快照日期 2026-12-21。",
+  "snapshotDate": "2026-12-21",
+  "title": "[WoG] War of Genesis: Idle Loot",
+  "developer": "New Normal Soft Inc.",
+  "storeUrl": "https://store.steampowered.com/app/4891320/",
+  "genre": "桌面放置战利品 RPG",
+  "subgenre": "让英雄在桌面角落自动战斗并收集可交易装备",
+  "summary": "《[WoG] War of Genesis: Idle Loot》是桌面放置战利品 RPG。后台刷怪和掉落，回来升级英雄、筛选装备并参与 Steam 市场交易。 榜单队列第 33 位（快照 2026-12-21）。",
+  "rating": "Mostly Positive",
+  "ratingCount": "356 条 Steam 评价（276 正面 / 80 负面）",
+  "analysis": {
+    "coreLoop": "后台刷怪和掉落，回来升级英雄、筛选装备并参与 Steam 市场交易。",
+    "onboarding": "官方商店页可确认的起始动作是：后台刷怪和掉落，回来升级英雄、筛选装备并参与 Steam 市场交易。 商店描述从一次点击/操作和立即可见的产出开始。设计判断：尽快展示第一次升级和自动化转折，是理解放置循环的关键；未公开的教程流程不作事实断言。",
+    "progression": "设计推断：手动点击应尽早转化为自动产出，再用技能/生产分支和重生层提供长线选择；反馈指出过慢收益会削弱循环。 当前证据中，玩家喜欢它作为桌面伴侣自动战斗并带来掉落惊喜。",
+    "monetization": "Steam 商店将本作标为免费游玩；商店同时标记应用内购买，桌面端没有手机插屏广告机制。近期玩家反馈另外指出：差评认为付费加速导致 pay-to-progress。",
+    "retention": "可见回访理由来自后台刷怪和掉落，回来升级英雄、筛选装备并参与 Steam 市场交易。 玩家近期正面评价提到：玩家喜欢它作为桌面伴侣自动战斗并带来掉落惊喜。。 这是基于商店信息和有限评价样本的设计判断，不代表所有玩家的动机。",
+    "presentation": "官方商店图文把主要视觉焦点放在桌面放置战利品 RPG的操作结果上；本作的辨识度由“后台刷怪和掉落，回来升级英雄、筛选装备并参与 Steam 市场交易。”这一明确画面目标支撑。静态截图能证明主题与界面层级，不能证明动画手感、音效质量或帧率。",
+    "audience": "喜欢长期数值成长、离线产出和优化效率的玩家；期待持续手动操作或快速结果的人可能觉得过于空闲。",
+    "strengths": [
+      "玩家喜欢它作为桌面伴侣自动战斗并带来掉落惊喜。",
+      "装备交易给收集增加外部目标。"
+    ],
+    "risks": [
+      "差评认为付费加速导致 pay-to-progress。",
+      "掉落率、进度门槛和皮肤箱受到批评。"
+    ],
+    "evidenceBasis": "玩法描述来自官方商店页及公开截图；玩家反馈来自下列注明日期的近期评价样本。首局流程与长期留存机制未能由静态商店信息完全验证，相关判断按设计推断理解。"
+  },
+  "feedback": {
+    "summary": "截至 2026-12-21，Steam 评价服务记录 356 条总体评价（Mostly Positive）；同时读取最近 20 条英文评价，并分别查看最多 4 条正面/负面近期样本。小样本和英文筛选不代表全部玩家。正面主题：玩家喜欢它作为桌面伴侣自动战斗并带来掉落惊喜。；装备交易给收集增加外部目标。；负面主题：差评认为付费加速导致 pay-to-progress。；掉落率、进度门槛和皮肤箱受到批评。",
+    "positiveThemes": [
+      "玩家喜欢它作为桌面伴侣自动战斗并带来掉落惊喜。",
+      "装备交易给收集增加外部目标。"
+    ],
+    "negativeThemes": [
+      "差评认为付费加速导致 pay-to-progress。",
+      "掉落率、进度门槛和皮肤箱受到批评。"
+    ],
+    "sample": {
+      "capturedAt": "2026-12-21",
+      "sampleSize": 20,
+      "method": "Steam 评价服务记录 356 条总体评价（Mostly Positive）；同时读取最近 20 条英文评价，并分别查看最多 4 条正面/负面近期样本。小样本和英文筛选不代表全部玩家。"
+    },
+    "sources": [
+      {
+        "label": "Steam Community 近期评价",
+        "url": "https://steamcommunity.com/app/4891320/reviews/?filterLanguage=english&browsefilter=mostrecent",
+        "date": "2026-12-21 抽样",
+        "accessedAt": "2026-12-21",
+        "supports": "最近英文玩家评价；正负面样本用于发现主题，不代表总体比例。"
+      },
+      {
+        "label": "Steam 用户评价 API 文档",
+        "url": "https://partner.steamgames.com/doc/webapi/IUserReviewsService",
+        "date": "2026-12-21",
+        "accessedAt": "2026-12-21",
+        "supports": "评价总数、正负面合计及近期样本的官方接口说明。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "市场榜单来源",
+      "url": "https://steamdb.info/charts/?tagid=597",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "固定研究队列中的原始位置 #33。"
+    },
+    {
+      "label": "官方商店产品页",
+      "url": "https://store.steampowered.com/app/4891320/",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "产品名称、开发者、商店描述、分类和公开素材入口。"
+    },
+    {
+      "label": "玩家评价入口",
+      "url": "https://steamcommunity.com/app/4891320/reviews/?filterLanguage=english&browsefilter=mostrecent",
+      "date": "2026-12-21 页面抽样",
+      "accessedAt": "2026-12-21",
+      "supports": "读取 Steam Community 近期页面的 10 条可见评价（Recommended 7 / Not Recommended 3）；页面只显示月日，主题按文本归纳。"
+    }
+  ],
+  "artwork": {
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4891320/80d3cc10f37c03a6b520846baf44883651132896/header.jpg?t=1795587307",
+    "sourceUrl": "https://store.steampowered.com/app/4891320/",
+    "credit": "New Normal Soft Inc. / Steam Store",
+    "alt": "[WoG] War of Genesis: Idle Loot Steam 商店图"
+  },
+  "images": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4891320/fe24d82c4e9e21036d63f91835ec9ffcc390149a/ss_fe24d82c4e9e21036d63f91835ec9ffcc390149a.1920x1080.jpg?t=1795587307",
+      "sourceUrl": "https://store.steampowered.com/app/4891320/",
+      "credit": "New Normal Soft Inc. / Steam Store",
+      "caption": "[WoG] War of Genesis: Idle Loot 的 Steam 游戏画面 1"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4891320/3868c1e9d6c2c27bb684d8a3968af22fe23eed8f/ss_3868c1e9d6c2c27bb684d8a3968af22fe23eed8f.1920x1080.jpg?t=1795587307",
+      "sourceUrl": "https://store.steampowered.com/app/4891320/",
+      "credit": "New Normal Soft Inc. / Steam Store",
+      "caption": "[WoG] War of Genesis: Idle Loot 的 Steam 游戏画面 2"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4891320/f224eab9bfd6d99e7d1df006cbaed282641c0a20/ss_f224eab9bfd6d99e7d1df006cbaed282641c0a20.1920x1080.jpg?t=1795587307",
+      "sourceUrl": "https://store.steampowered.com/app/4891320/",
+      "credit": "New Normal Soft Inc. / Steam Store",
+      "caption": "[WoG] War of Genesis: Idle Loot 的 Steam 游戏画面 3"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4891320/48ac32ec6a50acd6f49c681686b3a9cb194ecdfd/ss_48ac32ec6a50acd6f49c681686b3a9cb194ecdfd.1920x1080.jpg?t=1795587307",
+      "sourceUrl": "https://store.steampowered.com/app/4891320/",
+      "credit": "New Normal Soft Inc. / Steam Store",
+      "caption": "[WoG] War of Genesis: Idle Loot 的 Steam 游戏画面 4"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4891320/5eca6687939653ed0b91a3b96e55d027fc75a925/ss_5eca6687939653ed0b91a3b96e55d027fc75a925.1920x1080.jpg?t=1795587307",
+      "sourceUrl": "https://store.steampowered.com/app/4891320/",
+      "credit": "New Normal Soft Inc. / Steam Store",
+      "caption": "[WoG] War of Genesis: Idle Loot 的 Steam 游戏画面 5"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4891320/a749243efba6c744bbfae0dde5697cddcb6b0cf9/ss_a749243efba6c744bbfae0dde5697cddcb6b0cf9.1920x1080.jpg?t=1795587307",
+      "sourceUrl": "https://store.steampowered.com/app/4891320/",
+      "credit": "New Normal Soft Inc. / Steam Store",
+      "caption": "[WoG] War of Genesis: Idle Loot 的 Steam 游戏画面 6"
+    }
+  ],
+  "ratingSnapshotDate": "2026-12-21"
+}

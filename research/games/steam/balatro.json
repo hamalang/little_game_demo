@@ -1,0 +1,133 @@
+{
+  "id": "steam-balatro",
+  "market": "steam",
+  "rank": 31,
+  "rankContext": "固定美国休闲游戏研究队列原始位置 #31；快照日期 2026-12-21。",
+  "snapshotDate": "2026-12-21",
+  "title": "Balatro",
+  "developer": "LocalThunk",
+  "storeUrl": "https://store.steampowered.com/app/2379780/",
+  "genre": "扑克构筑策略",
+  "subgenre": "组合扑克牌型、挑选 Joker 并触发倍率连锁",
+  "summary": "《Balatro》是扑克构筑策略。在每轮有限出牌/弃牌内凑牌型，利用 Joker、牌组和消耗品改写计分规则。 榜单队列第 31 位（快照 2026-12-21）。",
+  "rating": "Overwhelmingly Positive",
+  "ratingCount": "125,207 条 Steam 评价（122757 正面 / 2450 负面）",
+  "analysis": {
+    "coreLoop": "在每轮有限出牌/弃牌内凑牌型，利用 Joker、牌组和消耗品改写计分规则。",
+    "onboarding": "官方商店页可确认的起始动作是：在每轮有限出牌/弃牌内凑牌型，利用 Joker、牌组和消耗品改写计分规则。 商店描述先列出最主要的选择与胜利条件。设计判断：用低风险第一波/第一手教读牌和选择，再组合更复杂的资源约束。",
+    "progression": "设计推断：新单位/牌型应改变策略，而非只提高数值；玩家需要能读懂组合价值和失败原因。 当前证据中，玩家称组合构筑容易上瘾且适合打发时间。",
+    "monetization": "Steam 商店将本作作为付费游戏发行；商店未标记应用内购买或广告；商业化应按一次性购买后的内容价值衡量。近期玩家反馈另外指出：部分玩家对 Roguelike 卡组疲劳或规则学习门槛不适应。",
+    "retention": "可见回访理由来自在每轮有限出牌/弃牌内凑牌型，利用 Joker、牌组和消耗品改写计分规则。 玩家近期正面评价提到：玩家称组合构筑容易上瘾且适合打发时间。。 这是基于商店信息和有限评价样本的设计判断，不代表所有玩家的动机。",
+    "presentation": "官方商店图文把主要视觉焦点放在扑克构筑策略的操作结果上；本作的辨识度由“在每轮有限出牌/弃牌内凑牌型，利用 Joker、牌组和消耗品改写计分规则。”这一明确画面目标支撑。静态截图能证明主题与界面层级，不能证明动画手感、音效质量或帧率。",
+    "audience": "喜欢规划、组合和从失败中调整策略的玩家；不喜欢学习规则或长期资源管理的人可能会觉得门槛较高。",
+    "strengths": [
+      "玩家称组合构筑容易上瘾且适合打发时间。",
+      "不断发现新 Joker/组合让重复开局有变化。"
+    ],
+    "risks": [
+      "部分玩家对 Roguelike 卡组疲劳或规则学习门槛不适应。",
+      "少数评价提到屏幕闪烁/视觉不适。"
+    ],
+    "evidenceBasis": "玩法描述来自官方商店页及公开截图；玩家反馈来自下列注明日期的近期评价样本。首局流程与长期留存机制未能由静态商店信息完全验证，相关判断按设计推断理解。"
+  },
+  "feedback": {
+    "summary": "截至 2026-12-21，Steam 评价服务记录 125,207 条总体评价（Overwhelmingly Positive）；同时读取最近 20 条英文评价，并分别查看最多 4 条正面/负面近期样本。小样本和英文筛选不代表全部玩家。正面主题：玩家称组合构筑容易上瘾且适合打发时间。；不断发现新 Joker/组合让重复开局有变化。；负面主题：部分玩家对 Roguelike 卡组疲劳或规则学习门槛不适应。；少数评价提到屏幕闪烁/视觉不适。",
+    "positiveThemes": [
+      "玩家称组合构筑容易上瘾且适合打发时间。",
+      "不断发现新 Joker/组合让重复开局有变化。"
+    ],
+    "negativeThemes": [
+      "部分玩家对 Roguelike 卡组疲劳或规则学习门槛不适应。",
+      "少数评价提到屏幕闪烁/视觉不适。"
+    ],
+    "sample": {
+      "capturedAt": "2026-12-21",
+      "sampleSize": 20,
+      "method": "Steam 评价服务记录 125,207 条总体评价（Overwhelmingly Positive）；同时读取最近 20 条英文评价，并分别查看最多 4 条正面/负面近期样本。小样本和英文筛选不代表全部玩家。"
+    },
+    "sources": [
+      {
+        "label": "Steam Community 近期评价",
+        "url": "https://steamcommunity.com/app/2379780/reviews/?filterLanguage=english&browsefilter=mostrecent",
+        "date": "2026-12-21 抽样",
+        "accessedAt": "2026-12-21",
+        "supports": "最近英文玩家评价；正负面样本用于发现主题，不代表总体比例。"
+      },
+      {
+        "label": "Steam 用户评价 API 文档",
+        "url": "https://partner.steamgames.com/doc/webapi/IUserReviewsService",
+        "date": "2026-12-21",
+        "accessedAt": "2026-12-21",
+        "supports": "评价总数、正负面合计及近期样本的官方接口说明。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "市场榜单来源",
+      "url": "https://steamdb.info/charts/?tagid=597",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "固定研究队列中的原始位置 #31。"
+    },
+    {
+      "label": "官方商店产品页",
+      "url": "https://store.steampowered.com/app/2379780/",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "产品名称、开发者、商店描述、分类和公开素材入口。"
+    },
+    {
+      "label": "玩家评价入口",
+      "url": "https://steamcommunity.com/app/2379780/reviews/?filterLanguage=english&browsefilter=mostrecent",
+      "date": "2026-12-21 页面抽样",
+      "accessedAt": "2026-12-21",
+      "supports": "读取 Steam Community 近期页面的 10 条可见评价（Recommended 10 / Not Recommended 0）；页面只显示月日，主题按文本归纳。"
+    }
+  ],
+  "artwork": {
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379780/7a85430784e4d613cdb0547414d8cf16ffa45747/header.jpg?t=1790693638",
+    "sourceUrl": "https://store.steampowered.com/app/2379780/",
+    "credit": "Playstack / Steam Store",
+    "alt": "Balatro Steam 商店图"
+  },
+  "images": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379780/96208723dbedef49d71bf1b0a74aee1689018c50/ss_96208723dbedef49d71bf1b0a74aee1689018c50.1920x1080.jpg?t=1790693638",
+      "sourceUrl": "https://store.steampowered.com/app/2379780/",
+      "credit": "Playstack / Steam Store",
+      "caption": "Balatro 的 Steam 游戏画面 1"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379780/ss_4862112e5030f74a5818cd4c31347d699ac5adf3.1920x1080.jpg?t=1790693638",
+      "sourceUrl": "https://store.steampowered.com/app/2379780/",
+      "credit": "Playstack / Steam Store",
+      "caption": "Balatro 的 Steam 游戏画面 2"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379780/ss_3be65a7dd3be072d567e11883d208861a7e959fa.1920x1080.jpg?t=1790693638",
+      "sourceUrl": "https://store.steampowered.com/app/2379780/",
+      "credit": "Playstack / Steam Store",
+      "caption": "Balatro 的 Steam 游戏画面 3"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379780/ss_e32ac94d7d1d6be7dd015d78f2b52aeb4cc282ed.1920x1080.jpg?t=1790693638",
+      "sourceUrl": "https://store.steampowered.com/app/2379780/",
+      "credit": "Playstack / Steam Store",
+      "caption": "Balatro 的 Steam 游戏画面 4"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379780/ss_b8455573ec1fd2c9412f22bd8df05f2d8027a95b.1920x1080.jpg?t=1790693638",
+      "sourceUrl": "https://store.steampowered.com/app/2379780/",
+      "credit": "Playstack / Steam Store",
+      "caption": "Balatro 的 Steam 游戏画面 5"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379780/ss_075cb45cbfa97d8139fb11f21667d6e35f908640.1920x1080.jpg?t=1790693638",
+      "sourceUrl": "https://store.steampowered.com/app/2379780/",
+      "credit": "Playstack / Steam Store",
+      "caption": "Balatro 的 Steam 游戏画面 6"
+    }
+  ],
+  "ratingSnapshotDate": "2026-12-21"
+}

@@ -1,0 +1,133 @@
+{
+  "id": "ios-magic-sort",
+  "market": "ios",
+  "rank": 10,
+  "rankContext": "固定美国休闲游戏研究队列原始位置 #10；快照日期 2026-12-21。",
+  "snapshotDate": "2026-12-21",
+  "title": "Magic Sort!",
+  "developer": "Grand Games A.Ş.",
+  "storeUrl": "https://apps.apple.com/us/app/magic-sort/id6499209744",
+  "genre": "颜色排序解谜",
+  "subgenre": "倒水移动彩色液体直到每瓶只剩一种颜色",
+  "summary": "《Magic Sort!》是颜色排序解谜。每次把一瓶液体倒入另一瓶，提前规划空瓶和颜色顺序，避免无解局面。 榜单队列第 10 位（快照 2026-12-21）。",
+  "rating": "4.7/5",
+  "ratingCount": "795,030 条美国 App Store 评分",
+  "analysis": {
+    "coreLoop": "每次把一瓶液体倒入另一瓶，提前规划空瓶和颜色顺序，避免无解局面。",
+    "onboarding": "官方商店页可确认的起始动作是：每次把一瓶液体倒入另一瓶，提前规划空瓶和颜色顺序，避免无解局面。 商店描述给出“识别目标—安排次序—完成布局”的基本规则。设计判断：首关应先教一个约束，再让玩家亲自完成一次；公开资料没有逐屏教程证据。",
+    "progression": "设计推断：后续关卡应逐步增加类别、遮挡、容量或规则组合；真正的成长来自新决策，而不是单纯堆更多物件。 当前证据中，倒水排序容易理解且有舒缓反馈。",
+    "monetization": "近期玩家评价直接提及广告压力：近期评价集中在关卡间甚至关卡中强制广告。 这类摩擦会影响玩家是否愿意继续尝试；实际展示频次可能因地区、版本和是否购买而异。",
+    "retention": "可见回访理由来自每次把一瓶液体倒入另一瓶，提前规划空瓶和颜色顺序，避免无解局面。 玩家近期正面评价提到：倒水排序容易理解且有舒缓反馈。。 这是基于商店信息和有限评价样本的设计判断，不代表所有玩家的动机。",
+    "presentation": "官方商店图文把主要视觉焦点放在颜色排序解谜的操作结果上；本作的辨识度由“每次把一瓶液体倒入另一瓶，提前规划空瓶和颜色顺序，避免无解局面。”这一明确画面目标支撑。静态截图能证明主题与界面层级，不能证明动画手感、音效质量或帧率。",
+    "audience": "喜欢低门槛规则、整理/推理和短局完成感的玩家；不喜欢被误判或被广告打断的人可能不适合。",
+    "strengths": [
+      "倒水排序容易理解且有舒缓反馈。",
+      "一些玩家把它当作提振心情的轻松游戏。"
+    ],
+    "risks": [
+      "近期评价集中在关卡间甚至关卡中强制广告。",
+      "部分玩家认为随机颜色和洗牌道具让关卡像被设计成不可解。"
+    ],
+    "evidenceBasis": "玩法描述来自官方商店页及公开截图；玩家反馈来自下列注明日期的近期评价样本。首局流程与长期留存机制未能由静态商店信息完全验证，相关判断按设计推断理解。"
+  },
+  "feedback": {
+    "summary": "截至 2026-12-21，Apple 美国区近期顾客评价 RSS 返回 50 条书面评价；按 4–5 星与 1–2 星各抽取最多 3 条归纳主题。样本按近期/星级选取，非随机抽样。正面主题：倒水排序容易理解且有舒缓反馈。；一些玩家把它当作提振心情的轻松游戏。；负面主题：近期评价集中在关卡间甚至关卡中强制广告。；部分玩家认为随机颜色和洗牌道具让关卡像被设计成不可解。",
+    "positiveThemes": [
+      "倒水排序容易理解且有舒缓反馈。",
+      "一些玩家把它当作提振心情的轻松游戏。"
+    ],
+    "negativeThemes": [
+      "近期评价集中在关卡间甚至关卡中强制广告。",
+      "部分玩家认为随机颜色和洗牌道具让关卡像被设计成不可解。"
+    ],
+    "sample": {
+      "capturedAt": "2026-12-21",
+      "sampleSize": 50,
+      "method": "Apple 美国区近期顾客评价 RSS 返回 50 条书面评价；按 4–5 星与 1–2 星各抽取最多 3 条归纳主题。样本按近期/星级选取，非随机抽样。"
+    },
+    "sources": [
+      {
+        "label": "Apple 顾客评价页",
+        "url": "https://apps.apple.com/us/app/magic-sort/id6499209744?platform=iphone&see-all=reviews",
+        "date": "2026-12-21 抽样",
+        "accessedAt": "2026-12-21",
+        "supports": "美国区近期书面评价；归纳好评与批评主题，不将其视为总体统计。"
+      },
+      {
+        "label": "Apple 顾客评价 RSS",
+        "url": "https://itunes.apple.com/us/rss/customerreviews/id=6499209744/sortBy=mostRecent/json",
+        "date": "2026-12-21",
+        "accessedAt": "2026-12-21",
+        "supports": "最多 50 条近期书面评价的抽样入口。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "市场榜单来源",
+      "url": "https://apps.apple.com/us/charts/iphone/top-free-games/6014",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "固定研究队列中的原始位置 #10。"
+    },
+    {
+      "label": "官方商店产品页",
+      "url": "https://apps.apple.com/us/app/magic-sort/id6499209744",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "产品名称、开发者、商店描述、分类和公开素材入口。"
+    },
+    {
+      "label": "玩家评价入口",
+      "url": "https://apps.apple.com/us/app/magic-sort/id6499209744?platform=iphone&see-all=reviews",
+      "date": "2026-12-21 页面可见内容",
+      "accessedAt": "2026-12-21",
+      "supports": "近期评价主题的可追溯入口；归纳结果已标注为反馈而非普遍性统计。"
+    }
+  ],
+  "artwork": {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/60/ec/fa/60ecfa0f-125f-decc-a193-e8f409c08e74/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "sourceUrl": "https://apps.apple.com/us/app/magic-sort/id6499209744",
+    "credit": "Grand Games A.Ş. / Apple App Store",
+    "alt": "Magic Sort! 商店图标"
+  },
+  "images": [
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/af/c7/8cafc7f9-20d1-1ab3-fef2-bf5afd329a8f/MS_Store_1242x2208_StoreUI01_sort__U00281_U0029.png/392x696bb.png",
+      "sourceUrl": "https://apps.apple.com/us/app/magic-sort/id6499209744",
+      "credit": "Grand Games A.Ş. / Apple App Store",
+      "caption": "Magic Sort! 的 App Store 游戏画面 1"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/af/28/3aaf28b0-6400-4583-96a4-ebc91d584a30/MS_Store_1242x2208_StoreUI02_challenge.png/392x696bb.png",
+      "sourceUrl": "https://apps.apple.com/us/app/magic-sort/id6499209744",
+      "credit": "Grand Games A.Ş. / Apple App Store",
+      "caption": "Magic Sort! 的 App Store 游戏画面 2"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/66/c7/a6/66c7a6f8-6942-a865-1fce-75ad21dd89ee/MS_Store_1242x2208_StoreUI03_win.png/392x696bb.png",
+      "sourceUrl": "https://apps.apple.com/us/app/magic-sort/id6499209744",
+      "credit": "Grand Games A.Ş. / Apple App Store",
+      "caption": "Magic Sort! 的 App Store 游戏画面 3"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/34/f2/3e/34f23e04-6f9f-1883-16ca-e4898cf19dba/MS_Store_1242x2208_StoreUI04_earn.png/392x696bb.png",
+      "sourceUrl": "https://apps.apple.com/us/app/magic-sort/id6499209744",
+      "credit": "Grand Games A.Ş. / Apple App Store",
+      "caption": "Magic Sort! 的 App Store 游戏画面 4"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e8/b9/6c/e8b96cdd-1907-5675-4de6-dba7d0b35aeb/MS_Store_1242x2208_StoreUI05_enjoy.png/392x696bb.png",
+      "sourceUrl": "https://apps.apple.com/us/app/magic-sort/id6499209744",
+      "credit": "Grand Games A.Ş. / Apple App Store",
+      "caption": "Magic Sort! 的 App Store 游戏画面 5"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/20/56/1c/20561c83-5b98-b468-6350-84e140c69f04/MS_Store_1242x2208_StoreUI06_relieve.png/392x696bb.png",
+      "sourceUrl": "https://apps.apple.com/us/app/magic-sort/id6499209744",
+      "credit": "Grand Games A.Ş. / Apple App Store",
+      "caption": "Magic Sort! 的 App Store 游戏画面 6"
+    }
+  ],
+  "ratingSnapshotDate": "2026-12-21"
+}

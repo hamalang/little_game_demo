@@ -1,0 +1,133 @@
+{
+  "id": "google-glow-fashion-idol",
+  "market": "google",
+  "rank": 17,
+  "rankContext": "固定美国休闲游戏研究队列原始位置 #17；快照日期 2026-12-20。",
+  "snapshotDate": "2026-12-20",
+  "title": "Glow Fashion Idol",
+  "developer": "CrazyLabs LTD",
+  "storeUrl": "https://play.google.com/store/apps/details?id=com.crazylabs.fashion.squad",
+  "genre": "换装竞分",
+  "subgenre": "为客户搭配服装并参加主题挑战和时装活动",
+  "summary": "《Glow Fashion Idol》是换装竞分。选择衣服、发型与配饰完成主题造型，再参加不同风格评审/比赛。 榜单队列第 17 位（快照 2026-12-20）。",
+  "rating": "4.4/5",
+  "ratingCount": "211K 条 Google Play 评分",
+  "analysis": {
+    "coreLoop": "选择衣服、发型与配饰完成主题造型，再参加不同风格评审/比赛。",
+    "onboarding": "官方商店页可确认的起始动作是：选择衣服、发型与配饰完成主题造型，再参加不同风格评审/比赛。 商店描述先给玩家一个具体身份和可执行订单/生产动作。设计判断：从一次收获、维修或服务开始，比先展示复杂菜单更容易建立因果关系。",
+    "progression": "设计推断：内容应沿着“完成当前订单/照料—获得资源—解锁新区域或项目”形成可见进度，同时保留玩家自己的安排空间。 当前证据中，评价肯定画面、服饰选项和多种比赛。",
+    "monetization": "公开商店页和本次评价样本不足以确认完整广告/内购触发流程。收入设计应围绕选择衣服、发型与配饰完成主题造型，再参加不同风格评审/比赛。，并避免在玩家完成目标的关键时刻打断操作。",
+    "retention": "可见回访理由来自选择衣服、发型与配饰完成主题造型，再参加不同风格评审/比赛。 玩家近期正面评价提到：评价肯定画面、服饰选项和多种比赛。。 这是基于商店信息和有限评价样本的设计判断，不代表所有玩家的动机。",
+    "presentation": "官方商店图文把主要视觉焦点放在换装竞分的操作结果上；本作的辨识度由“选择衣服、发型与配饰完成主题造型，再参加不同风格评审/比赛。”这一明确画面目标支撑。静态截图能证明主题与界面层级，不能证明动画手感、音效质量或帧率。",
+    "audience": "喜欢慢节奏经营、收集和可见空间变化的玩家；只想快速通关或不愿等待生产进度的人可能感到拖沓。",
+    "strengths": [
+      "评价肯定画面、服饰选项和多种比赛。",
+      "玩家喜欢现代时装主题与造型创作。"
+    ],
+    "risks": [
+      "教程不可跳过且换设备后可能无法找回进度。",
+      "服饰组合限制、活动节奏和道具价格引发摩擦。"
+    ],
+    "evidenceBasis": "玩法描述来自官方商店页及公开截图；玩家反馈来自下列注明日期的评价样本样本。首局流程与长期留存机制未能由静态商店信息完全验证，相关判断按设计推断理解。"
+  },
+  "feedback": {
+    "summary": "截至 2026-12-21，Google Play 页面返回的 20 条页面展示的公开评价中，按 4–5 星与 1–2 星各抽取最多 3 条归纳；商家回复未作为玩家评价。样本非随机抽样。正面主题：评价肯定画面、服饰选项和多种比赛。；玩家喜欢现代时装主题与造型创作。；负面主题：教程不可跳过且换设备后可能无法找回进度。；服饰组合限制、活动节奏和道具价格引发摩擦。",
+    "positiveThemes": [
+      "评价肯定画面、服饰选项和多种比赛。",
+      "玩家喜欢现代时装主题与造型创作。"
+    ],
+    "negativeThemes": [
+      "教程不可跳过且换设备后可能无法找回进度。",
+      "服饰组合限制、活动节奏和道具价格引发摩擦。"
+    ],
+    "sample": {
+      "capturedAt": "2026-12-21",
+      "sampleSize": 20,
+      "method": "Google Play 页面返回的 20 条页面展示的公开评价中，按 4–5 星与 1–2 星各抽取最多 3 条归纳；商家回复未作为玩家评价。样本非随机抽样。"
+    },
+    "sources": [
+      {
+        "label": "Google Play 可见评价",
+        "url": "https://play.google.com/store/apps/details?id=com.crazylabs.fashion.squad&showAllReviews=true&hl=en_US",
+        "date": "2026-12-21 抽样",
+        "accessedAt": "2026-12-21",
+        "supports": "页面中近期玩家文字评价及其星级；总结主题，不逐字引用。"
+      },
+      {
+        "label": "Google Play 官方商店页",
+        "url": "https://play.google.com/store/apps/details?id=com.crazylabs.fashion.squad",
+        "date": "2026-12-21",
+        "accessedAt": "2026-12-21",
+        "supports": "游戏名称、开发者、玩法简介、当前公开评分和商店截图。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "市场榜单来源",
+      "url": "https://www.appbrain.com/stats/google-play-rankings/top_free/casual/us",
+      "date": "2026-12-20",
+      "accessedAt": "2026-12-20",
+      "supports": "固定研究队列中的原始位置 #17。"
+    },
+    {
+      "label": "官方商店产品页",
+      "url": "https://play.google.com/store/apps/details?id=com.crazylabs.fashion.squad",
+      "date": "2026-12-20",
+      "accessedAt": "2026-12-20",
+      "supports": "产品名称、开发者、商店描述、分类和公开素材入口。"
+    },
+    {
+      "label": "玩家评价入口",
+      "url": "https://play.google.com/store/apps/details?id=com.crazylabs.fashion.squad&showAllReviews=true",
+      "date": "2026-12-20 页面可见内容",
+      "accessedAt": "2026-12-20",
+      "supports": "评价样本主题的可追溯入口；归纳结果已标注为反馈而非普遍性统计。"
+    }
+  ],
+  "artwork": {
+    "url": "https://play-lh.googleusercontent.com/p7ZsVJ4QwSaqUkcakkjyYGsAqOdpkmrhpxC-AWiGbabHdGxAVTu8D6kmIR9qVHsKrFRhJ6zaWYbRklcZOWiz0g=s0-br30",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=com.crazylabs.fashion.squad",
+    "credit": "CrazyLabs LTD / Google Play",
+    "alt": "Glow Fashion Idol 商店图标"
+  },
+  "images": [
+    {
+      "url": "https://play-lh.googleusercontent.com/pcsb/AEecphbsyEEbNFS3n4RqDS13oz_z4e992oCJTqlADQbtSHAhCJVP2-YJQaZMgT3aNqBq8MhMW6ylooQn3fZroyp55EeojXnnd1_W=w1296-h728",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.crazylabs.fashion.squad",
+      "credit": "CrazyLabs LTD / Google Play",
+      "caption": "Glow Fashion Idol 的 Google Play 商店展示画面 1"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/pcsb/AEecphaL0FaPVWVuYuvSipTlXFjVFin_oXR2enZDpN01vkDEIHIoOwcGPSfMfoRZY-p779OxdoP2lWVSfX1rmDfLsjnwv6bv7Ew=w1296-h728",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.crazylabs.fashion.squad",
+      "credit": "CrazyLabs LTD / Google Play",
+      "caption": "Glow Fashion Idol 的 Google Play 商店展示画面 2"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/z-wW-CAqGkYPco8S9vo6ETYK-Sjvu5l164vQDWht5rSR099ZbEpf8SZE07i6EqZnbmTx7lGRMXjib06uduP3=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.crazylabs.fashion.squad",
+      "credit": "CrazyLabs LTD / Google Play",
+      "caption": "Glow Fashion Idol 的 Google Play 商店展示画面 3"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/op5km-TgpO3PVE2dmiRw5IYF9WFfiVgV20Aarz4eTbVAULuD3wWpdUmyK-6_5vzDa1LU__SJ2w4XBb164lWYUew=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.crazylabs.fashion.squad",
+      "credit": "CrazyLabs LTD / Google Play",
+      "caption": "Glow Fashion Idol 的 Google Play 商店展示画面 4"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/oUIjWud991fkvi1R0mp-LeO7-Q08QjpS_anIPGXSpLszDh_MX3JK0iObOLY2nOTfAa7FteRvL2SO5_oziNC8kw=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.crazylabs.fashion.squad",
+      "credit": "CrazyLabs LTD / Google Play",
+      "caption": "Glow Fashion Idol 的 Google Play 商店展示画面 5"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/mbsA2bCPZPRFVTVex6KZMB1SqoJ8to2d0jN-dvTDVo-R0HnBz3Vd_UpIVmGeCyKUIqqdapCK7Ui3m0Tqct01IA=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.crazylabs.fashion.squad",
+      "credit": "CrazyLabs LTD / Google Play",
+      "caption": "Glow Fashion Idol 的 Google Play 商店展示画面 6"
+    }
+  ],
+  "ratingSnapshotDate": "2026-12-21"
+}

@@ -1,0 +1,133 @@
+{
+  "id": "ios-gossip-harbor",
+  "market": "ios",
+  "rank": 21,
+  "rankContext": "固定美国休闲游戏研究队列原始位置 #21；快照日期 2026-12-21。",
+  "snapshotDate": "2026-12-21",
+  "title": "Gossip Harbor: Merge & Story",
+  "developer": "Microfun Limited",
+  "storeUrl": "https://apps.apple.com/us/app/gossip-harbor-merge-story/id1623318294",
+  "genre": "合并叙事经营",
+  "subgenre": "合并食物、完成订单、修复餐厅并推进角色故事",
+  "summary": "《Gossip Harbor: Merge & Story》是合并叙事经营。在合并棋盘制造食物订单，换取修复/装饰资源，同时逐步揭开 Quinn 的故事。 榜单队列第 21 位（快照 2026-12-21）。",
+  "rating": "4.6/5",
+  "ratingCount": "221,661 条美国 App Store 评分",
+  "analysis": {
+    "coreLoop": "在合并棋盘制造食物订单，换取修复/装饰资源，同时逐步揭开 Quinn 的故事。",
+    "onboarding": "官方商店页可确认的起始动作是：在合并棋盘制造食物订单，换取修复/装饰资源，同时逐步揭开 Quinn 的故事。 商店描述先给玩家一个具体身份和可执行订单/生产动作。设计判断：从一次收获、维修或服务开始，比先展示复杂菜单更容易建立因果关系。",
+    "progression": "设计推断：内容应沿着“完成当前订单/照料—获得资源—解锁新区域或项目”形成可见进度，同时保留玩家自己的安排空间。 当前证据中，玩家喜欢故事悬念与舒缓的合并循环。",
+    "monetization": "近期玩家评价直接提及广告压力：评论认为部分宣传广告与实际订单/餐厅循环差异很大。 这类摩擦会影响玩家是否愿意继续尝试；实际展示频次可能因地区、版本和是否购买而异。",
+    "retention": "可见回访理由来自在合并棋盘制造食物订单，换取修复/装饰资源，同时逐步揭开 Quinn 的故事。 玩家近期正面评价提到：玩家喜欢故事悬念与舒缓的合并循环。。 这是基于商店信息和有限评价样本的设计判断，不代表所有玩家的动机。",
+    "presentation": "官方商店图文把主要视觉焦点放在合并叙事经营的操作结果上；本作的辨识度由“在合并棋盘制造食物订单，换取修复/装饰资源，同时逐步揭开 Quinn 的故事。”这一明确画面目标支撑。静态截图能证明主题与界面层级，不能证明动画手感、音效质量或帧率。",
+    "audience": "喜欢慢节奏经营、收集和可见空间变化的玩家；只想快速通关或不愿等待生产进度的人可能感到拖沓。",
+    "strengths": [
+      "玩家喜欢故事悬念与舒缓的合并循环。",
+      "评价称游戏容易让人持续游玩。"
+    ],
+    "risks": [
+      "评论认为部分宣传广告与实际订单/餐厅循环差异很大。",
+      "故事推进、等待和资源压力可能削弱轻松感。"
+    ],
+    "evidenceBasis": "玩法描述来自官方商店页及公开截图；玩家反馈来自下列注明日期的近期评价样本。首局流程与长期留存机制未能由静态商店信息完全验证，相关判断按设计推断理解。"
+  },
+  "feedback": {
+    "summary": "截至 2026-12-21，Apple 美国区近期顾客评价 RSS 返回 50 条书面评价；按 4–5 星与 1–2 星各抽取最多 3 条归纳主题。样本按近期/星级选取，非随机抽样。正面主题：玩家喜欢故事悬念与舒缓的合并循环。；评价称游戏容易让人持续游玩。；负面主题：评论认为部分宣传广告与实际订单/餐厅循环差异很大。；故事推进、等待和资源压力可能削弱轻松感。",
+    "positiveThemes": [
+      "玩家喜欢故事悬念与舒缓的合并循环。",
+      "评价称游戏容易让人持续游玩。"
+    ],
+    "negativeThemes": [
+      "评论认为部分宣传广告与实际订单/餐厅循环差异很大。",
+      "故事推进、等待和资源压力可能削弱轻松感。"
+    ],
+    "sample": {
+      "capturedAt": "2026-12-21",
+      "sampleSize": 50,
+      "method": "Apple 美国区近期顾客评价 RSS 返回 50 条书面评价；按 4–5 星与 1–2 星各抽取最多 3 条归纳主题。样本按近期/星级选取，非随机抽样。"
+    },
+    "sources": [
+      {
+        "label": "Apple 顾客评价页",
+        "url": "https://apps.apple.com/us/app/gossip-harbor-merge-story/id1623318294?platform=iphone&see-all=reviews",
+        "date": "2026-12-21 抽样",
+        "accessedAt": "2026-12-21",
+        "supports": "美国区近期书面评价；归纳好评与批评主题，不将其视为总体统计。"
+      },
+      {
+        "label": "Apple 顾客评价 RSS",
+        "url": "https://itunes.apple.com/us/rss/customerreviews/id=1623318294/sortBy=mostRecent/json",
+        "date": "2026-12-21",
+        "accessedAt": "2026-12-21",
+        "supports": "最多 50 条近期书面评价的抽样入口。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "市场榜单来源",
+      "url": "https://apps.apple.com/us/charts/iphone/top-free-games/6014",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "固定研究队列中的原始位置 #21。"
+    },
+    {
+      "label": "官方商店产品页",
+      "url": "https://apps.apple.com/us/app/gossip-harbor-merge-story/id1623318294",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "产品名称、开发者、商店描述、分类和公开素材入口。"
+    },
+    {
+      "label": "玩家评价入口",
+      "url": "https://apps.apple.com/us/app/gossip-harbor-merge-story/id1623318294?platform=iphone&see-all=reviews",
+      "date": "2026-12-21 页面可见内容",
+      "accessedAt": "2026-12-21",
+      "supports": "近期评价主题的可追溯入口；归纳结果已标注为反馈而非普遍性统计。"
+    }
+  ],
+  "artwork": {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/bd/dc/6fbddcde-bc51-664f-629a-c877ac2d0b5e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "sourceUrl": "https://apps.apple.com/us/app/gossip-harbor-merge-story/id1623318294",
+    "credit": "Microfun Limited / Apple App Store",
+    "alt": "Gossip Harbor: Merge & Story 商店图标"
+  },
+  "images": [
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/4c/32/584c3211-6d2c-042b-1ba1-14c3ff29cf63/ipl-Help_Them-en.jpg/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/gossip-harbor-merge-story/id1623318294",
+      "credit": "Microfun Limited / Apple App Store",
+      "caption": "Gossip Harbor: Merge & Story 的 App Store 游戏画面 1"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c2/e3/cc/c2e3ccd7-3abd-a89f-d591-b3784172753d/ipl-Story-en.jpg/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/gossip-harbor-merge-story/id1623318294",
+      "credit": "Microfun Limited / Apple App Store",
+      "caption": "Gossip Harbor: Merge & Story 的 App Store 游戏画面 2"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/83/e1/04/83e104a8-f101-2f31-8d13-f11b2d697ae5/ipl-New_Life-en.jpg/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/gossip-harbor-merge-story/id1623318294",
+      "credit": "Microfun Limited / Apple App Store",
+      "caption": "Gossip Harbor: Merge & Story 的 App Store 游戏画面 3"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d8/c8/63/d8c86306-e173-4a1e-d969-1f7e373da270/ipl-Renovate-en.jpg/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/gossip-harbor-merge-story/id1623318294",
+      "credit": "Microfun Limited / Apple App Store",
+      "caption": "Gossip Harbor: Merge & Story 的 App Store 游戏画面 4"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/db/2d/6bdb2dad-0f41-9cb2-bcbb-abf45d06455f/ipl-Design-en.jpg/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/gossip-harbor-merge-story/id1623318294",
+      "credit": "Microfun Limited / Apple App Store",
+      "caption": "Gossip Harbor: Merge & Story 的 App Store 游戏画面 5"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8b/b3/e2/8bb3e28f-8c02-266a-711f-3f44ea046e2a/ipl-Merge-en.jpg/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/gossip-harbor-merge-story/id1623318294",
+      "credit": "Microfun Limited / Apple App Store",
+      "caption": "Gossip Harbor: Merge & Story 的 App Store 游戏画面 6"
+    }
+  ],
+  "ratingSnapshotDate": "2026-12-21"
+}

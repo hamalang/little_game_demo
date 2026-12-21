@@ -8,12 +8,12 @@
   "developer": "Circle Games",
   "storeUrl": "https://apps.apple.com/us/app/tidy-room/id6831317859",
   "genre": "收纳解谜",
-  "subgenre": "限槽物件归类与空间搜索",
-  "summary": "玩家观察杂物堆叠的房间，根据篮子或目标类别逐件挑出物品。物品会遮挡彼此，点击顺序和托盘容量共同构成主要决策；清空目标后进入下一关。官方宣传强调无倒计时、可以按自己的节奏整理。",
-  "rating": "4.7",
-  "ratingCount": "约 67K 条评分（美国 App Store 页面显示）",
+  "subgenre": "隐藏物寻找、类别篮筐与有限暂存位",
+  "summary": "《Tidy Room!》是收纳解谜。在卧室、厨房或书房里找出篮筐指定的物件；遮挡关系让取物顺序成为主要决策。 榜单队列第 2 位（快照 2026-12-21）。",
+  "rating": "4.7/5",
+  "ratingCount": "70,298 条美国 App Store 评分",
   "analysis": {
-    "coreLoop": "每关给出若干类别目标与一堆互相遮挡的生活用品。玩家先辨认当前暴露的物件，再把它放入匹配目标或暂存区域；错误顺序会占用有限托盘，直到分类完成或暂存空间被填满。来源只证实了“分篮收纳、先规划点击、避免托盘溢出”这套规则。其设计推断是：隐藏信息和容量限制把简单的物件分类变成了短回合的搜索与排序问题。",
+    "coreLoop": "在卧室、厨房或书房里找出篮筐指定的物件；遮挡关系让取物顺序成为主要决策。",
     "onboarding": "商店介绍和开发者页面把规则压缩成“看类别、点物品、完成收纳”，并强调无计时压力，降低了第一次操作成本。公开页面没有披露新手教学的具体步骤或首局时长，因此不能确认是否有交互式教程。按玩法推断，新手需要先学会读篮子目标，再理解被遮挡物件与暂存位之间的关系；初期关卡若能一次只引入一种限制，会比同时讲解多类别和托盘失败条件更清楚。",
     "progression": "已核实的长线结构是连续关卡与不同房间/物品布置；逐关清空杂物提供即时的空间恢复反馈。商店页面列出金币相关应用内购买，但没有足够公开证据确认金币具体解锁哪些内容、关卡是否有章节地图或完整的难度曲线。推断上，后续可通过遮挡密度、目标类别数量、托盘余量和新物件组合逐步提高规划要求，而不必改变基础操作。",
     "monetization": "美国 App Store 列出多档金币包，以及多个名称不同的“Remove Ads”购买项；Google Play 标记含广告和应用内购买。公开玩家反馈里，广告等待、看广告换续关/资源和金币不足是反复出现的摩擦主题。商店信息能证实广告与内购存在，但无法确认所有广告触发条件或不同平台的实际价格。商业化的主要风险是：若失败后必须等待广告或购买金币才能继续，轻松整理的情绪承诺会被打断。",
@@ -21,43 +21,44 @@
     "presentation": "官方商店图与说明采用明亮、柔和的家居物件和房间插画，反馈中也有玩家称赞颜色与物品画面。静态商店材料能支持美术定位，但无法核实实际动画、音效层次或不同设备上的帧率。房间物品需要保持轮廓和类别易辨认；当目标词语含义不明确或物件被遮挡太多时，视觉搜索会转化为误点与挫败。",
     "audience": "适合喜欢收纳、隐藏物件、低压力短关卡和轻度规划的玩家；无倒计时的宣传特别适合希望按自己节奏游玩的用户。美国 App Store 当前标注 13+，年龄标签是商店审核信息，不代表作品只面向青少年。对追求完全无广告体验或不喜欢重复失败/付费续关的玩家，商业化节奏可能不合适。",
     "strengths": [
-      "分类和清理的目标一眼可见，完成后能获得直观的空间变化反馈。",
-      "没有倒计时，操作规则简单，但遮挡和暂存容量仍能产生顺序规划。",
-      "家居题材和多种生活用品给基础分类循环提供了自然的内容变化。"
+      "轻松、可爱的整理过程带来放松感。",
+      "玩家称关卡容易沉浸并适合缓解焦虑。"
     ],
     "risks": [
-      "广告、续关和金币购买可能把轻松体验变成等待或付费压力；玩家反馈里对此有明确抱怨。",
-      "篮子类别或物件名称如果不够清楚，会让玩家把规则问题误认为识别问题；部分反馈也指出用词理解困难。",
-      "有公开评价报告广告播放后卡住/闪退或设备发热；这是个别自报问题，不能据此推断普遍发生率。",
-      "商店资料没有完整说明教程、章节成长与广告触发规则，相关长线判断仍需实机验证。"
-    ]
+      "部分关卡被认为必须看广告或购买额外格位才能继续。",
+      "评论提到长广告和“去广告”购买仍不能绕开部分奖励广告。"
+    ],
+    "evidenceBasis": "玩法描述来自官方商店页及公开截图；玩家反馈来自下列注明日期的近期评价样本。首局流程与长期留存机制未能由静态商店信息完全验证，相关判断按设计推断理解。"
   },
   "feedback": {
-    "summary": "对 Google Play 页面上可见的近期书面评价做主题归纳：认可点集中在画面、物件多样性和无计时的轻松感；批评集中在广告/续关压力、类别词语不清以及少数设备上的卡顿或闪退。该样本不是随机抽样，且来自 Android 商店，不能代表全部 iOS 用户。",
+    "summary": "截至 2026-12-21，Apple 美国区近期顾客评价 RSS 返回 50 条书面评价；按 4–5 星与 1–2 星各抽取最多 3 条归纳主题。样本按近期/星级选取，非随机抽样。正面主题：轻松、可爱的整理过程带来放松感。；玩家称关卡容易沉浸并适合缓解焦虑。；负面主题：部分关卡被认为必须看广告或购买额外格位才能继续。；评论提到长广告和“去广告”购买仍不能绕开部分奖励广告。",
     "positiveThemes": [
-      "用户认为整理房间的过程舒缓，颜色与物件设计讨喜。",
-      "分类和点击规则容易开始，适合短时游玩。",
-      "物品堆叠和类别组合让关卡有可感知的变化。"
+      "轻松、可爱的整理过程带来放松感。",
+      "玩家称关卡容易沉浸并适合缓解焦虑。"
     ],
     "negativeThemes": [
-      "玩家抱怨关卡失败后广告出现频繁，续关或获得资源容易产生付费压力。",
-      "一些类别名称或物件描述不够直观，造成理解或误点问题。",
-      "有用户报告广告结束后卡死、进入下一关时闪退或手机明显发热；目前只能视为个别报告。"
+      "部分关卡被认为必须看广告或购买额外格位才能继续。",
+      "评论提到长广告和“去广告”购买仍不能绕开部分奖励广告。"
     ],
+    "sample": {
+      "capturedAt": "2026-12-21",
+      "sampleSize": 50,
+      "method": "Apple 美国区近期顾客评价 RSS 返回 50 条书面评价；按 4–5 星与 1–2 星各抽取最多 3 条归纳主题。样本按近期/星级选取，非随机抽样。"
+    },
     "sources": [
       {
-        "label": "Google Play 用户评价与应用说明",
-        "url": "https://play.google.com/store/apps/details?gl=US&hl=en-US&id=com.CircleGames.TidyRoom",
-        "date": "2026-12-21 页面可见内容",
+        "label": "Apple 顾客评价页",
+        "url": "https://apps.apple.com/us/app/tidy-room/id6831317859?platform=iphone&see-all=reviews",
+        "date": "2026-12-21 抽样",
         "accessedAt": "2026-12-21",
-        "supports": "近期书面评价主题、含广告/内购标记与产品说明；评价归纳为主题而非逐字引用。"
+        "supports": "美国区近期书面评价；归纳好评与批评主题，不将其视为总体统计。"
       },
       {
-        "label": "Apple App Store 用户评价与应用说明",
-        "url": "https://apps.apple.com/us/app/tidy-room/id6831317859",
-        "date": "2026-12-21 页面可见内容",
+        "label": "Apple 顾客评价 RSS",
+        "url": "https://itunes.apple.com/us/rss/customerreviews/id=6831317859/sortBy=mostRecent/json",
+        "date": "2026-12-21",
         "accessedAt": "2026-12-21",
-        "supports": "美国 iOS 商店评分、应用内购买列表、年龄标签与更新说明。"
+        "supports": "最多 50 条近期书面评价的抽样入口。"
       }
     ]
   },
@@ -90,5 +91,50 @@
       "accessedAt": "2026-12-21",
       "supports": "Android 版本产品说明、广告与内购标记、近期书面玩家评价主题。"
     }
-  ]
+  ],
+  "artwork": {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7c/ec/4c/7cec4c98-1754-db72-4d9c-b0221e093956/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "sourceUrl": "https://apps.apple.com/us/app/tidy-room/id6831317859",
+    "credit": "Circle Games / Apple App Store",
+    "alt": "Tidy Room! 商店图标"
+  },
+  "images": [
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a3/16/4e/a3164e0d-9f42-d532-c1d5-7c7aa1d31baf/1.jpg/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/tidy-room/id6831317859",
+      "credit": "Circle Games / Apple App Store",
+      "caption": "Tidy Room! 的 App Store 游戏画面 1"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/de/7c/74/de7c74a4-4f8f-9f0f-6255-2a06ac3abf08/2.jpg/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/tidy-room/id6831317859",
+      "credit": "Circle Games / Apple App Store",
+      "caption": "Tidy Room! 的 App Store 游戏画面 2"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ad/44/2e/ad442ecc-3af3-0135-9a5f-07de0e8977fd/3.jpg/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/tidy-room/id6831317859",
+      "credit": "Circle Games / Apple App Store",
+      "caption": "Tidy Room! 的 App Store 游戏画面 3"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/54/11/b1/5411b106-4ca5-3ab8-44ea-c0938530fbc2/4.jpg/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/tidy-room/id6831317859",
+      "credit": "Circle Games / Apple App Store",
+      "caption": "Tidy Room! 的 App Store 游戏画面 4"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/c9/b5/44c9b561-7c8b-4d8d-6540-56da3554ce7f/6.jpg/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/tidy-room/id6831317859",
+      "credit": "Circle Games / Apple App Store",
+      "caption": "Tidy Room! 的 App Store 游戏画面 5"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/02/58/22/025822ae-d54c-e24e-e3c1-27c65e786b1d/5.jpg/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/tidy-room/id6831317859",
+      "credit": "Circle Games / Apple App Store",
+      "caption": "Tidy Room! 的 App Store 游戏画面 6"
+    }
+  ],
+  "ratingSnapshotDate": "2026-12-21"
 }

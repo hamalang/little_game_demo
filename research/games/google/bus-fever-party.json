@@ -7,53 +7,32 @@
   "title": "Bus Fever Party!",
   "developer": "Lumi Games",
   "storeUrl": "https://play.google.com/store/apps/details?id=gridplus.busjam.carpuzzle",
-  "genre": "交通堵塞益智",
-  "subgenre": "车辆路径规划与乘客颜色匹配",
-  "summary": "玩家在拥挤停车场中选择可驶出的车辆，同时让车上的乘客与环形等待队列中的颜色匹配。每次移车既要清通道路，也要避免接错颜色后占满有限候车位；关卡把交通路径谜题和颜色排序放进同一组点击操作。规则一眼可懂、每步后果可见，后期难度却会受车辆方向、队列顺序、缓冲位数量和助推器经济共同影响。",
-  "rating": "4.0",
-  "ratingCount": "Google Play 页面评分模块约显示 79K–83K 条评价；不同模块计数不一致",
+  "genre": "停车规划解谜",
+  "subgenre": "移动车辆疏通停车场并把乘客送上同色巴士",
+  "summary": "《Bus Fever Party!》是停车规划解谜。按车头方向和阻挡关系规划离场次序，再匹配乘客颜色与巴士。 榜单队列第 4 位（快照 2026-12-20）。",
+  "rating": "3.6/5",
+  "ratingCount": "83.8K 条 Google Play 评分",
   "images": [
     {
-      "label": "官方商店宣传图：彩色巴士接载对应颜色的乘客",
-      "url": "https://lh3.googleusercontent.com/iXdiSfEAu0_Yn8-oWr3iSyhN8nj4tlao3u2DCECR0Axw5nHZIFzrZEj6OXI3DcRwNbM_c2QBfe1IV76bu2FAODTyJNQMFJvtzrMy4Q=h200",
-      "source": "Google Play 商店素材；由 AppBrain 页面引用并注明截图来自 Google Play",
-      "credit": "Lumi Games；图片托管于 Google Play 图片 CDN",
-      "accessedAt": "2026-12-21"
-    },
-    {
-      "label": "官方玩法截图：第 4 关的乘客环线、箭头与巴士停车区",
-      "url": "https://play-lh.googleusercontent.com/Y8o_aXb8tfVFjYJiCdz3qAf4pXJGgxSorXDSKqw9AMVpdzv98hpL4-SiKxyfODjaPOtU1HY6_dGg28u--akF=w526-h296",
-      "source": "Google Play 美国官方商店页，Screenshot 1",
-      "credit": "Lumi Games；图片由 Google Play 托管",
-      "accessedAt": "2026-12-21"
-    },
-    {
-      "label": "官方玩法截图：更拥挤的乘客队列与车辆格局",
-      "url": "https://play-lh.googleusercontent.com/yz0Qa5YEn5VVXZ2PmB74ZCMnJ6FRNFTsYRH-9es617SGcDqZVdFF03c-5gD6XIr_s6FNWTIiffmyicPeHWae=w526-h296",
-      "source": "Google Play 美国官方商店页，Screenshot 2",
-      "credit": "Lumi Games；图片由 Google Play 托管",
-      "accessedAt": "2026-12-21"
-    },
-    {
-      "url": "https://play-lh.googleusercontent.com/P5X4m-dDF31hnhlQvGE1L3MAJonj8KmnQQxj4nQl77Eg8kI2K-XFLu3UGStPC7hgP7VMrTf8ieurxA-rqdukwQ=w240-h480",
+      "url": "https://play-lh.googleusercontent.com/pcsb/AEecphaBft_zxvsVC9zecjVa411SqP6_iyEqYuvnROnZQO8_QdqNkvLpuE-1Z_cfbQ_2lfQIGR-eRctXfYWG16i-ICeDFiICKg=w1296-h728",
       "sourceUrl": "https://play.google.com/store/apps/details?id=gridplus.busjam.carpuzzle",
       "credit": "Lumi Games / Google Play",
       "caption": "Bus Fever Party! 的 Google Play 商店展示画面 1"
     },
     {
-      "url": "https://play-lh.googleusercontent.com/P5X4m-dDF31hnhlQvGE1L3MAJonj8KmnQQxj4nQl77Eg8kI2K-XFLu3UGStPC7hgP7VMrTf8ieurxA-rqdukwQ=w480-h960",
+      "url": "https://play-lh.googleusercontent.com/yz0Qa5YEn5VVXZ2PmB74ZCMnJ6FRNFTsYRH-9es617SGcDqZVdFF03c-5gD6XIr_s6FNWTIiffmyicPeHWae=w1052-h592",
       "sourceUrl": "https://play.google.com/store/apps/details?id=gridplus.busjam.carpuzzle",
       "credit": "Lumi Games / Google Play",
       "caption": "Bus Fever Party! 的 Google Play 商店展示画面 2"
     },
     {
-      "url": "https://play-lh.googleusercontent.com/OBVqgRK7eerY0GPfK8AOzitu5oE9ecC6kG4kURTCb1K41gpqVsN0WjmJwJh-wX8vILzpcc1kYHt56aLN2g=w48-h16",
+      "url": "https://play-lh.googleusercontent.com/okjjJ2E_DEWZTWRZUPGW-F7F_CYviKp2IGyWqtEdgj-NNbRHBaBv-M9R9DQXKyw_-LoUyA3KHjqIIbTiJr70Jg=w1052-h592",
       "sourceUrl": "https://play.google.com/store/apps/details?id=gridplus.busjam.carpuzzle",
       "credit": "Lumi Games / Google Play",
       "caption": "Bus Fever Party! 的 Google Play 商店展示画面 3"
     },
     {
-      "url": "https://play-lh.googleusercontent.com/OBVqgRK7eerY0GPfK8AOzitu5oE9ecC6kG4kURTCb1K41gpqVsN0WjmJwJh-wX8vILzpcc1kYHt56aLN2g=w96-h32",
+      "url": "https://play-lh.googleusercontent.com/gLRbwS_5wESuJV263HjWZ9GAYkrSbh3qUkGpqAdKpCNpB7oWTvKvR3qOtto1WaLBQla-R97eWMFc_NSJNP8zDec=w1052-h592",
       "sourceUrl": "https://play.google.com/store/apps/details?id=gridplus.busjam.carpuzzle",
       "credit": "Lumi Games / Google Play",
       "caption": "Bus Fever Party! 的 Google Play 商店展示画面 4"
@@ -62,11 +41,17 @@
       "url": "https://play-lh.googleusercontent.com/Y8o_aXb8tfVFjYJiCdz3qAf4pXJGgxSorXDSKqw9AMVpdzv98hpL4-SiKxyfODjaPOtU1HY6_dGg28u--akF=w1052-h592",
       "sourceUrl": "https://play.google.com/store/apps/details?id=gridplus.busjam.carpuzzle",
       "credit": "Lumi Games / Google Play",
+      "caption": "Bus Fever Party! 的 Google Play 商店展示画面 5"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/8Twwx-UN-cTVBpaP1clB2zsPejQ7C1Df9taPesMuda6fyooD2vdHGUjZ7E9TE9Z_usuEz3zjGqDKBIoIoDGxQA=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=gridplus.busjam.carpuzzle",
+      "credit": "Lumi Games / Google Play",
       "caption": "Bus Fever Party! 的 Google Play 商店展示画面 6"
     }
   ],
   "analysis": {
-    "coreLoop": "玩家先读停车场里车辆的方向和阻挡关系，再点选路径已打通的车。车辆驶出时会接载环形乘客队列中的同色乘客；错颜色的车可能占住候车位，或把可用路线留给不合适的后续车辆。关卡要求清空车辆并满足乘客颜色需求，因此每一步同时解决“谁能开出去”和“现在需要哪种颜色”。Google Play 说明目标为疏通车流、匹配乘客、送出所有巴士，并提供助推器处理卡局。玩家的正向评价进一步指出，保留最后一个等待位、提前安排颜色顺序是高阶策略。",
+    "coreLoop": "按车头方向和阻挡关系规划离场次序，再匹配乘客颜色与巴士。",
     "onboarding": "基本操作是点选车辆，点击次数少、目标直观，彩色乘客和车身便于建立匹配关系，玩家很快能体验到清空一条路线的反馈。真正需要教学的是队列的颜色顺序、车辆方向和候车位容量如何互相约束；如果只强调“把车开出去”，新手容易过早消耗缓冲位。评论里有人称游戏容易上手但高阶需要提前数步，有人则表示约十几关后就要依赖助推器或广告。商店没有提供首轮教学的逐屏细节，因此这里把初期教学改进视为设计建议，而不是已确认流程。",
     "progression": "关卡编号和不断变复杂的停车格局构成主线推进，玩家逐渐遇到更多颜色、交错方向、拥挤路线和乘客先后顺序。商店宣称有连续 bus jam / bus sort 关卡并提供助推器，但没有公开完整关卡总量或官方难度曲线。玩家评论对后期变化意见不一：有人喜欢需要三步预判的网格堵塞，也有人报告数百关后重复旧布局，或者某些局面无法只靠合理顺序解决。2026-12-17 商店更新加入云端存档、色盲模式和更多语言，改善跨设备进度延续和颜色辨识支持；这些更新是可用性功能，不等于新增了关卡玩法。",
     "monetization": "Google Play 标记游戏含广告和应用内购买。商店评价提到可选择看奖励广告换取额外积分或助推器，但即使拒绝奖励广告仍可能遇到插屏；一些玩家称大约后期每关结算后都会出现广告。困难局的额外停车位、解堵或重排类帮助能直接影响可解性，所以奖励视频与核心挑战贴得很近。玩家评论中既有人认为助推器只是便利，也有人判断个别关卡必须加位或连续看广告才能过；这些是用户体验，不足以证明所有关卡均为付费门槛。部分评论还说买过去广告后仍必须看助推器广告，说明“移除广告”的预期可能与奖励视频的区别不够清楚。",
@@ -74,53 +59,44 @@
     "presentation": "明亮的 3D 巴士、卡通乘客和拥挤停车场让主题一看就懂；车辆箭头、空车位、候车队列把路径和容量状态放在同一屏幕。每次正确放行同时带走同色乘客，提供交通疏通和颜色清空两种反馈。Google Play 最新更新列出色盲模式，表明开发者新增了辅助辨色选项；仅有颜色标签的界面仍应以形状或符号区分，避免颜色相近时增加错误。商店图片强调明快巴士派对感，但玩家对强制广告的负面反馈显示，视觉上的轻松感和会话节奏之间可能出现明显落差。",
     "audience": "适合喜欢停车场解堵、颜色排序、短局规划和轻度数步推演的手机玩家；单人和离线标签也支持不依赖社交的碎片游玩。只需点选车辆的操作降低了动作门槛，但局面要求玩家同时追踪出口方向、乘客队列、颜色需求和缓冲位，因此后期并非纯放置或随手点。对广告敏感、讨厌重复棋盘或不喜欢助推器影响通关节奏的人，可能更早流失。色盲模式增加了颜色辨识支持，但不代表已覆盖所有视觉无障碍需求。",
     "strengths": [
-      "路径疏通和乘客颜色匹配共享同一辆车，把两种熟悉的休闲谜题自然合成一个动作闭环。",
-      "候车位容量和乘客队列顺序让每次放行有可见后果，简单点按之上能产生提前规划的深度。",
-      "明亮车辆、方向箭头和候车队列把目标放在同一屏幕，正确匹配后的清空反馈直接。",
-      "单人、离线玩法降低进入门槛；云存档与色盲模式分别改善进度延续和颜色辨识。"
+      "玩家认为车辆顺序需要策略，早期关卡有趣。",
+      "核心目标清楚，适合短时解题。"
     ],
     "risks": [
-      "玩家报告关卡难度在较早阶段就陡升，并称有些布局需要额外停车位或助推器；公平感取决于每局是否存在清楚且可复现的纯策略解。",
-      "奖励广告和插屏都可能出现在核心解谜循环中，若拒看奖励广告后仍被插播，玩家会觉得选择是名义上的。",
-      "停车位有限、公交路线阻挡和乘客颜色顺序叠加后，失败原因可能难以辨认；需要让系统清楚指出是哪种资源耗尽。",
-      "长期玩家报告布局重复、旧关卡回收和高等级难以通关，会削弱连续编号带来的新鲜感。",
-      "有用户报告购买去广告或更换设备后仍丢失进度，云存档虽然是近期新增功能，但实际同步可靠性仍应持续观察。"
-    ]
+      "玩家称十余关后难度和增益/广告要求陡升。",
+      "强制广告、广告内容和进度 bug 破坏体验。"
+    ],
+    "evidenceBasis": "玩法描述来自官方商店页及公开截图；玩家反馈来自下列注明日期的评价样本样本。首局流程与长期留存机制未能由静态商店信息完全验证，相关判断按设计推断理解。"
   },
   "feedback": {
-    "summary": "截至 2026-12-21，Google Play 主信息区约显示 4.0 星和 83.1K 条评价；同页评价分区显示 3.9 星和 78.9K 条，AppBrain 较早抓取则为 3.93 星、约 66K 条，因此这些是不同时间/模块的动态计数，不能当作同一冻结样本。近期可见评价认可颜色匹配和停车规划带来的思考感，也集中抱怨插屏过密、后期关卡疑似需要奖励广告/助推器、布局重复和云存档丢档。评论页面是自选展示样本，不是随机抽样，无法据此估算问题发生比例。",
+    "summary": "截至 2026-12-21，Google Play 页面返回的 20 条页面展示的公开评价中，按 4–5 星与 1–2 星各抽取最多 3 条归纳；商家回复未作为玩家评价。样本非随机抽样。正面主题：玩家认为车辆顺序需要策略，早期关卡有趣。；核心目标清楚，适合短时解题。；负面主题：玩家称十余关后难度和增益/广告要求陡升。；强制广告、广告内容和进度 bug 破坏体验。",
     "positiveThemes": [
-      "玩家喜欢颜色匹配与停车场解堵结合，认为清空一关后有明显满足感。",
-      "部分评价称基础规则容易学会，但高关卡需要预判几步并保留关键候车位，能提供轻策略挑战。",
-      "游戏可用于短时间消遣；玩家认可明亮画面、可爱的车辆主题和开局阶段的关卡乐趣。"
+      "玩家认为车辆顺序需要策略，早期关卡有趣。",
+      "核心目标清楚，适合短时解题。"
     ],
     "negativeThemes": [
-      "Google Play 近期评论抱怨通关后仍被插播广告，拒绝换额外积分的奖励广告也未必能避开插屏。",
-      "有玩家称约十几关或进入较高关卡后，关卡难以在不看广告/不使用助推器的情况下通过。",
-      "AppBrain 评论样本里有人称到 200 级后每局需看多条广告，也有人表示更换设备后付费去广告账号的进度回到第 1 关。",
-      "跨平台评论补充提到高等级布局重复、计分和奖励成本不清；这些是 iOS 评论，不用于估算 Google Play 评论比例。"
+      "玩家称十余关后难度和增益/广告要求陡升。",
+      "强制广告、广告内容和进度 bug 破坏体验。"
     ],
+    "sample": {
+      "capturedAt": "2026-12-21",
+      "sampleSize": 20,
+      "method": "Google Play 页面返回的 20 条页面展示的公开评价中，按 4–5 星与 1–2 星各抽取最多 3 条归纳；商家回复未作为玩家评价。样本非随机抽样。"
+    },
     "sources": [
       {
-        "label": "Google Play 美国官方页面：玩家评价",
-        "url": "https://play.google.com/store/apps/details?gl=US&hl=en&id=gridplus.busjam.carpuzzle",
-        "date": "页面于 2026-12-21 检查；可见评价包含 2026-09-16、2026-09-18、2026-12-16 和 2026-12-19 发布的内容",
+        "label": "Google Play 可见评价",
+        "url": "https://play.google.com/store/apps/details?id=gridplus.busjam.carpuzzle&showAllReviews=true&hl=en_US",
+        "date": "2026-12-21 抽样",
         "accessedAt": "2026-12-21",
-        "supports": "玩家对前期乐趣、颜色与交通谜题、广告插播、约十几关后的难度和助推器需求的公开反馈。"
+        "supports": "页面中近期玩家文字评价及其星级；总结主题，不逐字引用。"
       },
       {
-        "label": "AppBrain Bus Fever Party! 页面：Google Play 评价摘录",
-        "url": "https://www.appbrain.com/app/bus-fever-car-jam-escape/gridplus.busjam.carpuzzle",
-        "date": "页面摘录日期包括 2026-10-19、2026-10-31 和 2026-11-09；访问于 2026-12-21",
+        "label": "Google Play 官方商店页",
+        "url": "https://play.google.com/store/apps/details?id=gridplus.busjam.carpuzzle",
+        "date": "2026-12-21",
         "accessedAt": "2026-12-21",
-        "supports": "玩家对颜色匹配策略的正向体验，以及高关卡广告频率、付费去广告后的进度恢复问题；样本由第三方选择展示。"
-      },
-      {
-        "label": "Apple App Store 跨平台评价（补充）",
-        "url": "https://apps.apple.com/us/app/bus-fever-party/id6746743297",
-        "date": "页面访问于 2026-12-21；可见评论日期包括 2026-11-26 和 2026-12-13",
-        "accessedAt": "2026-12-21",
-        "supports": "跨平台玩家对高关卡布局重复、奖励成本、广告频率与分数规则的补充观察，不用作 Google Play 评分或评论代表性证据。"
+        "supports": "游戏名称、开发者、玩法简介、当前公开评分和商店截图。"
       }
     ]
   },
@@ -152,5 +128,6 @@
     "sourceUrl": "https://play.google.com/store/apps/details?id=gridplus.busjam.carpuzzle",
     "credit": "Lumi Games / Google Play",
     "alt": "Bus Fever Party! 商店图标"
-  }
+  },
+  "ratingSnapshotDate": "2026-12-21"
 }

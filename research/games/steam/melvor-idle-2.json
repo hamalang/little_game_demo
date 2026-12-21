@@ -1,0 +1,133 @@
+{
+  "id": "steam-melvor-idle-2",
+  "market": "steam",
+  "rank": 10,
+  "rankContext": "固定美国休闲游戏研究队列原始位置 #10；快照日期 2026-12-21。",
+  "snapshotDate": "2026-12-21",
+  "title": "Melvor Idle 2: A RuneScape Adventure",
+  "developer": "Games by Malcs",
+  "storeUrl": "https://store.steampowered.com/app/3218350/",
+  "genre": "放置技能 RPG",
+  "subgenre": "离线练习 RuneScape 技能并推进战斗、任务和采集",
+  "summary": "《Melvor Idle 2: A RuneScape Adventure》是放置技能 RPG。安排采矿、制造、战斗等技能队列，离线积累结果后升级技能并解锁任务。 榜单队列第 10 位（快照 2026-12-21）。",
+  "rating": "Overwhelmingly Positive",
+  "ratingCount": "2,504 条 Steam 评价（2395 正面 / 109 负面）",
+  "analysis": {
+    "coreLoop": "安排采矿、制造、战斗等技能队列，离线积累结果后升级技能并解锁任务。",
+    "onboarding": "官方商店页可确认的起始动作是：安排采矿、制造、战斗等技能队列，离线积累结果后升级技能并解锁任务。 商店描述从一次点击/操作和立即可见的产出开始。设计判断：尽快展示第一次升级和自动化转折，是理解放置循环的关键；未公开的教程流程不作事实断言。",
+    "progression": "设计推断：手动点击应尽早转化为自动产出，再用技能/生产分支和重生层提供长线选择；反馈指出过慢收益会削弱循环。 当前证据中，玩家喜欢技能深度、音乐美术和睡眠期间的成长。",
+    "monetization": "Steam 商店将本作作为付费游戏发行；商店未标记应用内购买或广告；商业化应按一次性购买后的内容价值衡量。近期玩家反馈另外指出：评论抱怨后期成长缓慢、奖励幅度小。",
+    "retention": "可见回访理由来自安排采矿、制造、战斗等技能队列，离线积累结果后升级技能并解锁任务。 玩家近期正面评价提到：玩家喜欢技能深度、音乐美术和睡眠期间的成长。。 这是基于商店信息和有限评价样本的设计判断，不代表所有玩家的动机。",
+    "presentation": "官方商店图文把主要视觉焦点放在放置技能 RPG的操作结果上；本作的辨识度由“安排采矿、制造、战斗等技能队列，离线积累结果后升级技能并解锁任务。”这一明确画面目标支撑。静态截图能证明主题与界面层级，不能证明动画手感、音效质量或帧率。",
+    "audience": "喜欢长期数值成长、离线产出和优化效率的玩家；期待持续手动操作或快速结果的人可能觉得过于空闲。",
+    "strengths": [
+      "玩家喜欢技能深度、音乐美术和睡眠期间的成长。",
+      "多个技能让回访时总有新目标。"
+    ],
+    "risks": [
+      "评论抱怨后期成长缓慢、奖励幅度小。",
+      "有玩家称它像前作重制，价格/抢先体验完成度也受质疑。"
+    ],
+    "evidenceBasis": "玩法描述来自官方商店页及公开截图；玩家反馈来自下列注明日期的近期评价样本。首局流程与长期留存机制未能由静态商店信息完全验证，相关判断按设计推断理解。"
+  },
+  "feedback": {
+    "summary": "截至 2026-12-21，Steam 评价服务记录 2,504 条总体评价（Overwhelmingly Positive）；同时读取最近 20 条英文评价，并分别查看最多 4 条正面/负面近期样本。小样本和英文筛选不代表全部玩家。正面主题：玩家喜欢技能深度、音乐美术和睡眠期间的成长。；多个技能让回访时总有新目标。；负面主题：评论抱怨后期成长缓慢、奖励幅度小。；有玩家称它像前作重制，价格/抢先体验完成度也受质疑。",
+    "positiveThemes": [
+      "玩家喜欢技能深度、音乐美术和睡眠期间的成长。",
+      "多个技能让回访时总有新目标。"
+    ],
+    "negativeThemes": [
+      "评论抱怨后期成长缓慢、奖励幅度小。",
+      "有玩家称它像前作重制，价格/抢先体验完成度也受质疑。"
+    ],
+    "sample": {
+      "capturedAt": "2026-12-21",
+      "sampleSize": 20,
+      "method": "Steam 评价服务记录 2,504 条总体评价（Overwhelmingly Positive）；同时读取最近 20 条英文评价，并分别查看最多 4 条正面/负面近期样本。小样本和英文筛选不代表全部玩家。"
+    },
+    "sources": [
+      {
+        "label": "Steam Community 近期评价",
+        "url": "https://steamcommunity.com/app/3218350/reviews/?filterLanguage=english&browsefilter=mostrecent",
+        "date": "2026-12-21 抽样",
+        "accessedAt": "2026-12-21",
+        "supports": "最近英文玩家评价；正负面样本用于发现主题，不代表总体比例。"
+      },
+      {
+        "label": "Steam 用户评价 API 文档",
+        "url": "https://partner.steamgames.com/doc/webapi/IUserReviewsService",
+        "date": "2026-12-21",
+        "accessedAt": "2026-12-21",
+        "supports": "评价总数、正负面合计及近期样本的官方接口说明。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "市场榜单来源",
+      "url": "https://steamdb.info/charts/?tagid=597",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "固定研究队列中的原始位置 #10。"
+    },
+    {
+      "label": "官方商店产品页",
+      "url": "https://store.steampowered.com/app/3218350/",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "产品名称、开发者、商店描述、分类和公开素材入口。"
+    },
+    {
+      "label": "玩家评价入口",
+      "url": "https://steamcommunity.com/app/3218350/reviews/?filterLanguage=english&browsefilter=mostrecent",
+      "date": "2026-12-21 页面抽样",
+      "accessedAt": "2026-12-21",
+      "supports": "读取 Steam Community 近期页面的 10 条可见评价（Recommended 10 / Not Recommended 0）；页面只显示月日，主题按文本归纳。"
+    }
+  ],
+  "artwork": {
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218350/21b3f6881a12eef86b7c17b21640b396f3510f92/header.jpg?t=1797563951",
+    "sourceUrl": "https://store.steampowered.com/app/3218350/",
+    "credit": "Jagex / Steam Store",
+    "alt": "Melvor Idle 2: A RuneScape Adventure Steam 商店图"
+  },
+  "images": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218350/8f1a15d4151ad09f0ea85d2792afbb6e3f25bc29/ss_8f1a15d4151ad09f0ea85d2792afbb6e3f25bc29.1920x1080.jpg?t=1797563951",
+      "sourceUrl": "https://store.steampowered.com/app/3218350/",
+      "credit": "Jagex / Steam Store",
+      "caption": "Melvor Idle 2: A RuneScape Adventure 的 Steam 游戏画面 1"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218350/021a82f96407a54a5c8ae3bba078e8c87d661f47/ss_021a82f96407a54a5c8ae3bba078e8c87d661f47.1920x1080.jpg?t=1797563951",
+      "sourceUrl": "https://store.steampowered.com/app/3218350/",
+      "credit": "Jagex / Steam Store",
+      "caption": "Melvor Idle 2: A RuneScape Adventure 的 Steam 游戏画面 2"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218350/13c1d03d48b8ff88f1f3d92c6683c98ebe22aa8d/ss_13c1d03d48b8ff88f1f3d92c6683c98ebe22aa8d.1920x1080.jpg?t=1797563951",
+      "sourceUrl": "https://store.steampowered.com/app/3218350/",
+      "credit": "Jagex / Steam Store",
+      "caption": "Melvor Idle 2: A RuneScape Adventure 的 Steam 游戏画面 3"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218350/5bdec0741f58da9e59269b4a4ff8df0e1e16cd0a/ss_5bdec0741f58da9e59269b4a4ff8df0e1e16cd0a.1920x1080.jpg?t=1797563951",
+      "sourceUrl": "https://store.steampowered.com/app/3218350/",
+      "credit": "Jagex / Steam Store",
+      "caption": "Melvor Idle 2: A RuneScape Adventure 的 Steam 游戏画面 4"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218350/4ab340e7f45e2418d96bd78254bd082b966297b8/ss_4ab340e7f45e2418d96bd78254bd082b966297b8.1920x1080.jpg?t=1797563951",
+      "sourceUrl": "https://store.steampowered.com/app/3218350/",
+      "credit": "Jagex / Steam Store",
+      "caption": "Melvor Idle 2: A RuneScape Adventure 的 Steam 游戏画面 5"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3218350/6302722f42ad1e4cddec8e0661d88f03ce37ca46/ss_6302722f42ad1e4cddec8e0661d88f03ce37ca46.1920x1080.jpg?t=1797563951",
+      "sourceUrl": "https://store.steampowered.com/app/3218350/",
+      "credit": "Jagex / Steam Store",
+      "caption": "Melvor Idle 2: A RuneScape Adventure 的 Steam 游戏画面 6"
+    }
+  ],
+  "ratingSnapshotDate": "2026-12-21"
+}

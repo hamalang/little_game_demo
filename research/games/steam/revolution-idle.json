@@ -1,0 +1,133 @@
+{
+  "id": "steam-revolution-idle",
+  "market": "steam",
+  "rank": 29,
+  "rankContext": "固定美国休闲游戏研究队列原始位置 #29；快照日期 2026-12-21。",
+  "snapshotDate": "2026-12-21",
+  "title": "Revolution Idle",
+  "developer": "Oni Gaming; Nu Games",
+  "storeUrl": "https://store.steampowered.com/app/2763740/",
+  "genre": "放置增量",
+  "subgenre": "旋转增长数值、跨越重生层并解锁自动化系统",
+  "summary": "《Revolution Idle》是放置增量。从旋转/数值提升开始，逐步解锁星系、卡牌和多层 prestige/自动化。 榜单队列第 29 位（快照 2026-12-21）。",
+  "rating": "Very Positive",
+  "ratingCount": "7,929 条 Steam 评价（6837 正面 / 1092 负面）",
+  "analysis": {
+    "coreLoop": "从旋转/数值提升开始，逐步解锁星系、卡牌和多层 prestige/自动化。",
+    "onboarding": "官方商店页可确认的起始动作是：从旋转/数值提升开始，逐步解锁星系、卡牌和多层 prestige/自动化。 商店描述从一次点击/操作和立即可见的产出开始。设计判断：尽快展示第一次升级和自动化转折，是理解放置循环的关键；未公开的教程流程不作事实断言。",
+    "progression": "设计推断：手动点击应尽早转化为自动产出，再用技能/生产分支和重生层提供长线选择；反馈指出过慢收益会削弱循环。 当前证据中，玩家喜欢轻松点击和从简单循环解锁多层系统。",
+    "monetization": "Steam 商店将本作标为免费游玩；商店同时标记应用内购买，桌面端没有手机插屏广告机制。近期玩家反馈另外指出：部分玩家认为游戏过于 idle、主动决策不足。",
+    "retention": "可见回访理由来自从旋转/数值提升开始，逐步解锁星系、卡牌和多层 prestige/自动化。 玩家近期正面评价提到：玩家喜欢轻松点击和从简单循环解锁多层系统。。 这是基于商店信息和有限评价样本的设计判断，不代表所有玩家的动机。",
+    "presentation": "官方商店图文把主要视觉焦点放在放置增量的操作结果上；本作的辨识度由“从旋转/数值提升开始，逐步解锁星系、卡牌和多层 prestige/自动化。”这一明确画面目标支撑。静态截图能证明主题与界面层级，不能证明动画手感、音效质量或帧率。",
+    "audience": "喜欢长期数值成长、离线产出和优化效率的玩家；期待持续手动操作或快速结果的人可能觉得过于空闲。",
+    "strengths": [
+      "玩家喜欢轻松点击和从简单循环解锁多层系统。",
+      "离线成长与自动化带来可持续目标。"
+    ],
+    "risks": [
+      "部分玩家认为游戏过于 idle、主动决策不足。",
+      "近期更新质量和高阶进度过慢受到批评。"
+    ],
+    "evidenceBasis": "玩法描述来自官方商店页及公开截图；玩家反馈来自下列注明日期的近期评价样本。首局流程与长期留存机制未能由静态商店信息完全验证，相关判断按设计推断理解。"
+  },
+  "feedback": {
+    "summary": "截至 2026-12-21，Steam 评价服务记录 7,929 条总体评价（Very Positive）；同时读取最近 20 条英文评价，并分别查看最多 4 条正面/负面近期样本。小样本和英文筛选不代表全部玩家。正面主题：玩家喜欢轻松点击和从简单循环解锁多层系统。；离线成长与自动化带来可持续目标。；负面主题：部分玩家认为游戏过于 idle、主动决策不足。；近期更新质量和高阶进度过慢受到批评。",
+    "positiveThemes": [
+      "玩家喜欢轻松点击和从简单循环解锁多层系统。",
+      "离线成长与自动化带来可持续目标。"
+    ],
+    "negativeThemes": [
+      "部分玩家认为游戏过于 idle、主动决策不足。",
+      "近期更新质量和高阶进度过慢受到批评。"
+    ],
+    "sample": {
+      "capturedAt": "2026-12-21",
+      "sampleSize": 20,
+      "method": "Steam 评价服务记录 7,929 条总体评价（Very Positive）；同时读取最近 20 条英文评价，并分别查看最多 4 条正面/负面近期样本。小样本和英文筛选不代表全部玩家。"
+    },
+    "sources": [
+      {
+        "label": "Steam Community 近期评价",
+        "url": "https://steamcommunity.com/app/2763740/reviews/?filterLanguage=english&browsefilter=mostrecent",
+        "date": "2026-12-21 抽样",
+        "accessedAt": "2026-12-21",
+        "supports": "最近英文玩家评价；正负面样本用于发现主题，不代表总体比例。"
+      },
+      {
+        "label": "Steam 用户评价 API 文档",
+        "url": "https://partner.steamgames.com/doc/webapi/IUserReviewsService",
+        "date": "2026-12-21",
+        "accessedAt": "2026-12-21",
+        "supports": "评价总数、正负面合计及近期样本的官方接口说明。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "市场榜单来源",
+      "url": "https://steamdb.info/charts/?tagid=597",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "固定研究队列中的原始位置 #29。"
+    },
+    {
+      "label": "官方商店产品页",
+      "url": "https://store.steampowered.com/app/2763740/",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "产品名称、开发者、商店描述、分类和公开素材入口。"
+    },
+    {
+      "label": "玩家评价入口",
+      "url": "https://steamcommunity.com/app/2763740/reviews/?filterLanguage=english&browsefilter=mostrecent",
+      "date": "2026-12-21 页面抽样",
+      "accessedAt": "2026-12-21",
+      "supports": "读取 Steam Community 近期页面的 10 条可见评价（Recommended 6 / Not Recommended 4）；页面只显示月日，主题按文本归纳。"
+    }
+  ],
+  "artwork": {
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2763740/header.jpg?t=1778316938",
+    "sourceUrl": "https://store.steampowered.com/app/2763740/",
+    "credit": "Oni Gaming / Steam Store",
+    "alt": "Revolution Idle Steam 商店图"
+  },
+  "images": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2763740/67cbdf916a3f4d14a19176b864abf9c12a95e9bf/ss_67cbdf916a3f4d14a19176b864abf9c12a95e9bf.1920x1080.jpg?t=1778316938",
+      "sourceUrl": "https://store.steampowered.com/app/2763740/",
+      "credit": "Oni Gaming / Steam Store",
+      "caption": "Revolution Idle 的 Steam 游戏画面 1"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2763740/15db20ca04b78d4c0413eac91d9f0368852723ea/ss_15db20ca04b78d4c0413eac91d9f0368852723ea.1920x1080.jpg?t=1778316938",
+      "sourceUrl": "https://store.steampowered.com/app/2763740/",
+      "credit": "Oni Gaming / Steam Store",
+      "caption": "Revolution Idle 的 Steam 游戏画面 2"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2763740/a1761b218fe5c648395b5aa330825fc4d90640d9/ss_a1761b218fe5c648395b5aa330825fc4d90640d9.1920x1080.jpg?t=1778316938",
+      "sourceUrl": "https://store.steampowered.com/app/2763740/",
+      "credit": "Oni Gaming / Steam Store",
+      "caption": "Revolution Idle 的 Steam 游戏画面 3"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2763740/ad246b55bd9eec8e0621acc9af124c955d3bd013/ss_ad246b55bd9eec8e0621acc9af124c955d3bd013.1920x1080.jpg?t=1778316938",
+      "sourceUrl": "https://store.steampowered.com/app/2763740/",
+      "credit": "Oni Gaming / Steam Store",
+      "caption": "Revolution Idle 的 Steam 游戏画面 4"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2763740/ae248f767512af173e988d714287bfbd85018e88/ss_ae248f767512af173e988d714287bfbd85018e88.1920x1080.jpg?t=1778316938",
+      "sourceUrl": "https://store.steampowered.com/app/2763740/",
+      "credit": "Oni Gaming / Steam Store",
+      "caption": "Revolution Idle 的 Steam 游戏画面 5"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2763740/43881c6403ddc562e7cab349368b1224d7969e8d/ss_43881c6403ddc562e7cab349368b1224d7969e8d.1920x1080.jpg?t=1778316938",
+      "sourceUrl": "https://store.steampowered.com/app/2763740/",
+      "credit": "Oni Gaming / Steam Store",
+      "caption": "Revolution Idle 的 Steam 游戏画面 6"
+    }
+  ],
+  "ratingSnapshotDate": "2026-12-21"
+}

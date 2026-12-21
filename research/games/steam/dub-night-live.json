@@ -1,0 +1,133 @@
+{
+  "id": "steam-dub-night-live",
+  "market": "steam",
+  "rank": 25,
+  "rankContext": "固定美国休闲游戏研究队列原始位置 #25；快照日期 2026-12-21。",
+  "snapshotDate": "2026-12-21",
+  "title": "Dub Night Live",
+  "developer": "Dubster Games",
+  "storeUrl": "https://store.steampowered.com/app/5099290/",
+  "genre": "多人配音派对",
+  "subgenre": "为静音片段分配角色、录制配音并共同回看成品",
+  "summary": "《Dub Night Live》是多人配音派对。多人同时给同一段视频配音，再观看混剪结果并创建自制片段。 榜单队列第 25 位（快照 2026-12-21）。",
+  "rating": "Very Positive",
+  "ratingCount": "424 条 Steam 评价（399 正面 / 25 负面）",
+  "analysis": {
+    "coreLoop": "多人同时给同一段视频配音，再观看混剪结果并创建自制片段。",
+    "onboarding": "官方商店页可确认的起始动作是：多人同时给同一段视频配音，再观看混剪结果并创建自制片段。 商店描述先说明人数/胜负或合作目标。设计判断：把角色目标、讨论规则和开局动作压缩在首局，才能避免新玩家被社交流程劝退。",
+    "progression": "设计推断：一局应快速解释角色目标，压缩等待并尽快进入讨论/表演；在线稳定性和好友连接是体验组成部分。 当前证据中，玩家觉得朋友一起配音很有趣，低价体验易分享。",
+    "monetization": "Steam 商店将本作作为付费游戏发行；商店未标记应用内购买或广告；商业化应按一次性购买后的内容价值衡量。近期玩家反馈另外指出：近期低评集中报告 bug 和片段声音不自然。",
+    "retention": "可见回访理由来自多人同时给同一段视频配音，再观看混剪结果并创建自制片段。 玩家近期正面评价提到：玩家觉得朋友一起配音很有趣，低价体验易分享。。 这是基于商店信息和有限评价样本的设计判断，不代表所有玩家的动机。",
+    "presentation": "官方商店图文把主要视觉焦点放在多人配音派对的操作结果上；本作的辨识度由“多人同时给同一段视频配音，再观看混剪结果并创建自制片段。”这一明确画面目标支撑。静态截图能证明主题与界面层级，不能证明动画手感、音效质量或帧率。",
+    "audience": "喜欢和朋友一起讨论、表演或淘汰对手的玩家；依赖在线连接，单人玩家的内容可能有限。",
+    "strengths": [
+      "玩家觉得朋友一起配音很有趣，低价体验易分享。",
+      "编辑器支持反复制作新片段。"
+    ],
+    "risks": [
+      "近期低评集中报告 bug 和片段声音不自然。",
+      "流程稳定性会直接破坏多人聚会体验。"
+    ],
+    "evidenceBasis": "玩法描述来自官方商店页及公开截图；玩家反馈来自下列注明日期的近期评价样本。首局流程与长期留存机制未能由静态商店信息完全验证，相关判断按设计推断理解。"
+  },
+  "feedback": {
+    "summary": "截至 2026-12-21，Steam 评价服务记录 424 条总体评价（Very Positive）；同时读取最近 20 条英文评价，并分别查看最多 4 条正面/负面近期样本。小样本和英文筛选不代表全部玩家。正面主题：玩家觉得朋友一起配音很有趣，低价体验易分享。；编辑器支持反复制作新片段。；负面主题：近期低评集中报告 bug 和片段声音不自然。；流程稳定性会直接破坏多人聚会体验。",
+    "positiveThemes": [
+      "玩家觉得朋友一起配音很有趣，低价体验易分享。",
+      "编辑器支持反复制作新片段。"
+    ],
+    "negativeThemes": [
+      "近期低评集中报告 bug 和片段声音不自然。",
+      "流程稳定性会直接破坏多人聚会体验。"
+    ],
+    "sample": {
+      "capturedAt": "2026-12-21",
+      "sampleSize": 20,
+      "method": "Steam 评价服务记录 424 条总体评价（Very Positive）；同时读取最近 20 条英文评价，并分别查看最多 4 条正面/负面近期样本。小样本和英文筛选不代表全部玩家。"
+    },
+    "sources": [
+      {
+        "label": "Steam Community 近期评价",
+        "url": "https://steamcommunity.com/app/5099290/reviews/?filterLanguage=english&browsefilter=mostrecent",
+        "date": "2026-12-21 抽样",
+        "accessedAt": "2026-12-21",
+        "supports": "最近英文玩家评价；正负面样本用于发现主题，不代表总体比例。"
+      },
+      {
+        "label": "Steam 用户评价 API 文档",
+        "url": "https://partner.steamgames.com/doc/webapi/IUserReviewsService",
+        "date": "2026-12-21",
+        "accessedAt": "2026-12-21",
+        "supports": "评价总数、正负面合计及近期样本的官方接口说明。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "市场榜单来源",
+      "url": "https://steamdb.info/charts/?tagid=597",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "固定研究队列中的原始位置 #25。"
+    },
+    {
+      "label": "官方商店产品页",
+      "url": "https://store.steampowered.com/app/5099290/",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "产品名称、开发者、商店描述、分类和公开素材入口。"
+    },
+    {
+      "label": "玩家评价入口",
+      "url": "https://steamcommunity.com/app/5099290/reviews/?filterLanguage=english&browsefilter=mostrecent",
+      "date": "2026-12-21 页面抽样",
+      "accessedAt": "2026-12-21",
+      "supports": "读取 Steam Community 近期页面的 10 条可见评价（Recommended 9 / Not Recommended 1）；页面只显示月日，主题按文本归纳。"
+    }
+  ],
+  "artwork": {
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099290/3e685d2a2a8486df03dd001edf581a792597ff5a/header.jpg?t=1797259176",
+    "sourceUrl": "https://store.steampowered.com/app/5099290/",
+    "credit": "Dubster Games / Steam Store",
+    "alt": "Dub Night Live Steam 商店图"
+  },
+  "images": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099290/7f14f313a6a5007a5894bb6025af5b38f08df82a/ss_7f14f313a6a5007a5894bb6025af5b38f08df82a.1920x1080.jpg?t=1797259176",
+      "sourceUrl": "https://store.steampowered.com/app/5099290/",
+      "credit": "Dubster Games / Steam Store",
+      "caption": "Dub Night Live 的 Steam 游戏画面 1"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099290/3e83ed15f61dd1431e6d402174a0b7083ab8cbe4/ss_3e83ed15f61dd1431e6d402174a0b7083ab8cbe4.1920x1080.jpg?t=1797259176",
+      "sourceUrl": "https://store.steampowered.com/app/5099290/",
+      "credit": "Dubster Games / Steam Store",
+      "caption": "Dub Night Live 的 Steam 游戏画面 2"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099290/c03cbc27231829fb2abe03a189a769168b14415b/ss_c03cbc27231829fb2abe03a189a769168b14415b.1920x1080.jpg?t=1797259176",
+      "sourceUrl": "https://store.steampowered.com/app/5099290/",
+      "credit": "Dubster Games / Steam Store",
+      "caption": "Dub Night Live 的 Steam 游戏画面 3"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099290/486802ac12872614e12160bf69a0cefd22b3b0c0/ss_486802ac12872614e12160bf69a0cefd22b3b0c0.1920x1080.jpg?t=1797259176",
+      "sourceUrl": "https://store.steampowered.com/app/5099290/",
+      "credit": "Dubster Games / Steam Store",
+      "caption": "Dub Night Live 的 Steam 游戏画面 4"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099290/35342331258597955caf67898d2ea9f20fbdf61a/ss_35342331258597955caf67898d2ea9f20fbdf61a.1920x1080.jpg?t=1797259176",
+      "sourceUrl": "https://store.steampowered.com/app/5099290/",
+      "credit": "Dubster Games / Steam Store",
+      "caption": "Dub Night Live 的 Steam 游戏画面 5"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099290/685636293f84986613d40c532323fefe7565a18e/ss_685636293f84986613d40c532323fefe7565a18e.1920x1080.jpg?t=1797259176",
+      "sourceUrl": "https://store.steampowered.com/app/5099290/",
+      "credit": "Dubster Games / Steam Store",
+      "caption": "Dub Night Live 的 Steam 游戏画面 6"
+    }
+  ],
+  "ratingSnapshotDate": "2026-12-21"
+}

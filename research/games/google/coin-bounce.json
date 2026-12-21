@@ -1,0 +1,133 @@
+{
+  "id": "google-coin-bounce",
+  "market": "google",
+  "rank": 15,
+  "rankContext": "固定美国休闲游戏研究队列原始位置 #15；快照日期 2026-12-20。",
+  "snapshotDate": "2026-12-20",
+  "title": "Coin Bounce",
+  "developer": "Mobsmile Games AS",
+  "storeUrl": "https://play.google.com/store/apps/details?id=com.mobsmile.coinbounce",
+  "genre": "放置弹珠",
+  "subgenre": "投放硬币、观察弹跳并用持续产出升级收益",
+  "summary": "《Coin Bounce》是放置弹珠。每次弹跳产生收益，再把收入投入更高效的投币与增益循环。 榜单队列第 15 位（快照 2026-12-20）。",
+  "rating": "4.1/5",
+  "ratingCount": "13.1K 条 Google Play 评分",
+  "analysis": {
+    "coreLoop": "每次弹跳产生收益，再把收入投入更高效的投币与增益循环。",
+    "onboarding": "官方商店页可确认的起始动作是：每次弹跳产生收益，再把收入投入更高效的投币与增益循环。 商店描述从一次点击/操作和立即可见的产出开始。设计判断：尽快展示第一次升级和自动化转折，是理解放置循环的关键；未公开的教程流程不作事实断言。",
+    "progression": "设计推断：手动点击应尽早转化为自动产出，再用技能/生产分支和重生层提供长线选择；反馈指出过慢收益会削弱循环。 当前证据中，玩家认为金币弹跳循环有黏性。",
+    "monetization": "近期玩家评价直接提及广告压力：强制广告干扰几乎每轮进度，关应用后还有恢复问题。 这类摩擦会影响玩家是否愿意继续尝试；实际展示频次可能因地区、版本和是否购买而异。",
+    "retention": "可见回访理由来自每次弹跳产生收益，再把收入投入更高效的投币与增益循环。 玩家近期正面评价提到：玩家认为金币弹跳循环有黏性。。 这是基于商店信息和有限评价样本的设计判断，不代表所有玩家的动机。",
+    "presentation": "官方商店图文把主要视觉焦点放在放置弹珠的操作结果上；本作的辨识度由“每次弹跳产生收益，再把收入投入更高效的投币与增益循环。”这一明确画面目标支撑。静态截图能证明主题与界面层级，不能证明动画手感、音效质量或帧率。",
+    "audience": "喜欢长期数值成长、离线产出和优化效率的玩家；期待持续手动操作或快速结果的人可能觉得过于空闲。",
+    "strengths": [
+      "玩家认为金币弹跳循环有黏性。",
+      "短操作即可看到数值增长。"
+    ],
+    "risks": [
+      "强制广告干扰几乎每轮进度，关应用后还有恢复问题。",
+      "去广告购买无法连接商店，关卡循环被批评过早结束。"
+    ],
+    "evidenceBasis": "玩法描述来自官方商店页及公开截图；玩家反馈来自下列注明日期的评价样本样本。首局流程与长期留存机制未能由静态商店信息完全验证，相关判断按设计推断理解。"
+  },
+  "feedback": {
+    "summary": "截至 2026-12-21，Google Play 页面返回的 20 条页面展示的公开评价中，按 4–5 星与 1–2 星各抽取最多 3 条归纳；商家回复未作为玩家评价。样本非随机抽样。正面主题：玩家认为金币弹跳循环有黏性。；短操作即可看到数值增长。；负面主题：强制广告干扰几乎每轮进度，关应用后还有恢复问题。；去广告购买无法连接商店，关卡循环被批评过早结束。",
+    "positiveThemes": [
+      "玩家认为金币弹跳循环有黏性。",
+      "短操作即可看到数值增长。"
+    ],
+    "negativeThemes": [
+      "强制广告干扰几乎每轮进度，关应用后还有恢复问题。",
+      "去广告购买无法连接商店，关卡循环被批评过早结束。"
+    ],
+    "sample": {
+      "capturedAt": "2026-12-21",
+      "sampleSize": 20,
+      "method": "Google Play 页面返回的 20 条页面展示的公开评价中，按 4–5 星与 1–2 星各抽取最多 3 条归纳；商家回复未作为玩家评价。样本非随机抽样。"
+    },
+    "sources": [
+      {
+        "label": "Google Play 可见评价",
+        "url": "https://play.google.com/store/apps/details?id=com.mobsmile.coinbounce&showAllReviews=true&hl=en_US",
+        "date": "2026-12-21 抽样",
+        "accessedAt": "2026-12-21",
+        "supports": "页面中近期玩家文字评价及其星级；总结主题，不逐字引用。"
+      },
+      {
+        "label": "Google Play 官方商店页",
+        "url": "https://play.google.com/store/apps/details?id=com.mobsmile.coinbounce",
+        "date": "2026-12-21",
+        "accessedAt": "2026-12-21",
+        "supports": "游戏名称、开发者、玩法简介、当前公开评分和商店截图。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "市场榜单来源",
+      "url": "https://www.appbrain.com/stats/google-play-rankings/top_free/casual/us",
+      "date": "2026-12-20",
+      "accessedAt": "2026-12-20",
+      "supports": "固定研究队列中的原始位置 #15。"
+    },
+    {
+      "label": "官方商店产品页",
+      "url": "https://play.google.com/store/apps/details?id=com.mobsmile.coinbounce",
+      "date": "2026-12-20",
+      "accessedAt": "2026-12-20",
+      "supports": "产品名称、开发者、商店描述、分类和公开素材入口。"
+    },
+    {
+      "label": "玩家评价入口",
+      "url": "https://play.google.com/store/apps/details?id=com.mobsmile.coinbounce&showAllReviews=true",
+      "date": "2026-12-20 页面可见内容",
+      "accessedAt": "2026-12-20",
+      "supports": "评价样本主题的可追溯入口；归纳结果已标注为反馈而非普遍性统计。"
+    }
+  ],
+  "artwork": {
+    "url": "https://play-lh.googleusercontent.com/pcsb/AEecphaHspw38j6zKj8E7OLjcZyX89ZbpAYvYHxzLDkibLex5sHFGUsXPVbt3uhz0M0qDvliVEYFuFRdMaPeRL_Q8dxeBbauXLn7=s0-br30",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=com.mobsmile.coinbounce",
+    "credit": "Mobsmile Games AS / Google Play",
+    "alt": "Coin Bounce 商店图标"
+  },
+  "images": [
+    {
+      "url": "https://play-lh.googleusercontent.com/pcsb/AEecphaCtVqE5Gt5-Xyy7AdI01NCFUziGZ7W2rw5BMKp904KbCezDvNF_LcIyQrb4IJ9GT1ckLo263pzdtPYeyG35f3l0cJ5xLk=w1296-h728",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.mobsmile.coinbounce",
+      "credit": "Mobsmile Games AS / Google Play",
+      "caption": "Coin Bounce 的 Google Play 商店展示画面 1"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/pcsb/AEecphbe8H5HOB7mWBE2RvpNYpodHq1kjA69IPp9X0Eg3rQBzhTQ5TBPFLSsJkUWYniUL114PylLCWNti1ccpkndUvF92-RQ65E=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.mobsmile.coinbounce",
+      "credit": "Mobsmile Games AS / Google Play",
+      "caption": "Coin Bounce 的 Google Play 商店展示画面 2"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/pcsb/AEecphbRzYv3TlDUcxBi2lxL4Sil8H4o8pMd7lCs1IR4VoL_CqJnRi-Umbqe1nCvyE91OcexiThfIdd5DXGzqXGsyQZYJ79FZJBN=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.mobsmile.coinbounce",
+      "credit": "Mobsmile Games AS / Google Play",
+      "caption": "Coin Bounce 的 Google Play 商店展示画面 3"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/pcsb/AEecphbPxrUPyF8zbiNAnrVgenIFRkm0Zfmgmcvh1StdTjdHhsSVw_1N6rant4qLp45fSNTkqR4ExrZtEfumGtPoJdUUyWOtDjBF=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.mobsmile.coinbounce",
+      "credit": "Mobsmile Games AS / Google Play",
+      "caption": "Coin Bounce 的 Google Play 商店展示画面 4"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/pcsb/AEecphbEq7PLTAWB0Li5khz0aRTzgkJNOLjj5A16yq6sSc-dImRNZtseZYWZcKMATJHBo3rh_YmTPv0vOpWcXjNx8EFxjPEoL9w=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.mobsmile.coinbounce",
+      "credit": "Mobsmile Games AS / Google Play",
+      "caption": "Coin Bounce 的 Google Play 商店展示画面 5"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/pcsb/AEecphaoMQvJOCw6FmrulEv4Tyoll4CwDDSLHgU-OYFcyB3BLOWF8oQnTbtRuI5ndfJziYMPCvalTB2uQDV1Wmo4or5-PIAYnmU=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.mobsmile.coinbounce",
+      "credit": "Mobsmile Games AS / Google Play",
+      "caption": "Coin Bounce 的 Google Play 商店展示画面 6"
+    }
+  ],
+  "ratingSnapshotDate": "2026-12-21"
+}

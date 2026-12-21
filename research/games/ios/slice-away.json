@@ -1,0 +1,133 @@
+{
+  "id": "ios-slice-away",
+  "market": "ios",
+  "rank": 18,
+  "rankContext": "固定美国休闲游戏研究队列原始位置 #18；快照日期 2026-12-21。",
+  "snapshotDate": "2026-12-21",
+  "title": "Slice Away! - Physics Puzzle",
+  "developer": "Pickcel Games",
+  "storeUrl": "https://apps.apple.com/us/app/slice-away-physics-puzzle/id6818054527",
+  "genre": "物理解谜",
+  "subgenre": "切开物件、利用重力落入粉碎机并节省切割次数",
+  "summary": "《Slice Away! - Physics Puzzle》是物理解谜。判断切割线与障碍位置，让碎块在有限步数内落入下方粉碎机。 榜单队列第 18 位（快照 2026-12-21）。",
+  "rating": "4.9/5",
+  "ratingCount": "11,883 条美国 App Store 评分",
+  "analysis": {
+    "coreLoop": "判断切割线与障碍位置，让碎块在有限步数内落入下方粉碎机。",
+    "onboarding": "官方商店页可确认的起始动作是：判断切割线与障碍位置，让碎块在有限步数内落入下方粉碎机。 商店描述先交代主要动作与本局目标，再由场景变化提示下一步。静态资料没有完整教程记录，因此不把具体首局步骤写成实机事实。",
+    "progression": "设计推断：难度应通过路线、目标或障碍组合变化，而不是只加速；评论已指出失败判定、进度或性能会直接影响重试意愿。 当前证据中，玩家把它描述为放松和减压游戏。",
+    "monetization": "近期玩家评价直接提及广告压力：评论称后期广告频率可达到每关或隔关出现。 这类摩擦会影响玩家是否愿意继续尝试；实际展示频次可能因地区、版本和是否购买而异。",
+    "retention": "可见回访理由来自判断切割线与障碍位置，让碎块在有限步数内落入下方粉碎机。 玩家近期正面评价提到：玩家把它描述为放松和减压游戏。。 这是基于商店信息和有限评价样本的设计判断，不代表所有玩家的动机。",
+    "presentation": "官方商店图文把主要视觉焦点放在物理解谜的操作结果上；本作的辨识度由“判断切割线与障碍位置，让碎块在有限步数内落入下方粉碎机。”这一明确画面目标支撑。静态截图能证明主题与界面层级，不能证明动画手感、音效质量或帧率。",
+    "audience": "喜欢短局、即时操作和可快速重试的玩家；对判定、公平性或广告等待敏感的人更容易流失。",
+    "strengths": [
+      "玩家把它描述为放松和减压游戏。",
+      "部分评论喜欢逐渐变难的关卡。"
+    ],
+    "risks": [
+      "评论称后期广告频率可达到每关或隔关出现。",
+      "关卡重复和广告跳转浏览器破坏体验。"
+    ],
+    "evidenceBasis": "玩法描述来自官方商店页及公开截图；玩家反馈来自下列注明日期的近期评价样本。首局流程与长期留存机制未能由静态商店信息完全验证，相关判断按设计推断理解。"
+  },
+  "feedback": {
+    "summary": "截至 2026-12-21，Apple 美国区近期顾客评价 RSS 返回 50 条书面评价；按 4–5 星与 1–2 星各抽取最多 3 条归纳主题。样本按近期/星级选取，非随机抽样。正面主题：玩家把它描述为放松和减压游戏。；部分评论喜欢逐渐变难的关卡。；负面主题：评论称后期广告频率可达到每关或隔关出现。；关卡重复和广告跳转浏览器破坏体验。",
+    "positiveThemes": [
+      "玩家把它描述为放松和减压游戏。",
+      "部分评论喜欢逐渐变难的关卡。"
+    ],
+    "negativeThemes": [
+      "评论称后期广告频率可达到每关或隔关出现。",
+      "关卡重复和广告跳转浏览器破坏体验。"
+    ],
+    "sample": {
+      "capturedAt": "2026-12-21",
+      "sampleSize": 50,
+      "method": "Apple 美国区近期顾客评价 RSS 返回 50 条书面评价；按 4–5 星与 1–2 星各抽取最多 3 条归纳主题。样本按近期/星级选取，非随机抽样。"
+    },
+    "sources": [
+      {
+        "label": "Apple 顾客评价页",
+        "url": "https://apps.apple.com/us/app/slice-away-physics-puzzle/id6818054527?platform=iphone&see-all=reviews",
+        "date": "2026-12-21 抽样",
+        "accessedAt": "2026-12-21",
+        "supports": "美国区近期书面评价；归纳好评与批评主题，不将其视为总体统计。"
+      },
+      {
+        "label": "Apple 顾客评价 RSS",
+        "url": "https://itunes.apple.com/us/rss/customerreviews/id=6818054527/sortBy=mostRecent/json",
+        "date": "2026-12-21",
+        "accessedAt": "2026-12-21",
+        "supports": "最多 50 条近期书面评价的抽样入口。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "市场榜单来源",
+      "url": "https://apps.apple.com/us/charts/iphone/top-free-games/6014",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "固定研究队列中的原始位置 #18。"
+    },
+    {
+      "label": "官方商店产品页",
+      "url": "https://apps.apple.com/us/app/slice-away-physics-puzzle/id6818054527",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "产品名称、开发者、商店描述、分类和公开素材入口。"
+    },
+    {
+      "label": "玩家评价入口",
+      "url": "https://apps.apple.com/us/app/slice-away-physics-puzzle/id6818054527?platform=iphone&see-all=reviews",
+      "date": "2026-12-21 页面可见内容",
+      "accessedAt": "2026-12-21",
+      "supports": "近期评价主题的可追溯入口；归纳结果已标注为反馈而非普遍性统计。"
+    }
+  ],
+  "artwork": {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5b/68/41/5b68410b-ec47-a00b-f762-bc6535905e13/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "sourceUrl": "https://apps.apple.com/us/app/slice-away-physics-puzzle/id6818054527",
+    "credit": "Pickcel Games / Apple App Store",
+    "alt": "Slice Away! - Physics Puzzle 商店图标"
+  },
+  "images": [
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/17/a4/b5/17a4b508-cb63-1665-867c-51595126ba1d/1206x2622_challengeyourself.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/slice-away-physics-puzzle/id6818054527",
+      "credit": "Pickcel Games / Apple App Store",
+      "caption": "Slice Away! - Physics Puzzle 的 App Store 游戏画面 1"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/12/44/23/12442361-7239-625a-f614-d47776f86569/1206x2622_cleartheboard.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/slice-away-physics-puzzle/id6818054527",
+      "credit": "Pickcel Games / Apple App Store",
+      "caption": "Slice Away! - Physics Puzzle 的 App Store 游戏画面 2"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/88/c4/c6/88c4c61e-18be-6225-2106-86a1258a7054/1206x2622_relievestress_U0021.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/slice-away-physics-puzzle/id6818054527",
+      "credit": "Pickcel Games / Apple App Store",
+      "caption": "Slice Away! - Physics Puzzle 的 App Store 游戏画面 3"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6f/dd/01/6fdd01dc-883c-f92c-7e1f-78719723704e/Image_Sequence_218_0000.jpg/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/slice-away-physics-puzzle/id6818054527",
+      "credit": "Pickcel Games / Apple App Store",
+      "caption": "Slice Away! - Physics Puzzle 的 App Store 游戏画面 4"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/31/fe/d3/31fed39d-ff51-32b4-aac3-3e6aa4322600/Image_Sequence_217_0000.jpg/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/slice-away-physics-puzzle/id6818054527",
+      "credit": "Pickcel Games / Apple App Store",
+      "caption": "Slice Away! - Physics Puzzle 的 App Store 游戏画面 5"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/ad/b2/89adb2a5-9a8c-96cc-b509-72447086e7d5/1206x2622_solvepuzzles_U0021.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/slice-away-physics-puzzle/id6818054527",
+      "credit": "Pickcel Games / Apple App Store",
+      "caption": "Slice Away! - Physics Puzzle 的 App Store 游戏画面 6"
+    }
+  ],
+  "ratingSnapshotDate": "2026-12-21"
+}

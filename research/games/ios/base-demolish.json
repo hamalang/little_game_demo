@@ -1,0 +1,133 @@
+{
+  "id": "ios-base-demolish",
+  "market": "ios",
+  "rank": 24,
+  "rankContext": "固定美国休闲游戏研究队列原始位置 #24；快照日期 2026-12-21。",
+  "snapshotDate": "2026-12-21",
+  "title": "Base Demolish",
+  "developer": "Voodoo",
+  "storeUrl": "https://apps.apple.com/us/app/base-demolish/id6797715356",
+  "genre": "物理解谜",
+  "subgenre": "有限炮弹瞄准结构弱点并击败隐藏敌人",
+  "summary": "《Base Demolish》是物理解谜。观察基地结构，选择碰撞点和角度，用有限炮弹破坏掩体并暴露目标。 榜单队列第 24 位（快照 2026-12-21）。",
+  "rating": "4.6/5",
+  "ratingCount": "3,865 条美国 App Store 评分",
+  "analysis": {
+    "coreLoop": "观察基地结构，选择碰撞点和角度，用有限炮弹破坏掩体并暴露目标。",
+    "onboarding": "官方商店页可确认的起始动作是：观察基地结构，选择碰撞点和角度，用有限炮弹破坏掩体并暴露目标。 商店描述先交代主要动作与本局目标，再由场景变化提示下一步。静态资料没有完整教程记录，因此不把具体首局步骤写成实机事实。",
+    "progression": "设计推断：难度应通过路线、目标或障碍组合变化，而不是只加速；评论已指出失败判定、进度或性能会直接影响重试意愿。 当前证据中，评价喜欢找出结构弱点并观察破坏的过程。",
+    "monetization": "近期玩家评价直接提及广告压力：评论指出每关结束广告频繁。 这类摩擦会影响玩家是否愿意继续尝试；实际展示频次可能因地区、版本和是否购买而异。",
+    "retention": "可见回访理由来自观察基地结构，选择碰撞点和角度，用有限炮弹破坏掩体并暴露目标。 玩家近期正面评价提到：评价喜欢找出结构弱点并观察破坏的过程。。 这是基于商店信息和有限评价样本的设计判断，不代表所有玩家的动机。",
+    "presentation": "官方商店图文把主要视觉焦点放在物理解谜的操作结果上；本作的辨识度由“观察基地结构，选择碰撞点和角度，用有限炮弹破坏掩体并暴露目标。”这一明确画面目标支撑。静态截图能证明主题与界面层级，不能证明动画手感、音效质量或帧率。",
+    "audience": "喜欢短局、即时操作和可快速重试的玩家；对判定、公平性或广告等待敏感的人更容易流失。",
+    "strengths": [
+      "评价喜欢找出结构弱点并观察破坏的过程。",
+      "部分玩家称游戏令人放松且容易沉迷。"
+    ],
+    "risks": [
+      "评论指出每关结束广告频繁。",
+      "弹药限制带来的难度与付费价值受到批评。"
+    ],
+    "evidenceBasis": "玩法描述来自官方商店页及公开截图；玩家反馈来自下列注明日期的近期评价样本。首局流程与长期留存机制未能由静态商店信息完全验证，相关判断按设计推断理解。"
+  },
+  "feedback": {
+    "summary": "截至 2026-12-21，Apple 美国区近期顾客评价 RSS 返回 15 条书面评价；按 4–5 星与 1–2 星各抽取最多 3 条归纳主题。样本按近期/星级选取，非随机抽样。正面主题：评价喜欢找出结构弱点并观察破坏的过程。；部分玩家称游戏令人放松且容易沉迷。；负面主题：评论指出每关结束广告频繁。；弹药限制带来的难度与付费价值受到批评。",
+    "positiveThemes": [
+      "评价喜欢找出结构弱点并观察破坏的过程。",
+      "部分玩家称游戏令人放松且容易沉迷。"
+    ],
+    "negativeThemes": [
+      "评论指出每关结束广告频繁。",
+      "弹药限制带来的难度与付费价值受到批评。"
+    ],
+    "sample": {
+      "capturedAt": "2026-12-21",
+      "sampleSize": 15,
+      "method": "Apple 美国区近期顾客评价 RSS 返回 15 条书面评价；按 4–5 星与 1–2 星各抽取最多 3 条归纳主题。样本按近期/星级选取，非随机抽样。"
+    },
+    "sources": [
+      {
+        "label": "Apple 顾客评价页",
+        "url": "https://apps.apple.com/us/app/base-demolish/id6797715356?platform=iphone&see-all=reviews",
+        "date": "2026-12-21 抽样",
+        "accessedAt": "2026-12-21",
+        "supports": "美国区近期书面评价；归纳好评与批评主题，不将其视为总体统计。"
+      },
+      {
+        "label": "Apple 顾客评价 RSS",
+        "url": "https://itunes.apple.com/us/rss/customerreviews/id=6797715356/sortBy=mostRecent/json",
+        "date": "2026-12-21",
+        "accessedAt": "2026-12-21",
+        "supports": "最多 50 条近期书面评价的抽样入口。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "市场榜单来源",
+      "url": "https://apps.apple.com/us/charts/iphone/top-free-games/6014",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "固定研究队列中的原始位置 #24。"
+    },
+    {
+      "label": "官方商店产品页",
+      "url": "https://apps.apple.com/us/app/base-demolish/id6797715356",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "产品名称、开发者、商店描述、分类和公开素材入口。"
+    },
+    {
+      "label": "玩家评价入口",
+      "url": "https://apps.apple.com/us/app/base-demolish/id6797715356?platform=iphone&see-all=reviews",
+      "date": "2026-12-21 页面可见内容",
+      "accessedAt": "2026-12-21",
+      "supports": "近期评价主题的可追溯入口；归纳结果已标注为反馈而非普遍性统计。"
+    }
+  ],
+  "artwork": {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/df/d3/5d/dfd35d26-c6f5-01c4-6f27-38adefef3e72/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "sourceUrl": "https://apps.apple.com/us/app/base-demolish/id6797715356",
+    "credit": "Voodoo / Apple App Store",
+    "alt": "Base Demolish 商店图标"
+  },
+  "images": [
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4d/1e/19/4d1e19a9-21e9-2e3b-f226-470bc216fa33/08-Loading.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/base-demolish/id6797715356",
+      "credit": "Voodoo / Apple App Store",
+      "caption": "Base Demolish 的 App Store 游戏画面 1"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/9a/8d/259a8da3-9da9-b01d-4680-17b59a30f00b/07-Home-Hard-Level-20.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/base-demolish/id6797715356",
+      "credit": "Voodoo / Apple App Store",
+      "caption": "Base Demolish 的 App Store 游戏画面 2"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/48/46/2a/48462aa0-9877-8a91-2177-6651591363f2/06-Rope-Level-16.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/base-demolish/id6797715356",
+      "credit": "Voodoo / Apple App Store",
+      "caption": "Base Demolish 的 App Store 游戏画面 3"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/57/73/79/577379ea-417c-dce8-f79e-4035a9c5c642/05-Piano-Level-243.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/base-demolish/id6797715356",
+      "credit": "Voodoo / Apple App Store",
+      "caption": "Base Demolish 的 App Store 游戏画面 4"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/7e/2b/7f7e2bec-44e5-6029-d813-a5146c7023e1/04-Super-Hard-Level-90.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/base-demolish/id6797715356",
+      "credit": "Voodoo / Apple App Store",
+      "caption": "Base Demolish 的 App Store 游戏画面 5"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c8/76/0d/c8760d35-3041-770f-f560-d0ea8c342ecc/03-Rocket-Level-291.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/base-demolish/id6797715356",
+      "credit": "Voodoo / Apple App Store",
+      "caption": "Base Demolish 的 App Store 游戏画面 6"
+    }
+  ],
+  "ratingSnapshotDate": "2026-12-21"
+}

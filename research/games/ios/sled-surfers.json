@@ -1,0 +1,133 @@
+{
+  "id": "ios-sled-surfers",
+  "market": "ios",
+  "rank": 9,
+  "rankContext": "固定美国休闲游戏研究队列原始位置 #9；快照日期 2026-12-21。",
+  "snapshotDate": "2026-12-21",
+  "title": "Sled Surfers",
+  "developer": "Crazy Labs",
+  "storeUrl": "https://apps.apple.com/us/app/sled-surfers/id6744975195",
+  "genre": "滑行街机",
+  "subgenre": "驾驶雪橇下坡、躲避障碍、翻转并解锁内容",
+  "summary": "《Sled Surfers》是滑行街机。在连续雪道上转向避障和做翻转，追求更远距离并解锁雪橇与角色。 榜单队列第 9 位（快照 2026-12-21）。",
+  "rating": "4.6/5",
+  "ratingCount": "106,489 条美国 App Store 评分",
+  "analysis": {
+    "coreLoop": "在连续雪道上转向避障和做翻转，追求更远距离并解锁雪橇与角色。",
+    "onboarding": "官方商店页可确认的起始动作是：在连续雪道上转向避障和做翻转，追求更远距离并解锁雪橇与角色。 商店描述先交代主要动作与本局目标，再由场景变化提示下一步。静态资料没有完整教程记录，因此不把具体首局步骤写成实机事实。",
+    "progression": "设计推断：难度应通过路线、目标或障碍组合变化，而不是只加速；评论已指出失败判定、进度或性能会直接影响重试意愿。 当前证据中，可爱企鹅雪橇主题和场景变化受到喜爱。",
+    "monetization": "公开商店页和本次评价样本不足以确认完整广告/内购触发流程。收入设计应围绕在连续雪道上转向避障和做翻转，追求更远距离并解锁雪橇与角色。，并避免在玩家完成目标的关键时刻打断操作。",
+    "retention": "可见回访理由来自在连续雪道上转向避障和做翻转，追求更远距离并解锁雪橇与角色。 玩家近期正面评价提到：可爱企鹅雪橇主题和场景变化受到喜爱。。 这是基于商店信息和有限评价样本的设计判断，不代表所有玩家的动机。",
+    "presentation": "官方商店图文把主要视觉焦点放在滑行街机的操作结果上；本作的辨识度由“在连续雪道上转向避障和做翻转，追求更远距离并解锁雪橇与角色。”这一明确画面目标支撑。静态截图能证明主题与界面层级，不能证明动画手感、音效质量或帧率。",
+    "audience": "喜欢短局、即时操作和可快速重试的玩家；对判定、公平性或广告等待敏感的人更容易流失。",
+    "strengths": [
+      "可爱企鹅雪橇主题和场景变化受到喜爱。",
+      "短局、重复挑战具有黏性。"
+    ],
+    "risks": [
+      "评论集中批评强制票券与付费门槛。",
+      "升级在关卡/雪道之间重置令成长感受挫。"
+    ],
+    "evidenceBasis": "玩法描述来自官方商店页及公开截图；玩家反馈来自下列注明日期的近期评价样本。首局流程与长期留存机制未能由静态商店信息完全验证，相关判断按设计推断理解。"
+  },
+  "feedback": {
+    "summary": "截至 2026-12-21，Apple 美国区近期顾客评价 RSS 返回 50 条书面评价；按 4–5 星与 1–2 星各抽取最多 3 条归纳主题。样本按近期/星级选取，非随机抽样。正面主题：可爱企鹅雪橇主题和场景变化受到喜爱。；短局、重复挑战具有黏性。；负面主题：评论集中批评强制票券与付费门槛。；升级在关卡/雪道之间重置令成长感受挫。",
+    "positiveThemes": [
+      "可爱企鹅雪橇主题和场景变化受到喜爱。",
+      "短局、重复挑战具有黏性。"
+    ],
+    "negativeThemes": [
+      "评论集中批评强制票券与付费门槛。",
+      "升级在关卡/雪道之间重置令成长感受挫。"
+    ],
+    "sample": {
+      "capturedAt": "2026-12-21",
+      "sampleSize": 50,
+      "method": "Apple 美国区近期顾客评价 RSS 返回 50 条书面评价；按 4–5 星与 1–2 星各抽取最多 3 条归纳主题。样本按近期/星级选取，非随机抽样。"
+    },
+    "sources": [
+      {
+        "label": "Apple 顾客评价页",
+        "url": "https://apps.apple.com/us/app/sled-surfers/id6744975195?platform=iphone&see-all=reviews",
+        "date": "2026-12-21 抽样",
+        "accessedAt": "2026-12-21",
+        "supports": "美国区近期书面评价；归纳好评与批评主题，不将其视为总体统计。"
+      },
+      {
+        "label": "Apple 顾客评价 RSS",
+        "url": "https://itunes.apple.com/us/rss/customerreviews/id=6744975195/sortBy=mostRecent/json",
+        "date": "2026-12-21",
+        "accessedAt": "2026-12-21",
+        "supports": "最多 50 条近期书面评价的抽样入口。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "市场榜单来源",
+      "url": "https://apps.apple.com/us/charts/iphone/top-free-games/6014",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "固定研究队列中的原始位置 #9。"
+    },
+    {
+      "label": "官方商店产品页",
+      "url": "https://apps.apple.com/us/app/sled-surfers/id6744975195",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "产品名称、开发者、商店描述、分类和公开素材入口。"
+    },
+    {
+      "label": "玩家评价入口",
+      "url": "https://apps.apple.com/us/app/sled-surfers/id6744975195?platform=iphone&see-all=reviews",
+      "date": "2026-12-21 页面可见内容",
+      "accessedAt": "2026-12-21",
+      "supports": "近期评价主题的可追溯入口；归纳结果已标注为反馈而非普遍性统计。"
+    }
+  ],
+  "artwork": {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ef/7b/92/ef7b9256-4125-07ab-3131-5e266e4fbc26/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "sourceUrl": "https://apps.apple.com/us/app/sled-surfers/id6744975195",
+    "credit": "Crazy Labs / Apple App Store",
+    "alt": "Sled Surfers 商店图标"
+  },
+  "images": [
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e2/7b/10/e27b10d7-532c-1379-10be-e182e86abbbb/iPhone14proMax_04_SledSurfers_storescreenshot_D0_1290x2796_.jpg/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/sled-surfers/id6744975195",
+      "credit": "Crazy Labs / Apple App Store",
+      "caption": "Sled Surfers 的 App Store 游戏画面 1"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9b/69/74/9b6974b1-e698-74c2-b635-ac1bb5422114/iPhone14proMax_05_SledSurfers_storescreenshot_D0_1290x2796_.jpg/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/sled-surfers/id6744975195",
+      "credit": "Crazy Labs / Apple App Store",
+      "caption": "Sled Surfers 的 App Store 游戏画面 2"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/06/38/ec063820-706c-97a9-57b0-77affa17ca82/iPhone14proMax_02_SledSurfers_storescreenshot_D0_1290x2796_.jpg/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/sled-surfers/id6744975195",
+      "credit": "Crazy Labs / Apple App Store",
+      "caption": "Sled Surfers 的 App Store 游戏画面 3"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/af/5d/e9af5d30-d621-d85e-5cad-66a3e4ddf308/iPhone14proMax_08_SledSurfers_storescreenshot_D0_1290x2796_.jpg/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/sled-surfers/id6744975195",
+      "credit": "Crazy Labs / Apple App Store",
+      "caption": "Sled Surfers 的 App Store 游戏画面 4"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/39/5f/64/395f6482-b6f2-330f-55c1-f376f27b2fa6/iPhone14proMax_07_SledSurfers_storescreenshot_D0_1290x2796_.jpg/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/sled-surfers/id6744975195",
+      "credit": "Crazy Labs / Apple App Store",
+      "caption": "Sled Surfers 的 App Store 游戏画面 5"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/78/72/42/787242c0-3398-68b2-aad4-84a64fd0fa25/iPhone14proMax_01_SledSurfers_storescreenshot_D0_1290x2796_.jpg/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/sled-surfers/id6744975195",
+      "credit": "Crazy Labs / Apple App Store",
+      "caption": "Sled Surfers 的 App Store 游戏画面 6"
+    }
+  ],
+  "ratingSnapshotDate": "2026-12-21"
+}

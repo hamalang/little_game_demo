@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f1e8" />
+    <meta name="description" content="每天更新的休闲游戏市场观察、深度拆解与可玩原型。" />
+    <title>游研 · 休闲游戏市场观察</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./src/app.js"></script>
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">游</span><span>游研 <small>/ CASUAL GAME INTELLIGENCE</small></span></a>
+        <nav aria-label="主导航"><a class="active" href="#market">市场观察</a><a href="#daily">每日简报</a><a href="#prototypes">玩法原型</a><a href="#method">研究方法</a></nav>
+        <a class="date-chip" href="#daily"><i></i><span id="snapshot-date">读取快照…</span></a>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">DAILY MARKET INTELLIGENCE <span id="edition-label">EDITION 001</span></p>
+            <h1>看见好玩的<br /><em>为什么好玩。</em></h1>
+            <p class="deck">每天追踪 App Store、Google Play 与 Steam 的休闲游戏，用真实市场信号拆解玩法、留存与商业化。</p>
+            <div class="hero-actions"><a class="button dark" href="#market">浏览市场报告 <b>↘</b></a><a class="inline-link" href="#prototypes">看看可玩原型 <b>→</b></a></div>
+          </div>
+          <div class="hero-art" role="img" aria-label="由五种色彩鲜明的游戏棋子组成的抽象棋盘">
+            <span class="art-note">✳ &nbsp; PLAY IS A LANGUAGE</span><span class="ring ring-a"></span><span class="ring ring-b"></span>
+            <span class="tile coral">✦</span><span class="tile yellow">◒</span><span class="tile blue">✳</span><span class="tile lilac">◉</span><span class="tile green">↗</span>
+            <span class="art-index">PLAY / STUDY / REPEAT</span>
+          </div>
+        </section>
+
+        <section class="stats" aria-label="本期概况">
+          <div><small>本期研究范围</small><strong id="scope-count">— <i>GAMES</i></strong><span>3 个市场 · 每款深度拆解</span></div>
+          <div><small>覆盖市场</small><strong>03</strong><span>iOS / Android / PC</span></div>
+          <div><small>核心玩法类型</small><strong id="genre-count">—</strong><span>来自当期榜单归纳</span></div>
+          <div><small>本期快照</small><strong id="snapshot-stamp">—</strong><span>榜单顺序按来源记录</span></div>
+        </section>
+
+        <section class="section market" id="market">
+          <div class="section-head"><div><p class="eyebrow">01 / MARKET WATCH</p><h2>先看榜单，<em>再看门道。</em></h2></div><p>每个市场取 20 款休闲游戏。榜单位置是带日期的快照，详情记录玩法结构、玩家反馈与设计判断。</p></div>
+          <div class="toolbar"><div class="tabs" role="tablist" aria-label="选择市场">
+            <button class="tab active" role="tab" aria-selected="true" data-market="all">全部 <span id="all-count">0</span></button>
+            <button class="tab" role="tab" aria-selected="false" data-market="ios">App Store <span>0</span></button>
+            <button class="tab" role="tab" aria-selected="false" data-market="google">Google Play <span>0</span></button>
+            <button class="tab" role="tab" aria-selected="false" data-market="steam">Steam <span>0</span></button>
+          </div><div class="toolbar-tools"><label class="date-filter">榜单日期 <select id="chart-date-filter" aria-label="按榜单日期筛选"><option value="all">全部日期</option></select></label><label class="search"><span aria-hidden="true">⌕</span><input id="game-search" type="search" placeholder="搜索游戏、开发者或玩法" /><kbd>/</kbd></label></div></div>
+          <div id="compare-bar" class="compare-bar hidden" aria-live="polite"><span id="compare-status">选择两款游戏进行比较。</span><div><button id="compare-open" class="compare-action" type="button" disabled>并排比较</button><button id="compare-clear" class="compare-clear" type="button">清除</button></div></div>
+          <div class="filter-row"><small>PLAY TYPE</small><div id="genre-filters" class="genre-filters"></div><span id="result-count"></span></div>
+          <div id="game-grid" class="game-grid" aria-live="polite"></div>
+          <div id="empty-state" class="empty-state hidden"><b>?</b><h3>暂时没有匹配结果</h3><p>换个关键词，或者清除玩法筛选试试。</p><button id="clear-filters" class="inline-link">清除筛选 →</button></div>
+        </section>
+
+        <section class="section daily" id="daily">
+          <div class="section-head"><div><p class="eyebrow">02 / THE DAILY NOTE</p><h2>今天的市场，<em>透露了什么？</em></h2></div><label class="archive-select">查看往期 <select id="report-select" aria-label="选择每日报告日期"><option value="latest">最新一期</option></select></label></div>
+          <article class="daily-card"><div class="daily-number">01</div><div class="daily-copy"><div class="daily-meta"><b>DAILY BRIEF</b><span id="daily-date">等待当日快照</span></div><h3 id="daily-title">每日榜单观察</h3><p id="daily-summary">报告会记录最新榜单变化、跨平台信号与值得继续研究的玩法。</p><div id="daily-signals" class="signals"></div><div id="daily-changelog" class="daily-changelog"></div></div><aside><small>REPORT ARCHIVE</small><a id="archive-link" href="./data/reports/index.json">浏览报告归档 ↗</a><span id="daily-captured">自动更新</span></aside></article>
+        </section>
+
+        <section class="section prototypes" id="prototypes">
+          <div class="section-head"><div><p class="eyebrow">03 / PLAYABLE STUDIES</p><h2>拆解之后，<em>亲手做一遍。</em></h2></div><p>从榜单中选取五个高覆盖玩法方向，每个方向制作两款原创原型。每张卡片列出参考游戏，用新主题、新内容与新关卡验证设计判断。</p></div>
+          <div id="prototype-grid" class="prototype-grid"><p class="loading">正在读取原型目录…</p></div>
+        </section>
+
+        <section class="section method" id="method">
+          <div class="method-head"><div><p class="eyebrow">04 / HOW WE READ THE MARKET</p><h2>把观察变成<br /><em>可复用的方法。</em></h2></div><p>榜单告诉我们谁被看见，玩家反馈告诉我们体验在哪里成立或失效。我们记录证据，也标明判断，避免把相关性写成因果。</p></div>
+          <div class="method-grid"><article><b>01</b><h3>先记来源与日期</h3><p>记录地区、榜单名称、抓取时间和入口。榜单排序只代表来源当天的观察结果。</p></article><article><b>02</b><h3>再拆体验结构</h3><p>从首局、核心循环、成长目标、付费点与回访理由逐层理解设计。</p></article><article><b>03</b><h3>回到玩家声音</h3><p>归纳公开评价中的高频主题，保留评价来源和时间，区分反馈与事实。</p></article><article><b>04</b><h3>最后做可玩验证</h3><p>为主要玩法类型制作两款小原型，用可操作体验检验设计假设。</p></article></div>
+          <div id="market-source-list" class="market-source-list"></div>
+        </section>
+      </main>
+      <footer class="footer"><a class="brand" href="./"><span class="brand-mark">游</span><span>游研 <small>/ CASUAL GAME INTELLIGENCE</small></span></a><span>研究 · 观察 · 原型 <b>✳</b></span><a href="https://github.com/hamalang/little_game_demo" target="_blank" rel="noreferrer">OPEN SOURCE ↗</a></footer>
+    </div>
+    <dialog id="game-dialog" class="game-dialog" aria-labelledby="dialog-title"><button id="dialog-close" class="dialog-close" aria-label="关闭详情">×</button><div id="dialog-content"></div></dialog>
+    <dialog id="compare-dialog" class="game-dialog compare-dialog" aria-labelledby="compare-title"><button id="compare-close" class="dialog-close" aria-label="关闭比较">×</button><div id="compare-content"></div></dialog>
+  </body>
+</html>

@@ -1,0 +1,133 @@
+{
+  "id": "steam-banana",
+  "market": "steam",
+  "rank": 46,
+  "rankContext": "固定美国休闲游戏研究队列原始位置 #46；快照日期 2026-12-21。",
+  "snapshotDate": "2026-12-21",
+  "title": "Banana",
+  "developer": "Sky; AestheticSpartan; Banana Game",
+  "storeUrl": "https://store.steampowered.com/app/2923300/",
+  "genre": "点击收集",
+  "subgenre": "点击香蕉增加库存并等待定时掉落/社区品种",
+  "summary": "《Banana》是点击收集。反复点击收集香蕉，每三小时等待新掉落，并关注社区生成的物品与市场。 榜单队列第 46 位（快照 2026-12-21）。",
+  "rating": "Mostly Positive",
+  "ratingCount": "21,755 条 Steam 评价（17100 正面 / 4655 负面）",
+  "analysis": {
+    "coreLoop": "反复点击收集香蕉，每三小时等待新掉落，并关注社区生成的物品与市场。",
+    "onboarding": "官方商店页可确认的起始动作是：反复点击收集香蕉，每三小时等待新掉落，并关注社区生成的物品与市场。 商店描述从一次点击/操作和立即可见的产出开始。设计判断：尽快展示第一次升级和自动化转折，是理解放置循环的关键；未公开的教程流程不作事实断言。",
+    "progression": "设计推断：手动点击应尽早转化为自动产出，再用技能/生产分支和重生层提供长线选择；反馈指出过慢收益会削弱循环。 当前证据中，免费、安静、几乎不占性能，适合后台运行。",
+    "monetization": "Steam 商店将 Banana 列为免费游玩，未标记应用内购买或广告。玩法通过定时物品掉落和玩家市场形成收藏/交易经济；近期评价指出大多数掉落价值很低、不能把点击理解成稳定获利。",
+    "retention": "可见回访理由来自反复点击收集香蕉，每三小时等待新掉落，并关注社区生成的物品与市场。 玩家近期正面评价提到：免费、安静、几乎不占性能，适合后台运行。。 这是基于商店信息和有限评价样本的设计判断，不代表所有玩家的动机。",
+    "presentation": "官方商店图文把主要视觉焦点放在点击收集的操作结果上；本作的辨识度由“反复点击收集香蕉，每三小时等待新掉落，并关注社区生成的物品与市场。”这一明确画面目标支撑。静态截图能证明主题与界面层级，不能证明动画手感、音效质量或帧率。",
+    "audience": "喜欢长期数值成长、离线产出和优化效率的玩家；期待持续手动操作或快速结果的人可能觉得过于空闲。",
+    "strengths": [
+      "免费、安静、几乎不占性能，适合后台运行。",
+      "极简规则让玩家无需教程即可参与。"
+    ],
+    "risks": [
+      "评论指出绝大多数掉落价值极低。",
+      "点击本身缺少变化，市场投机/刷挂机者削弱意义。"
+    ],
+    "evidenceBasis": "玩法描述来自官方商店页及公开截图；玩家反馈来自下列注明日期的近期评价样本。首局流程与长期留存机制未能由静态商店信息完全验证，相关判断按设计推断理解。"
+  },
+  "feedback": {
+    "summary": "截至 2026-12-21，Steam 评价服务记录 21,755 条总体评价（Mostly Positive）；同时读取最近 20 条英文评价，并分别查看最多 4 条正面/负面近期样本。小样本和英文筛选不代表全部玩家。正面主题：免费、安静、几乎不占性能，适合后台运行。；极简规则让玩家无需教程即可参与。；负面主题：评论指出绝大多数掉落价值极低。；点击本身缺少变化，市场投机/刷挂机者削弱意义。",
+    "positiveThemes": [
+      "免费、安静、几乎不占性能，适合后台运行。",
+      "极简规则让玩家无需教程即可参与。"
+    ],
+    "negativeThemes": [
+      "评论指出绝大多数掉落价值极低。",
+      "点击本身缺少变化，市场投机/刷挂机者削弱意义。"
+    ],
+    "sample": {
+      "capturedAt": "2026-12-21",
+      "sampleSize": 20,
+      "method": "Steam 评价服务记录 21,755 条总体评价（Mostly Positive）；同时读取最近 20 条英文评价，并分别查看最多 4 条正面/负面近期样本。小样本和英文筛选不代表全部玩家。"
+    },
+    "sources": [
+      {
+        "label": "Steam Community 近期评价",
+        "url": "https://steamcommunity.com/app/2923300/reviews/?filterLanguage=english&browsefilter=mostrecent",
+        "date": "2026-12-21 抽样",
+        "accessedAt": "2026-12-21",
+        "supports": "最近英文玩家评价；正负面样本用于发现主题，不代表总体比例。"
+      },
+      {
+        "label": "Steam 用户评价 API 文档",
+        "url": "https://partner.steamgames.com/doc/webapi/IUserReviewsService",
+        "date": "2026-12-21",
+        "accessedAt": "2026-12-21",
+        "supports": "评价总数、正负面合计及近期样本的官方接口说明。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "市场榜单来源",
+      "url": "https://steamdb.info/charts/?tagid=597",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "固定研究队列中的原始位置 #46。"
+    },
+    {
+      "label": "官方商店产品页",
+      "url": "https://store.steampowered.com/app/2923300/",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "产品名称、开发者、商店描述、分类和公开素材入口。"
+    },
+    {
+      "label": "玩家评价入口",
+      "url": "https://steamcommunity.com/app/2923300/reviews/?filterLanguage=english&browsefilter=mostrecent",
+      "date": "2026-12-21 页面抽样",
+      "accessedAt": "2026-12-21",
+      "supports": "读取 Steam Community 近期页面的 10 条可见评价（Recommended 7 / Not Recommended 3）；页面只显示月日，主题按文本归纳。"
+    }
+  ],
+  "artwork": {
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2923300/6d550eab6dcbc01a824763edbafa9e439e625d5e/header.jpg?t=1782951547",
+    "sourceUrl": "https://store.steampowered.com/app/2923300/",
+    "credit": "Banana Game / Steam Store",
+    "alt": "Banana Steam 商店图"
+  },
+  "images": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2923300/169b727227fcfc92a9ab6b3ed9f876b8af6f7b4e/ss_169b727227fcfc92a9ab6b3ed9f876b8af6f7b4e.1920x1080.jpg?t=1782951547",
+      "sourceUrl": "https://store.steampowered.com/app/2923300/",
+      "credit": "Banana Game / Steam Store",
+      "caption": "Banana 的 Steam 游戏画面 1"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2923300/a9e067e5cee5b39131233e357a49f0c0eae5f5e5/ss_a9e067e5cee5b39131233e357a49f0c0eae5f5e5.1920x1080.jpg?t=1782951547",
+      "sourceUrl": "https://store.steampowered.com/app/2923300/",
+      "credit": "Banana Game / Steam Store",
+      "caption": "Banana 的 Steam 游戏画面 2"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2923300/309d7cba3fd9a53e95680162deb35563739e68d8/ss_309d7cba3fd9a53e95680162deb35563739e68d8.1920x1080.jpg?t=1782951547",
+      "sourceUrl": "https://store.steampowered.com/app/2923300/",
+      "credit": "Banana Game / Steam Store",
+      "caption": "Banana 的 Steam 游戏画面 3"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2923300/2b8b687cf4db4c6f6188fabb3cea7e0c71197c85/ss_2b8b687cf4db4c6f6188fabb3cea7e0c71197c85.1920x1080.jpg?t=1782951547",
+      "sourceUrl": "https://store.steampowered.com/app/2923300/",
+      "credit": "Banana Game / Steam Store",
+      "caption": "Banana 的 Steam 游戏画面 4"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2923300/bc389773ef4ae1fe78f71e1061e833e78b55937a/ss_bc389773ef4ae1fe78f71e1061e833e78b55937a.1920x1080.jpg?t=1782951547",
+      "sourceUrl": "https://store.steampowered.com/app/2923300/",
+      "credit": "Banana Game / Steam Store",
+      "caption": "Banana 的 Steam 游戏画面 5"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2923300/1be52dbe0ba30b08149af54cfee468d695c37989/ss_1be52dbe0ba30b08149af54cfee468d695c37989.1920x1080.jpg?t=1782951547",
+      "sourceUrl": "https://store.steampowered.com/app/2923300/",
+      "credit": "Banana Game / Steam Store",
+      "caption": "Banana 的 Steam 游戏画面 6"
+    }
+  ],
+  "ratingSnapshotDate": "2026-12-21"
+}

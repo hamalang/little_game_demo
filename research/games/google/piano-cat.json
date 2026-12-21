@@ -1,0 +1,133 @@
+{
+  "id": "google-piano-cat",
+  "market": "google",
+  "rank": 20,
+  "rankContext": "固定美国休闲游戏研究队列原始位置 #20；快照日期 2026-12-20。",
+  "snapshotDate": "2026-12-20",
+  "title": "Piano Cat: Music Games",
+  "developer": "Agile Lion Games",
+  "storeUrl": "https://play.google.com/store/apps/details?id=com.piano.cat.rhythm.tiles.music.games",
+  "genre": "音乐节奏",
+  "subgenre": "跟随歌曲点击猫咪音符并维持连击",
+  "summary": "《Piano Cat: Music Games》是音乐节奏。沿歌曲节拍点击下落猫咪方块，漏拍后尝试续关或重新开始。 榜单队列第 20 位（快照 2026-12-20）。",
+  "rating": "4.3/5",
+  "ratingCount": "7.19K 条 Google Play 评分",
+  "analysis": {
+    "coreLoop": "沿歌曲节拍点击下落猫咪方块，漏拍后尝试续关或重新开始。",
+    "onboarding": "官方商店页可确认的起始动作是：沿歌曲节拍点击下落猫咪方块，漏拍后尝试续关或重新开始。 商店描述以歌曲和点按音符作为入口。设计判断：先用单一节拍、明确判定线教学，再增加速度与轨道数；具体教程仍需实机验证。",
+    "progression": "设计推断：内容成长应扩展歌曲、速度和判定变化，先让玩家读懂音符再提高密度；连续演奏比单纯增加广告/复活提示更能支撑重试。 当前证据中，玩家喜欢可爱猫咪和有刺激感的音乐画面。",
+    "monetization": "近期玩家评价直接提及广告压力：更多近期评论称失误后续关会连看两次广告。 这类摩擦会影响玩家是否愿意继续尝试；实际展示频次可能因地区、版本和是否购买而异。",
+    "retention": "可见回访理由来自沿歌曲节拍点击下落猫咪方块，漏拍后尝试续关或重新开始。 玩家近期正面评价提到：玩家喜欢可爱猫咪和有刺激感的音乐画面。。 这是基于商店信息和有限评价样本的设计判断，不代表所有玩家的动机。",
+    "presentation": "官方商店图文把主要视觉焦点放在音乐节奏的操作结果上；本作的辨识度由“沿歌曲节拍点击下落猫咪方块，漏拍后尝试续关或重新开始。”这一明确画面目标支撑。静态截图能证明主题与界面层级，不能证明动画手感、音效质量或帧率。",
+    "audience": "喜欢音乐反馈、练习准确率和重复挑战的玩家；对连续失误、广告插播或输入延迟敏感的人可能不适合。",
+    "strengths": [
+      "玩家喜欢可爱猫咪和有刺激感的音乐画面。",
+      "有评论觉得每首歌后广告尚可接受。"
+    ],
+    "risks": [
+      "更多近期评论称失误后续关会连看两次广告。",
+      "广告过密、无法购买去广告和判定异常促使卸载。"
+    ],
+    "evidenceBasis": "玩法描述来自官方商店页及公开截图；玩家反馈来自下列注明日期的评价样本样本。首局流程与长期留存机制未能由静态商店信息完全验证，相关判断按设计推断理解。"
+  },
+  "feedback": {
+    "summary": "截至 2026-12-21，Google Play 页面返回的 20 条页面展示的公开评价中，按 4–5 星与 1–2 星各抽取最多 3 条归纳；商家回复未作为玩家评价。样本非随机抽样。正面主题：玩家喜欢可爱猫咪和有刺激感的音乐画面。；有评论觉得每首歌后广告尚可接受。；负面主题：更多近期评论称失误后续关会连看两次广告。；广告过密、无法购买去广告和判定异常促使卸载。",
+    "positiveThemes": [
+      "玩家喜欢可爱猫咪和有刺激感的音乐画面。",
+      "有评论觉得每首歌后广告尚可接受。"
+    ],
+    "negativeThemes": [
+      "更多近期评论称失误后续关会连看两次广告。",
+      "广告过密、无法购买去广告和判定异常促使卸载。"
+    ],
+    "sample": {
+      "capturedAt": "2026-12-21",
+      "sampleSize": 20,
+      "method": "Google Play 页面返回的 20 条页面展示的公开评价中，按 4–5 星与 1–2 星各抽取最多 3 条归纳；商家回复未作为玩家评价。样本非随机抽样。"
+    },
+    "sources": [
+      {
+        "label": "Google Play 可见评价",
+        "url": "https://play.google.com/store/apps/details?id=com.piano.cat.rhythm.tiles.music.games&showAllReviews=true&hl=en_US",
+        "date": "2026-12-21 抽样",
+        "accessedAt": "2026-12-21",
+        "supports": "页面中近期玩家文字评价及其星级；总结主题，不逐字引用。"
+      },
+      {
+        "label": "Google Play 官方商店页",
+        "url": "https://play.google.com/store/apps/details?id=com.piano.cat.rhythm.tiles.music.games",
+        "date": "2026-12-21",
+        "accessedAt": "2026-12-21",
+        "supports": "游戏名称、开发者、玩法简介、当前公开评分和商店截图。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "市场榜单来源",
+      "url": "https://www.appbrain.com/stats/google-play-rankings/top_free/casual/us",
+      "date": "2026-12-20",
+      "accessedAt": "2026-12-20",
+      "supports": "固定研究队列中的原始位置 #20。"
+    },
+    {
+      "label": "官方商店产品页",
+      "url": "https://play.google.com/store/apps/details?id=com.piano.cat.rhythm.tiles.music.games",
+      "date": "2026-12-20",
+      "accessedAt": "2026-12-20",
+      "supports": "产品名称、开发者、商店描述、分类和公开素材入口。"
+    },
+    {
+      "label": "玩家评价入口",
+      "url": "https://play.google.com/store/apps/details?id=com.piano.cat.rhythm.tiles.music.games&showAllReviews=true",
+      "date": "2026-12-20 页面可见内容",
+      "accessedAt": "2026-12-20",
+      "supports": "评价样本主题的可追溯入口；归纳结果已标注为反馈而非普遍性统计。"
+    }
+  ],
+  "artwork": {
+    "url": "https://play-lh.googleusercontent.com/apS79i40aYsknP76U5_s17eLmZcKkelpZ8zFvRauAcE3IcXCLJVCSJK_mTFEbW26c4haaBZKwmyaXZ_f-VQGiA=s0-br30",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=com.piano.cat.rhythm.tiles.music.games",
+    "credit": "Agile Lion Games / Google Play",
+    "alt": "Piano Cat: Music Games 商店图标"
+  },
+  "images": [
+    {
+      "url": "https://play-lh.googleusercontent.com/rP2UgBysQ-etmm43q1KI87TIG1tEXjsO59r5eJbr1zBcAZuLmq1E3PWnopcmNWHsbU394_MdlkPyY2rWLTS2iG4=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.piano.cat.rhythm.tiles.music.games",
+      "credit": "Agile Lion Games / Google Play",
+      "caption": "Piano Cat: Music Games 的 Google Play 商店展示画面 1"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/g9rQbc4Q21wSXGLz9VtRPTY15KBDkb5d1iOyNknkK0LLQNqhxqZB4ALZAxrV3PDmNTkA9ZQ5kL-N8q5oX_Ta=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.piano.cat.rhythm.tiles.music.games",
+      "credit": "Agile Lion Games / Google Play",
+      "caption": "Piano Cat: Music Games 的 Google Play 商店展示画面 2"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/aWQQBiHx5_ORPUOx9En7bJs3ND_PzWdnk9Uooii6Bhi8QBXE4pQtMmrKFgIOa-OdIvhOzOwYr4IZ_xnIDHNu3A=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.piano.cat.rhythm.tiles.music.games",
+      "credit": "Agile Lion Games / Google Play",
+      "caption": "Piano Cat: Music Games 的 Google Play 商店展示画面 3"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/aR_ZbCGvP3tOFDuLgN0BeFFUepoTw7Iafr_TXAhOEsAlHJSJM8YSNM9UUuSzGC9L6zr0x3qOBp9Zy7t3O-quNlM=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.piano.cat.rhythm.tiles.music.games",
+      "credit": "Agile Lion Games / Google Play",
+      "caption": "Piano Cat: Music Games 的 Google Play 商店展示画面 4"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/Soxk7E-hJmgu7IPQv2Ypj5SaeuWC7w3WQ8k_y_6D9J38qAQW8pYceRvoA_Cl_eTRPhdP8knEWU-GkITRrNtTDQ=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.piano.cat.rhythm.tiles.music.games",
+      "credit": "Agile Lion Games / Google Play",
+      "caption": "Piano Cat: Music Games 的 Google Play 商店展示画面 5"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/9MfQXAxqrBamk5XGCVqUnqG4qDP_5rw6lfwqimi-kFJaqVX_85aGTuQzd69991DUyBf0PEt1khXS7HbQURoFWSw=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.piano.cat.rhythm.tiles.music.games",
+      "credit": "Agile Lion Games / Google Play",
+      "caption": "Piano Cat: Music Games 的 Google Play 商店展示画面 6"
+    }
+  ],
+  "ratingSnapshotDate": "2026-12-21"
+}

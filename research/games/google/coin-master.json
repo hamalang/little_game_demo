@@ -1,0 +1,133 @@
+{
+  "id": "google-coin-master",
+  "market": "google",
+  "rank": 13,
+  "rankContext": "固定美国休闲游戏研究队列原始位置 #13；快照日期 2026-12-20。",
+  "snapshotDate": "2026-12-20",
+  "title": "Coin Master - Board Adventure",
+  "developer": "Moon Active",
+  "storeUrl": "https://play.google.com/store/apps/details?id=com.moonactive.cmboard",
+  "genre": "骰子冒险经营",
+  "subgenre": "掷骰获得金币、袭击村庄并建设自己的据点",
+  "summary": "《Coin Master - Board Adventure》是骰子冒险经营。通过骰子触发金币、攻击和突袭，建造村庄并参与卡牌/团队活动。 榜单队列第 13 位（快照 2026-12-20）。",
+  "rating": "4.6/5",
+  "ratingCount": "83.2K 条 Google Play 评分",
+  "analysis": {
+    "coreLoop": "通过骰子触发金币、攻击和突袭，建造村庄并参与卡牌/团队活动。",
+    "onboarding": "官方商店页可确认的起始动作是：通过骰子触发金币、攻击和突袭，建造村庄并参与卡牌/团队活动。 商店描述给出“识别目标—安排次序—完成布局”的基本规则。设计判断：首关应先教一个约束，再让玩家亲自完成一次；公开资料没有逐屏教程证据。",
+    "progression": "设计推断：后续关卡应逐步增加类别、遮挡、容量或规则组合；真正的成长来自新决策，而不是单纯堆更多物件。 当前证据中，玩家喜欢丰富的副活动、卡组和轮换事件。",
+    "monetization": "公开商店页和本次评价样本不足以确认完整广告/内购触发流程。收入设计应围绕通过骰子触发金币、攻击和突袭，建造村庄并参与卡牌/团队活动。，并避免在玩家完成目标的关键时刻打断操作。",
+    "retention": "可见回访理由来自通过骰子触发金币、攻击和突袭，建造村庄并参与卡牌/团队活动。 玩家近期正面评价提到：玩家喜欢丰富的副活动、卡组和轮换事件。。 这是基于商店信息和有限评价样本的设计判断，不代表所有玩家的动机。",
+    "presentation": "官方商店图文把主要视觉焦点放在骰子冒险经营的操作结果上；本作的辨识度由“通过骰子触发金币、攻击和突袭，建造村庄并参与卡牌/团队活动。”这一明确画面目标支撑。静态截图能证明主题与界面层级，不能证明动画手感、音效质量或帧率。",
+    "audience": "喜欢低门槛规则、整理/推理和短局完成感的玩家；不喜欢被误判或被广告打断的人可能不适合。",
+    "strengths": [
+      "玩家喜欢丰富的副活动、卡组和轮换事件。",
+      "社交活动与赠送资源制造持续回访目标。"
+    ],
+    "risks": [
+      "玩家认为离线后村庄易被破坏且成长缓慢。",
+      "高额付费、随机奖励和客服/故障处理引发不满。"
+    ],
+    "evidenceBasis": "玩法描述来自官方商店页及公开截图；玩家反馈来自下列注明日期的评价样本样本。首局流程与长期留存机制未能由静态商店信息完全验证，相关判断按设计推断理解。"
+  },
+  "feedback": {
+    "summary": "截至 2026-12-21，Google Play 页面返回的 20 条页面展示的公开评价中，按 4–5 星与 1–2 星各抽取最多 3 条归纳；商家回复未作为玩家评价。样本非随机抽样。正面主题：玩家喜欢丰富的副活动、卡组和轮换事件。；社交活动与赠送资源制造持续回访目标。；负面主题：玩家认为离线后村庄易被破坏且成长缓慢。；高额付费、随机奖励和客服/故障处理引发不满。",
+    "positiveThemes": [
+      "玩家喜欢丰富的副活动、卡组和轮换事件。",
+      "社交活动与赠送资源制造持续回访目标。"
+    ],
+    "negativeThemes": [
+      "玩家认为离线后村庄易被破坏且成长缓慢。",
+      "高额付费、随机奖励和客服/故障处理引发不满。"
+    ],
+    "sample": {
+      "capturedAt": "2026-12-21",
+      "sampleSize": 20,
+      "method": "Google Play 页面返回的 20 条页面展示的公开评价中，按 4–5 星与 1–2 星各抽取最多 3 条归纳；商家回复未作为玩家评价。样本非随机抽样。"
+    },
+    "sources": [
+      {
+        "label": "Google Play 可见评价",
+        "url": "https://play.google.com/store/apps/details?id=com.moonactive.cmboard&showAllReviews=true&hl=en_US",
+        "date": "2026-12-21 抽样",
+        "accessedAt": "2026-12-21",
+        "supports": "页面中近期玩家文字评价及其星级；总结主题，不逐字引用。"
+      },
+      {
+        "label": "Google Play 官方商店页",
+        "url": "https://play.google.com/store/apps/details?id=com.moonactive.cmboard",
+        "date": "2026-12-21",
+        "accessedAt": "2026-12-21",
+        "supports": "游戏名称、开发者、玩法简介、当前公开评分和商店截图。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "市场榜单来源",
+      "url": "https://www.appbrain.com/stats/google-play-rankings/top_free/casual/us",
+      "date": "2026-12-20",
+      "accessedAt": "2026-12-20",
+      "supports": "固定研究队列中的原始位置 #13。"
+    },
+    {
+      "label": "官方商店产品页",
+      "url": "https://play.google.com/store/apps/details?id=com.moonactive.cmboard",
+      "date": "2026-12-20",
+      "accessedAt": "2026-12-20",
+      "supports": "产品名称、开发者、商店描述、分类和公开素材入口。"
+    },
+    {
+      "label": "玩家评价入口",
+      "url": "https://play.google.com/store/apps/details?id=com.moonactive.cmboard&showAllReviews=true",
+      "date": "2026-12-20 页面可见内容",
+      "accessedAt": "2026-12-20",
+      "supports": "评价样本主题的可追溯入口；归纳结果已标注为反馈而非普遍性统计。"
+    }
+  ],
+  "artwork": {
+    "url": "https://play-lh.googleusercontent.com/pFMYxxHpIsLKeaxO9wjVRpAsgMaLKbT1kPwofNQtGi69-6fF_eUyIViAMY66auDrvsJnw2h6S5rpF8XaZcrm=s0-br30",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=com.moonactive.cmboard",
+    "credit": "Moon Active / Google Play",
+    "alt": "Coin Master - Board Adventure 商店图标"
+  },
+  "images": [
+    {
+      "url": "https://play-lh.googleusercontent.com/pcsb/AEecphY9LLroCZO31LS9HW9iN5FnTPYSeq_K4UeiTeerTm75042zor2uwJy0Cb9TGrpLXnE76m7LP_K6WgkMacj7oESqJj6WDEg=w1296-h728",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.moonactive.cmboard",
+      "credit": "Moon Active / Google Play",
+      "caption": "Coin Master - Board Adventure 的 Google Play 商店展示画面 1"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/y0vfe7vrVxJL0-w6-zaYQBK65I7lGeJkzd-gqgU3luT58NdJ3yak6apv1e3dLElG061CMsMqM-heWIBldPaWug=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.moonactive.cmboard",
+      "credit": "Moon Active / Google Play",
+      "caption": "Coin Master - Board Adventure 的 Google Play 商店展示画面 2"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/taJSwuyiLqfYuETUmhV9_WHmJvbfuZ2i9g6CpMNcUMMy4HFbPM3GNSOzXWqdcYAfQNGM0H2AClXlet0qsacftA=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.moonactive.cmboard",
+      "credit": "Moon Active / Google Play",
+      "caption": "Coin Master - Board Adventure 的 Google Play 商店展示画面 3"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/poCr9pec8vx1-HKKhzax1BPInlvE_K69Vhi1rZs1TM6QKLJgLVxxMAWjpfjgiFrj3YHTPvgcvFNZSYEl33ix=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.moonactive.cmboard",
+      "credit": "Moon Active / Google Play",
+      "caption": "Coin Master - Board Adventure 的 Google Play 商店展示画面 4"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/nJOWdQKr7m7k4oNjl6CAlXwlRHrj2nxSseEHaOGrv_7XiYijXo6Kb47DR-WOZogB5Ceb3kXQO2lvyS-Nipf8=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.moonactive.cmboard",
+      "credit": "Moon Active / Google Play",
+      "caption": "Coin Master - Board Adventure 的 Google Play 商店展示画面 5"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/lJdoOKALuxU3CSfUi0t9tC9j4uXXCRMS3UjbZDn1lcfaYxls_88w4138jACAjRPSWI1jrTJrAi39Wv0ES3HJ=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.moonactive.cmboard",
+      "credit": "Moon Active / Google Play",
+      "caption": "Coin Master - Board Adventure 的 Google Play 商店展示画面 6"
+    }
+  ],
+  "ratingSnapshotDate": "2026-12-21"
+}

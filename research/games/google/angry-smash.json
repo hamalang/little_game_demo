@@ -8,12 +8,12 @@
   "developer": "Tripledot Studios Limited",
   "storeUrl": "https://play.google.com/store/apps/details?id=com.tripledot.angrysmash",
   "genre": "物理解谜",
-  "subgenre": "大炮瞄准与连锁破坏",
-  "summary": "玩家调整大炮角度并发射炮弹，击碎箱子、木桶和石制结构，让碰撞引发连续倒塌。每关要求在较少射击中清除目标，关卡沿热带海岛和海盗据点推进；简单瞄准操作与需要寻找薄弱点的空间判断构成主要循环。",
-  "rating": "4.9",
-  "ratingCount": "约 67.5K 条评价（2026-12-21 美国 Google Play 页面访问时显示的动态值）",
+  "subgenre": "炮击热带岛屿结构，连锁摧毁障碍并解救角色",
+  "summary": "《Angry Smash》是物理解谜。瞄准炮弹击中木箱、石墙和桶状物，利用结构坍塌以尽量少的射击过关。 榜单队列第 5 位（快照 2026-12-20）。",
+  "rating": "4.9/5",
+  "ratingCount": "73.4K 条 Google Play 评分",
   "analysis": {
-    "coreLoop": "玩家观察炮台、目标和可破坏结构，调整大炮角度后发射炮弹。目标包括箱子、木桶、石墙等；击中支撑点可能让上层物件继续滚落或坍塌。官方说明强调用尽量少的炮弹清除关卡目标，并沿海岛路线继续前进。可确认的核心决策是选目标和射击角度；把每关理解为“寻找最省弹的薄弱点”是对官方玩法描述的归纳。",
+    "coreLoop": "瞄准炮弹击中木箱、石墙和桶状物，利用结构坍塌以尽量少的射击过关。",
     "onboarding": "官方商店说明把输入缩减为瞄准并松开发射，称操作容易学、精准射击需要练习；单一炮台、明显的破坏目标和即时倒塌反馈有利于快速理解操作。公开商店页面没有说明首次教学的具体步骤或首局时长，因此不能断言教程会如何安排。设计上，先让玩家体验一次击中支点的连锁倒塌，再逐渐加入更坚固的目标，能让“选哪里打”比“怎么操作”更早成为学习重点。",
     "progression": "官方页面说明关卡逐渐增加挑战，玩家穿过热带海滩、遗迹和海盗区域，并以营救被囚禁之人的故事作轻量目标。难度变化来自结构、目标与射击要求的组合；公开资料没有给出章节数量、完整关卡总量或明确难度曲线。玩家评论谈到连续游玩数百关，说明至少有用户体验到较长的关卡推进，但这不能替代对正式关卡上限的核实。",
     "monetization": "Google Play 标记游戏含广告和应用内购买。玩家反馈描述了关卡间插屏、较长的互动广告以及炮弹或奖励资源相关的广告体验；部分用户表示广告最初较少，后来变成几乎每关出现。商店页面没有公开广告触发频率、去广告价格或道具经济的完整规则，因此这些具体节奏应视为玩家在特定版本中的体验，而非所有玩家都会遇到的固定配置。免费游玩能降低尝试门槛，但频繁插屏会切断“瞄准—发射—观察倒塌”的短回合节奏。",
@@ -21,35 +21,44 @@
     "presentation": "Google Play 的官方截图呈现明亮的热带海滩、蓝色大炮和高饱和度的箱子、桶与塔楼，宣传文案突出爆炸冲击、碎裂和结构坍塌。这样的风格让目标和炮弹路径容易辨认，也把物理解谜的结果转成醒目的视觉奖励。商店资料没有足够信息核实完整音效设计、动画性能或设备适配表现，因此这些部分不作推断。",
     "audience": "适合喜欢短时瞄准谜题、物理破坏反馈和轻度空间规划的单人休闲玩家。Google Play 将其列为 Puzzle，标注单人、离线、轻松风格和 Everyone；因此它不依赖多人配对，也适合碎片时间游玩。希望完全没有插屏广告，或不喜欢后期炮弹限制和反复挑战的玩家，可能会更早感到摩擦。",
     "strengths": [
-      "瞄准后发射的动作简单直观，玩家很快就能进入破坏目标的主要循环。",
-      "箱子、木桶和塔楼的连锁倒塌把射击判断变成即时、可见的成功反馈。",
-      "海岛与海盗主题为连续关卡提供轻量叙事线索，较难关卡又能让精准射击玩家继续练习。"
+      "评论喜欢炮击和连锁坍塌的爽感。",
+      "短关卡和主题画面适合打发时间。"
     ],
     "risks": [
-      "玩家报告插屏可能在少数关卡后或每关结束时出现；打断频率会削弱短局和随手游玩的体验。",
-      "有玩家认为后续关卡炮弹限制突然变严、失败后奖励损失，进而怀疑难度在推动购买；这是玩家感受，不能证明游戏实际操纵了难度。",
-      "如果关卡长期只替换结构外观而缺少新的射击规则，重复瞄准会削弱连锁破坏的新鲜感；公开资料没有提供足够关卡样本来判断后期变化。"
-    ]
+      "负面评论集中在广告频率和长广告。",
+      "玩家认为后期弹药限制突然变严、关卡似乎诱导购买增益。"
+    ],
+    "evidenceBasis": "玩法描述来自官方商店页及公开截图；玩家反馈来自下列注明日期的评价样本样本。首局流程与长期留存机制未能由静态商店信息完全验证，相关判断按设计推断理解。"
   },
   "feedback": {
-    "summary": "截至 2026-12-21，美国 Google Play 页面显示 4.9 星、约 67.5K 条评价。可见评论既称赞短局破坏、炮弹数量充足和较高关卡更有挑战，也有人抱怨玩两三关后遇到需要多次点击的长插屏，或感到关卡难度和奖励损失突然变化。另一位玩家表示游戏起初广告不多，但后来几乎每关都出现。负面评论里的“故意逼付费”是用户对体验的解释，不是已证实的商业设计事实；页面展示的评价也不是随机样本，不能代表所有玩家。",
+    "summary": "截至 2026-12-21，Google Play 页面返回的 20 条页面展示的公开评价中，按 4–5 星与 1–2 星各抽取最多 3 条归纳；商家回复未作为玩家评价。样本非随机抽样。正面主题：评论喜欢炮击和连锁坍塌的爽感。；短关卡和主题画面适合打发时间。；负面主题：负面评论集中在广告频率和长广告。；玩家认为后期弹药限制突然变严、关卡似乎诱导购买增益。",
     "positiveThemes": [
-      "玩家称赞瞄准和击碎结构容易理解，适合短时间游玩或单纯享受破坏反馈。",
-      "有用户觉得开始阶段炮弹足够、广告不算多；也有玩家喜欢随着进度增加的关卡挑战。",
-      "高饱和度海岛场景和连续倒塌让射击命中获得直接的爽快反馈。"
+      "评论喜欢炮击和连锁坍塌的爽感。",
+      "短关卡和主题画面适合打发时间。"
     ],
     "negativeThemes": [
-      "2026-12-07 的一则 Google Play 评论称玩两三关后就遇到约 30 秒且需要互动点击的广告。",
-      "2026-12-05 的玩家更新评论称广告后来开始几乎每关出现，虽然仍觉得游戏有趣。",
-      "2026-12-15 的玩家认为前期关卡过易、之后突然变难并损失奖励，担忧炮弹限制会带来付费压力；这反映公平感问题，但不能单独证明关卡被刻意调节。"
+      "负面评论集中在广告频率和长广告。",
+      "玩家认为后期弹药限制突然变严、关卡似乎诱导购买增益。"
     ],
+    "sample": {
+      "capturedAt": "2026-12-21",
+      "sampleSize": 20,
+      "method": "Google Play 页面返回的 20 条页面展示的公开评价中，按 4–5 星与 1–2 星各抽取最多 3 条归纳；商家回复未作为玩家评价。样本非随机抽样。"
+    },
     "sources": [
       {
-        "label": "Google Play 美国商店页及可见玩家评价",
-        "url": "https://play.google.com/store/apps/details?gl=us&hl=en&id=com.tripledot.angrysmash",
-        "date": "可见评价发表于 2026-12-05、2026-12-07 和 2026-12-15",
+        "label": "Google Play 可见评价",
+        "url": "https://play.google.com/store/apps/details?id=com.tripledot.angrysmash&showAllReviews=true&hl=en_US",
+        "date": "2026-12-21 抽样",
         "accessedAt": "2026-12-21",
-        "supports": "评分量级、玩家对短局破坏和炮弹数量的认可，以及插屏频率、难度突变和奖励损失的投诉。评论由商店页面展示，属于自选样本。"
+        "supports": "页面中近期玩家文字评价及其星级；总结主题，不逐字引用。"
+      },
+      {
+        "label": "Google Play 官方商店页",
+        "url": "https://play.google.com/store/apps/details?id=com.tripledot.angrysmash",
+        "date": "2026-12-21",
+        "accessedAt": "2026-12-21",
+        "supports": "游戏名称、开发者、玩法简介、当前公开评分和商店截图。"
       }
     ]
   },
@@ -70,29 +79,48 @@
     }
   ],
   "artwork": {
-    "url": "https://play-lh.googleusercontent.com/yxdxdqDBrsmKAdGlvKhAb-JQRxmAFJl1FSuM3DHF7gHhx08d-O3BbytwgHMdJWpp4cdDydK202EEcAczuaZHXg=w240-h480",
+    "url": "https://play-lh.googleusercontent.com/yxdxdqDBrsmKAdGlvKhAb-JQRxmAFJl1FSuM3DHF7gHhx08d-O3BbytwgHMdJWpp4cdDydK202EEcAczuaZHXg=s0-br30",
     "sourceUrl": "https://play.google.com/store/apps/details?id=com.tripledot.angrysmash",
     "credit": "Tripledot Studios Limited / Google Play",
-    "alt": "Angry Smash Google Play 商店图标"
+    "alt": "Angry Smash 商店图标"
   },
   "images": [
     {
-      "url": "https://play-lh.googleusercontent.com/VzhqO_MRvV-PhtyneBh-7NSiUYhpxNndeULNyiEHj-vdInpReONWhK6PGsHOEkdfM-unAKnDoEsdFtymGdUDRA=w526-h296",
+      "url": "https://play-lh.googleusercontent.com/rmRkY61CXqyPH5ANte-fcBtKnnLwm9UVRps1y01jjTaD7b-WPCc1STybrFZCW--S3s1ZXF-J3AfCWjxqcXkHzp8=w1052-h592",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.tripledot.angrysmash",
       "credit": "Tripledot Studios Limited / Google Play",
-      "caption": "Angry Smash 的 Google Play 展示画面：向岛上结构发射大炮"
+      "caption": "Angry Smash 的 Google Play 商店展示画面 1"
     },
     {
-      "url": "https://play-lh.googleusercontent.com/KSASBL9EO9qZFfM4oD5aI0soIil1tapP8pxq7tLHeuqR0Mw-YcAUJoa2YkZA5UDHT5KzqMwSdJm2TJ7QrJZB=w526-h296",
+      "url": "https://play-lh.googleusercontent.com/oJff2_TUTn8SzBUUW7SWg4lmxWCdAZSdoruL1Y_NjhzNoDWgGT6A2Xcec6IaH5UuvexQy_XpRupH4IUvixub=w1052-h592",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.tripledot.angrysmash",
       "credit": "Tripledot Studios Limited / Google Play",
-      "caption": "Angry Smash 的 Google Play 展示画面：用连锁炮弹清除塔楼"
+      "caption": "Angry Smash 的 Google Play 商店展示画面 2"
     },
     {
-      "url": "https://play-lh.googleusercontent.com/oJff2_TUTn8SzBUUW7SWg4lmxWCdAZSdoruL1Y_NjhzNoDWgGT6A2Xcec6IaH5UuvexQy_XpRupH4IUvixub=w526-h296",
+      "url": "https://play-lh.googleusercontent.com/lFp5C5UttROt7Fr6cJclpTw2VUOhLYIabfpuQzHWhEihJuBXsttRozW0A28qJZ7fbZlEpFVpOlXXZdKWttaXyGc=w1052-h592",
       "sourceUrl": "https://play.google.com/store/apps/details?id=com.tripledot.angrysmash",
       "credit": "Tripledot Studios Limited / Google Play",
-      "caption": "Angry Smash 的 Google Play 展示画面：明亮的海岛破坏关卡"
+      "caption": "Angry Smash 的 Google Play 商店展示画面 3"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/l9vfpv_xkJDFjj1Eck3C0fin7ywkfsEDs5vKdadLjAcjWQWoLDlFKn2NTMh-3A9lO2DovZSymcQ2wr7_Wfs5XA=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.tripledot.angrysmash",
+      "credit": "Tripledot Studios Limited / Google Play",
+      "caption": "Angry Smash 的 Google Play 商店展示画面 4"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/gLocf5UVr_mF7YqgeeOKkeT164_RYpAuj1knINWRgu6xL00AZVOzqElCTxnc7_cCwdr8NjJ7Be2LZR7n6E_fJV8=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.tripledot.angrysmash",
+      "credit": "Tripledot Studios Limited / Google Play",
+      "caption": "Angry Smash 的 Google Play 商店展示画面 5"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/aXI1HwgZ0tjrjensKikZrJ-v0ovA4hmODYsDRxQzpZoh3cFQY3OVmNOioVDPZCyHKItMU4i9XcX6Ke3X_CiJ=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.tripledot.angrysmash",
+      "credit": "Tripledot Studios Limited / Google Play",
+      "caption": "Angry Smash 的 Google Play 商店展示画面 6"
     }
-  ]
+  ],
+  "ratingSnapshotDate": "2026-12-21"
 }

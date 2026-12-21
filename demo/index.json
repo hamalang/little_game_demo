@@ -1,0 +1,114 @@
+{
+  "prototypes": [
+    {
+      "title": "Shelf Sprint",
+      "genre": "收纳与规划解谜",
+      "status": "PLAYABLE",
+      "description": "把散落物件送进对应的货架，利用有限的暂存位完成连续整理。",
+      "path": "demo/shelf-sprint/index.html",
+      "references": [
+        "Tidy Room!",
+        "Tidy House: Clean Room Sort"
+      ]
+    },
+    {
+      "title": "Pantry Parade",
+      "genre": "收纳与规划解谜",
+      "status": "PLAYABLE",
+      "description": "在移动的厨房传送带上配对食材，连成三组即可清空一轮。",
+      "path": "demo/pantry-parade/index.html",
+      "references": [
+        "Bus Fever Party!",
+        "Bus Crowd - Traffic Jam"
+      ]
+    },
+    {
+      "title": "Pocket Orchard",
+      "genre": "经营与生活模拟",
+      "status": "PLAYABLE",
+      "description": "点击果树收获种子，把同级果实合成更高一级的树，扩张一座小果园。",
+      "path": "demo/pocket-orchard/index.html",
+      "references": [
+        "Township",
+        "Stardew Valley"
+      ]
+    },
+    {
+      "title": "Lighthouse Ledger",
+      "genre": "经营与生活模拟",
+      "status": "PLAYABLE",
+      "description": "修复灯塔的房间，收集零件并把收入投入下一次升级。",
+      "path": "demo/lighthouse-ledger/index.html",
+      "references": [
+        "Cozy Repair",
+        "Dressmaker"
+      ]
+    },
+    {
+      "title": "Cloud Counter",
+      "genre": "放置与增量成长",
+      "status": "PLAYABLE",
+      "description": "点击云朵收集水滴，用自动收集器把短暂操作变成持续增长。",
+      "path": "demo/cloud-counter/index.html",
+      "references": [
+        "Cookie Clicker",
+        "Idle Engine Simulator: Tycoon"
+      ]
+    },
+    {
+      "title": "Tiny Foundry",
+      "genre": "放置与增量成长",
+      "status": "PLAYABLE",
+      "description": "生产金属、解锁工位，再把工厂调成一个会自己运转的小循环。",
+      "path": "demo/tiny-foundry/index.html",
+      "references": [
+        "Revolution Idle",
+        "Melvor Idle 2: A RuneScape Adventure"
+      ]
+    },
+    {
+      "title": "Orbit Pop",
+      "genre": "短局街机与反应",
+      "status": "PLAYABLE",
+      "description": "点击绕轨道飞行的光点，在它们缩小前累积分数和连击。",
+      "path": "demo/orbit-pop/index.html",
+      "references": [
+        "Sled Surfers",
+        "Hole.io - Original Hole Game"
+      ]
+    },
+    {
+      "title": "Skyline Swipe",
+      "genre": "短局街机与反应",
+      "status": "PLAYABLE",
+      "description": "左右移动小车穿过城市缺口，越过的楼层越多，速度越快。",
+      "path": "demo/skyline-swipe/index.html",
+      "references": [
+        "Paper.io 2",
+        "Geometry Dash"
+      ]
+    },
+    {
+      "title": "Beat Bloom",
+      "genre": "节奏与模式记忆",
+      "status": "PLAYABLE",
+      "description": "记住花瓣亮起的顺序，按键跟上节拍，把一段旋律种进花园。",
+      "path": "demo/beat-bloom/index.html",
+      "references": [
+        "Rhythm Tiles: Pop Songs",
+        "Magic Tiles 3: Piano Game"
+      ]
+    },
+    {
+      "title": "Mosaic Match",
+      "genre": "节奏与模式记忆",
+      "status": "PLAYABLE",
+      "description": "翻开颜色方块寻找成对图案，在有限步数里完成一面马赛克。",
+      "path": "demo/mosaic-match/index.html",
+      "references": [
+        "Meowdoku!",
+        "Word Tiles - Relaxing Puzzle"
+      ]
+    }
+  ]
+}

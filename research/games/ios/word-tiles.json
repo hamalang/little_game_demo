@@ -1,0 +1,133 @@
+{
+  "id": "ios-word-tiles",
+  "market": "ios",
+  "rank": 14,
+  "rankContext": "固定美国休闲游戏研究队列原始位置 #14；快照日期 2026-12-21。",
+  "snapshotDate": "2026-12-21",
+  "title": "Word Tiles - Relaxing Puzzle",
+  "developer": "Agave Games",
+  "storeUrl": "https://apps.apple.com/us/app/word-tiles-relaxing-puzzle/id6783815362",
+  "genre": "文字拼图",
+  "subgenre": "连接字母方块填满棋盘并遵守每格使用次数",
+  "summary": "《Word Tiles - Relaxing Puzzle》是文字拼图。由字母连接组成单词填入空格，按字母方块数字控制使用次数。 榜单队列第 14 位（快照 2026-12-21）。",
+  "rating": "4.9/5",
+  "ratingCount": "135,017 条美国 App Store 评分",
+  "analysis": {
+    "coreLoop": "由字母连接组成单词填入空格，按字母方块数字控制使用次数。",
+    "onboarding": "官方商店页可确认的起始动作是：由字母连接组成单词填入空格，按字母方块数字控制使用次数。 商店描述给出“识别目标—安排次序—完成布局”的基本规则。设计判断：首关应先教一个约束，再让玩家亲自完成一次；公开资料没有逐屏教程证据。",
+    "progression": "设计推断：后续关卡应逐步增加类别、遮挡、容量或规则组合；真正的成长来自新决策，而不是单纯堆更多物件。 当前证据中，玩家喜欢无计时压力的词语挑战。",
+    "monetization": "近期玩家评价直接提及广告压力：评论抱怨宣传与实际画面不符、关卡后广告过多。 这类摩擦会影响玩家是否愿意继续尝试；实际展示频次可能因地区、版本和是否购买而异。",
+    "retention": "可见回访理由来自由字母连接组成单词填入空格，按字母方块数字控制使用次数。 玩家近期正面评价提到：玩家喜欢无计时压力的词语挑战。。 这是基于商店信息和有限评价样本的设计判断，不代表所有玩家的动机。",
+    "presentation": "官方商店图文把主要视觉焦点放在文字拼图的操作结果上；本作的辨识度由“由字母连接组成单词填入空格，按字母方块数字控制使用次数。”这一明确画面目标支撑。静态截图能证明主题与界面层级，不能证明动画手感、音效质量或帧率。",
+    "audience": "喜欢低门槛规则、整理/推理和短局完成感的玩家；不喜欢被误判或被广告打断的人可能不适合。",
+    "strengths": [
+      "玩家喜欢无计时压力的词语挑战。",
+      "近期评论肯定其容易上手且有一定难度。"
+    ],
+    "risks": [
+      "玩家报告常见合法单词被词库拒绝。",
+      "评论抱怨宣传与实际画面不符、关卡后广告过多。"
+    ],
+    "evidenceBasis": "玩法描述来自官方商店页及公开截图；玩家反馈来自下列注明日期的近期评价样本。首局流程与长期留存机制未能由静态商店信息完全验证，相关判断按设计推断理解。"
+  },
+  "feedback": {
+    "summary": "截至 2026-12-21，Apple 美国区近期顾客评价 RSS 返回 50 条书面评价；按 4–5 星与 1–2 星各抽取最多 3 条归纳主题。样本按近期/星级选取，非随机抽样。正面主题：玩家喜欢无计时压力的词语挑战。；近期评论肯定其容易上手且有一定难度。；负面主题：玩家报告常见合法单词被词库拒绝。；评论抱怨宣传与实际画面不符、关卡后广告过多。",
+    "positiveThemes": [
+      "玩家喜欢无计时压力的词语挑战。",
+      "近期评论肯定其容易上手且有一定难度。"
+    ],
+    "negativeThemes": [
+      "玩家报告常见合法单词被词库拒绝。",
+      "评论抱怨宣传与实际画面不符、关卡后广告过多。"
+    ],
+    "sample": {
+      "capturedAt": "2026-12-21",
+      "sampleSize": 50,
+      "method": "Apple 美国区近期顾客评价 RSS 返回 50 条书面评价；按 4–5 星与 1–2 星各抽取最多 3 条归纳主题。样本按近期/星级选取，非随机抽样。"
+    },
+    "sources": [
+      {
+        "label": "Apple 顾客评价页",
+        "url": "https://apps.apple.com/us/app/word-tiles-relaxing-puzzle/id6783815362?platform=iphone&see-all=reviews",
+        "date": "2026-12-21 抽样",
+        "accessedAt": "2026-12-21",
+        "supports": "美国区近期书面评价；归纳好评与批评主题，不将其视为总体统计。"
+      },
+      {
+        "label": "Apple 顾客评价 RSS",
+        "url": "https://itunes.apple.com/us/rss/customerreviews/id=6783815362/sortBy=mostRecent/json",
+        "date": "2026-12-21",
+        "accessedAt": "2026-12-21",
+        "supports": "最多 50 条近期书面评价的抽样入口。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "市场榜单来源",
+      "url": "https://apps.apple.com/us/charts/iphone/top-free-games/6014",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "固定研究队列中的原始位置 #14。"
+    },
+    {
+      "label": "官方商店产品页",
+      "url": "https://apps.apple.com/us/app/word-tiles-relaxing-puzzle/id6783815362",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "产品名称、开发者、商店描述、分类和公开素材入口。"
+    },
+    {
+      "label": "玩家评价入口",
+      "url": "https://apps.apple.com/us/app/word-tiles-relaxing-puzzle/id6783815362?platform=iphone&see-all=reviews",
+      "date": "2026-12-21 页面可见内容",
+      "accessedAt": "2026-12-21",
+      "supports": "近期评价主题的可追溯入口；归纳结果已标注为反馈而非普遍性统计。"
+    }
+  ],
+  "artwork": {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/1a/db/591adb7a-add7-e85c-acd3-464b8690ead2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "sourceUrl": "https://apps.apple.com/us/app/word-tiles-relaxing-puzzle/id6783815362",
+    "credit": "Agave Games / Apple App Store",
+    "alt": "Word Tiles - Relaxing Puzzle 商店图标"
+  },
+  "images": [
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/01/02/63/010263f9-f4d7-e26b-43c3-5c89bccf3c15/1_1179x2556.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/word-tiles-relaxing-puzzle/id6783815362",
+      "credit": "Agave Games / Apple App Store",
+      "caption": "Word Tiles - Relaxing Puzzle 的 App Store 游戏画面 1"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/a2/f4/8ca2f4a1-9756-e84d-69f0-a29d99f5798b/2_1179x2556.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/word-tiles-relaxing-puzzle/id6783815362",
+      "credit": "Agave Games / Apple App Store",
+      "caption": "Word Tiles - Relaxing Puzzle 的 App Store 游戏画面 2"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/52/05/dc/5205dc87-d009-f2ce-d6ff-75035c2f8d2e/3_1179x2556.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/word-tiles-relaxing-puzzle/id6783815362",
+      "credit": "Agave Games / Apple App Store",
+      "caption": "Word Tiles - Relaxing Puzzle 的 App Store 游戏画面 3"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/10/b5/4010b56c-235f-4603-3d9d-ad8a942b36dd/4_1179x2556.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/word-tiles-relaxing-puzzle/id6783815362",
+      "credit": "Agave Games / Apple App Store",
+      "caption": "Word Tiles - Relaxing Puzzle 的 App Store 游戏画面 4"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e2/83/a6/e283a6b7-f795-0ae7-13c3-007bf7ce46cd/5_1179x2556.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/word-tiles-relaxing-puzzle/id6783815362",
+      "credit": "Agave Games / Apple App Store",
+      "caption": "Word Tiles - Relaxing Puzzle 的 App Store 游戏画面 5"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/03/22/8e/03228e9d-60b9-ec90-6bdb-4dde6a67af86/6_1179x2556.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/word-tiles-relaxing-puzzle/id6783815362",
+      "credit": "Agave Games / Apple App Store",
+      "caption": "Word Tiles - Relaxing Puzzle 的 App Store 游戏画面 6"
+    }
+  ],
+  "ratingSnapshotDate": "2026-12-21"
+}

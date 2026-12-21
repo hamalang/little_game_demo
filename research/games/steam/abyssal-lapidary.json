@@ -1,0 +1,133 @@
+{
+  "id": "steam-abyssal-lapidary",
+  "market": "steam",
+  "rank": 30,
+  "rankContext": "固定美国休闲游戏研究队列原始位置 #30；快照日期 2026-12-21。",
+  "snapshotDate": "2026-12-21",
+  "title": "Abyssal Lapidary",
+  "developer": "Light Worm",
+  "storeUrl": "https://store.steampowered.com/app/3797790/",
+  "genre": "宝石工坊经营模拟",
+  "subgenre": "鉴定原矿、切割宝石并为奇特客户制作珠宝",
+  "summary": "《Abyssal Lapidary》是宝石工坊经营模拟。在地下维多利亚风城市评估矿石价值，切割和镶嵌宝石以完成客户需求。 榜单队列第 30 位（快照 2026-12-21）。",
+  "rating": "Very Positive",
+  "ratingCount": "775 条 Steam 评价（704 正面 / 71 负面）",
+  "analysis": {
+    "coreLoop": "在地下维多利亚风城市评估矿石价值，切割和镶嵌宝石以完成客户需求。",
+    "onboarding": "官方商店页可确认的起始动作是：在地下维多利亚风城市评估矿石价值，切割和镶嵌宝石以完成客户需求。 商店描述先给玩家一个具体身份和可执行订单/生产动作。设计判断：从一次收获、维修或服务开始，比先展示复杂菜单更容易建立因果关系。",
+    "progression": "设计推断：内容应沿着“完成当前订单/照料—获得资源—解锁新区域或项目”形成可见进度，同时保留玩家自己的安排空间。 当前证据中，玩家喜欢哥特式设定、宝石发现与工坊循环。",
+    "monetization": "Steam 商店将本作作为付费游戏发行；商店未标记应用内购买或广告；商业化应按一次性购买后的内容价值衡量。近期玩家反馈另外指出：更新后失声、崩溃和性能问题是具体投诉。",
+    "retention": "可见回访理由来自在地下维多利亚风城市评估矿石价值，切割和镶嵌宝石以完成客户需求。 玩家近期正面评价提到：玩家喜欢哥特式设定、宝石发现与工坊循环。。 这是基于商店信息和有限评价样本的设计判断，不代表所有玩家的动机。",
+    "presentation": "官方商店图文把主要视觉焦点放在宝石工坊经营模拟的操作结果上；本作的辨识度由“在地下维多利亚风城市评估矿石价值，切割和镶嵌宝石以完成客户需求。”这一明确画面目标支撑。静态截图能证明主题与界面层级，不能证明动画手感、音效质量或帧率。",
+    "audience": "喜欢慢节奏经营、收集和可见空间变化的玩家；只想快速通关或不愿等待生产进度的人可能感到拖沓。",
+    "strengths": [
+      "玩家喜欢哥特式设定、宝石发现与工坊循环。",
+      "不少评价觉得它放松、短而有趣。"
+    ],
+    "risks": [
+      "更新后失声、崩溃和性能问题是具体投诉。",
+      "有玩家认为成长太慢、玩法浅或切割制作流程不稳定。"
+    ],
+    "evidenceBasis": "玩法描述来自官方商店页及公开截图；玩家反馈来自下列注明日期的近期评价样本。首局流程与长期留存机制未能由静态商店信息完全验证，相关判断按设计推断理解。"
+  },
+  "feedback": {
+    "summary": "截至 2026-12-21，Steam 评价服务记录 775 条总体评价（Very Positive）；同时读取最近 20 条英文评价，并分别查看最多 4 条正面/负面近期样本。小样本和英文筛选不代表全部玩家。正面主题：玩家喜欢哥特式设定、宝石发现与工坊循环。；不少评价觉得它放松、短而有趣。；负面主题：更新后失声、崩溃和性能问题是具体投诉。；有玩家认为成长太慢、玩法浅或切割制作流程不稳定。",
+    "positiveThemes": [
+      "玩家喜欢哥特式设定、宝石发现与工坊循环。",
+      "不少评价觉得它放松、短而有趣。"
+    ],
+    "negativeThemes": [
+      "更新后失声、崩溃和性能问题是具体投诉。",
+      "有玩家认为成长太慢、玩法浅或切割制作流程不稳定。"
+    ],
+    "sample": {
+      "capturedAt": "2026-12-21",
+      "sampleSize": 20,
+      "method": "Steam 评价服务记录 775 条总体评价（Very Positive）；同时读取最近 20 条英文评价，并分别查看最多 4 条正面/负面近期样本。小样本和英文筛选不代表全部玩家。"
+    },
+    "sources": [
+      {
+        "label": "Steam Community 近期评价",
+        "url": "https://steamcommunity.com/app/3797790/reviews/?filterLanguage=english&browsefilter=mostrecent",
+        "date": "2026-12-21 抽样",
+        "accessedAt": "2026-12-21",
+        "supports": "最近英文玩家评价；正负面样本用于发现主题，不代表总体比例。"
+      },
+      {
+        "label": "Steam 用户评价 API 文档",
+        "url": "https://partner.steamgames.com/doc/webapi/IUserReviewsService",
+        "date": "2026-12-21",
+        "accessedAt": "2026-12-21",
+        "supports": "评价总数、正负面合计及近期样本的官方接口说明。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "市场榜单来源",
+      "url": "https://steamdb.info/charts/?tagid=597",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "固定研究队列中的原始位置 #30。"
+    },
+    {
+      "label": "官方商店产品页",
+      "url": "https://store.steampowered.com/app/3797790/",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "产品名称、开发者、商店描述、分类和公开素材入口。"
+    },
+    {
+      "label": "玩家评价入口",
+      "url": "https://steamcommunity.com/app/3797790/reviews/?filterLanguage=english&browsefilter=mostrecent",
+      "date": "2026-12-21 页面抽样",
+      "accessedAt": "2026-12-21",
+      "supports": "读取 Steam Community 近期页面的 10 条可见评价（Recommended 8 / Not Recommended 2）；页面只显示月日，主题按文本归纳。"
+    }
+  ],
+  "artwork": {
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/29a4f4719ab13747f5db9105eadf43fa60b285bc/header.jpg?t=1797836689",
+    "sourceUrl": "https://store.steampowered.com/app/3797790/",
+    "credit": "XD / Steam Store",
+    "alt": "Abyssal Lapidary Steam 商店图"
+  },
+  "images": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/a7e43b11743b6da9ec901dcb9795ab317e204bbb/ss_a7e43b11743b6da9ec901dcb9795ab317e204bbb.1920x1080.jpg?t=1797836689",
+      "sourceUrl": "https://store.steampowered.com/app/3797790/",
+      "credit": "XD / Steam Store",
+      "caption": "Abyssal Lapidary 的 Steam 游戏画面 1"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/384c5a1faca7ebad9388074a0da5c9140181f0cf/ss_384c5a1faca7ebad9388074a0da5c9140181f0cf.1920x1080.jpg?t=1797836689",
+      "sourceUrl": "https://store.steampowered.com/app/3797790/",
+      "credit": "XD / Steam Store",
+      "caption": "Abyssal Lapidary 的 Steam 游戏画面 2"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/7607f38e2cf250476ebe29f122c484a11fe464d8/ss_7607f38e2cf250476ebe29f122c484a11fe464d8.1920x1080.jpg?t=1797836689",
+      "sourceUrl": "https://store.steampowered.com/app/3797790/",
+      "credit": "XD / Steam Store",
+      "caption": "Abyssal Lapidary 的 Steam 游戏画面 3"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/5b888df2ae6bffd3ff44a3b67fa1a278af406c4d/ss_5b888df2ae6bffd3ff44a3b67fa1a278af406c4d.1920x1080.jpg?t=1797836689",
+      "sourceUrl": "https://store.steampowered.com/app/3797790/",
+      "credit": "XD / Steam Store",
+      "caption": "Abyssal Lapidary 的 Steam 游戏画面 4"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/eacbc046c638a76ba085207fd49827749242fe86/ss_eacbc046c638a76ba085207fd49827749242fe86.1920x1080.jpg?t=1797836689",
+      "sourceUrl": "https://store.steampowered.com/app/3797790/",
+      "credit": "XD / Steam Store",
+      "caption": "Abyssal Lapidary 的 Steam 游戏画面 5"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/e57d0db2d04f9570292e999b29e80f1de1cd2eb8/ss_e57d0db2d04f9570292e999b29e80f1de1cd2eb8.1920x1080.jpg?t=1797836689",
+      "sourceUrl": "https://store.steampowered.com/app/3797790/",
+      "credit": "XD / Steam Store",
+      "caption": "Abyssal Lapidary 的 Steam 游戏画面 6"
+    }
+  ],
+  "ratingSnapshotDate": "2026-12-21"
+}

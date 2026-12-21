@@ -1,0 +1,4 @@
+const icons=['🌱','🍏','🍎','🍐','🍊','🍑'];let cells=Array(9).fill(0),seeds=3,best=1;const $=s=>document.querySelector(s);const orchard=$('#orchard');
+function draw(){orchard.replaceChildren();cells.forEach((level,i)=>{const b=document.createElement('button');b.className='item';b.textContent=level?icons[level-1]:'＋';b.title=level?'树级 '+level:'空地';b.onclick=()=>plant(i);orchard.append(b)});$('#seeds').textContent=seeds;$('#best').textContent=best}
+function plant(i){if(cells[i]===0){if(!seeds){$('#notice').textContent='没有种子了，先点击“收获种子”。';return}cells[i]=1;seeds--;$('#notice').textContent='树苗种下了；点击相同等级的两棵树进行合成。';draw();return}const other=cells.findIndex((v,n)=>n!==i&&v===cells[i]);if(other<0){$('#notice').textContent='还没有另一棵同级树可以合成。';return}cells[other]=0;cells[i]++;best=Math.max(best,cells[i]);$('#notice').textContent='合成成功，果树升级到 '+cells[i]+' 级。';draw()}
+$('#harvest').onclick=()=>{seeds+=2;$('#notice').textContent='收获了两颗种子。';draw()};draw();

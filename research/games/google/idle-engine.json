@@ -1,0 +1,133 @@
+{
+  "id": "google-idle-engine",
+  "market": "google",
+  "rank": 10,
+  "rankContext": "固定美国休闲游戏研究队列原始位置 #10；快照日期 2026-12-20。",
+  "snapshotDate": "2026-12-20",
+  "title": "Idle Engine Simulator: Tycoon",
+  "developer": "Mamboo Entertainment",
+  "storeUrl": "https://play.google.com/store/apps/details?id=com.studioadept.engine",
+  "genre": "放置经营",
+  "subgenre": "改装发动机、调校马力/效率并累积闲置收入",
+  "summary": "《Idle Engine Simulator: Tycoon》是放置经营。购买零件、调校和测功，平衡马力与效率，让引擎升级带来更高收益。 榜单队列第 10 位（快照 2026-12-20）。",
+  "rating": "4.2/5",
+  "ratingCount": "4.61K 条 Google Play 评分",
+  "analysis": {
+    "coreLoop": "购买零件、调校和测功，平衡马力与效率，让引擎升级带来更高收益。",
+    "onboarding": "官方商店页可确认的起始动作是：购买零件、调校和测功，平衡马力与效率，让引擎升级带来更高收益。 商店描述先给玩家一个具体身份和可执行订单/生产动作。设计判断：从一次收获、维修或服务开始，比先展示复杂菜单更容易建立因果关系。",
+    "progression": "设计推断：内容应沿着“完成当前订单/照料—获得资源—解锁新区域或项目”形成可见进度，同时保留玩家自己的安排空间。 当前证据中，汽车爱好者喜欢发动机声音和零件升级。",
+    "monetization": "近期玩家评价直接提及广告压力：评论抱怨强制广告甚至购买去广告后仍出现。 这类摩擦会影响玩家是否愿意继续尝试；实际展示频次可能因地区、版本和是否购买而异。",
+    "retention": "可见回访理由来自购买零件、调校和测功，平衡马力与效率，让引擎升级带来更高收益。 玩家近期正面评价提到：汽车爱好者喜欢发动机声音和零件升级。。 这是基于商店信息和有限评价样本的设计判断，不代表所有玩家的动机。",
+    "presentation": "官方商店图文把主要视觉焦点放在放置经营的操作结果上；本作的辨识度由“购买零件、调校和测功，平衡马力与效率，让引擎升级带来更高收益。”这一明确画面目标支撑。静态截图能证明主题与界面层级，不能证明动画手感、音效质量或帧率。",
+    "audience": "喜欢慢节奏经营、收集和可见空间变化的玩家；只想快速通关或不愿等待生产进度的人可能感到拖沓。",
+    "strengths": [
+      "汽车爱好者喜欢发动机声音和零件升级。",
+      "有玩家意外喜欢可后台成长的轻度放置循环。"
+    ],
+    "risks": [
+      "评论抱怨强制广告甚至购买去广告后仍出现。",
+      "UI 难懂、升级数值膨胀和预设小游戏结果削弱策略感。"
+    ],
+    "evidenceBasis": "玩法描述来自官方商店页及公开截图；玩家反馈来自下列注明日期的评价样本样本。首局流程与长期留存机制未能由静态商店信息完全验证，相关判断按设计推断理解。"
+  },
+  "feedback": {
+    "summary": "截至 2026-12-21，Google Play 页面返回的 20 条页面展示的公开评价中，按 4–5 星与 1–2 星各抽取最多 3 条归纳；商家回复未作为玩家评价。样本非随机抽样。正面主题：汽车爱好者喜欢发动机声音和零件升级。；有玩家意外喜欢可后台成长的轻度放置循环。；负面主题：评论抱怨强制广告甚至购买去广告后仍出现。；UI 难懂、升级数值膨胀和预设小游戏结果削弱策略感。",
+    "positiveThemes": [
+      "汽车爱好者喜欢发动机声音和零件升级。",
+      "有玩家意外喜欢可后台成长的轻度放置循环。"
+    ],
+    "negativeThemes": [
+      "评论抱怨强制广告甚至购买去广告后仍出现。",
+      "UI 难懂、升级数值膨胀和预设小游戏结果削弱策略感。"
+    ],
+    "sample": {
+      "capturedAt": "2026-12-21",
+      "sampleSize": 20,
+      "method": "Google Play 页面返回的 20 条页面展示的公开评价中，按 4–5 星与 1–2 星各抽取最多 3 条归纳；商家回复未作为玩家评价。样本非随机抽样。"
+    },
+    "sources": [
+      {
+        "label": "Google Play 可见评价",
+        "url": "https://play.google.com/store/apps/details?id=com.studioadept.engine&showAllReviews=true&hl=en_US",
+        "date": "2026-12-21 抽样",
+        "accessedAt": "2026-12-21",
+        "supports": "页面中近期玩家文字评价及其星级；总结主题，不逐字引用。"
+      },
+      {
+        "label": "Google Play 官方商店页",
+        "url": "https://play.google.com/store/apps/details?id=com.studioadept.engine",
+        "date": "2026-12-21",
+        "accessedAt": "2026-12-21",
+        "supports": "游戏名称、开发者、玩法简介、当前公开评分和商店截图。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "市场榜单来源",
+      "url": "https://www.appbrain.com/stats/google-play-rankings/top_free/casual/us",
+      "date": "2026-12-20",
+      "accessedAt": "2026-12-20",
+      "supports": "固定研究队列中的原始位置 #10。"
+    },
+    {
+      "label": "官方商店产品页",
+      "url": "https://play.google.com/store/apps/details?id=com.studioadept.engine",
+      "date": "2026-12-20",
+      "accessedAt": "2026-12-20",
+      "supports": "产品名称、开发者、商店描述、分类和公开素材入口。"
+    },
+    {
+      "label": "玩家评价入口",
+      "url": "https://play.google.com/store/apps/details?id=com.studioadept.engine&showAllReviews=true",
+      "date": "2026-12-20 页面可见内容",
+      "accessedAt": "2026-12-20",
+      "supports": "评价样本主题的可追溯入口；归纳结果已标注为反馈而非普遍性统计。"
+    }
+  ],
+  "artwork": {
+    "url": "https://play-lh.googleusercontent.com/Xl2XViYGNQlJA4JbB9o4sssGPB8BL6kfYmtIZlmM3g2pZXQ4bFP6dkxqSLZ4mI_FrztLsAewZN5YoUK3Qt4z=s0-br30",
+    "sourceUrl": "https://play.google.com/store/apps/details?id=com.studioadept.engine",
+    "credit": "Mamboo Entertainment / Google Play",
+    "alt": "Idle Engine Simulator: Tycoon 商店图标"
+  },
+  "images": [
+    {
+      "url": "https://play-lh.googleusercontent.com/sPo2L5P4ak2Tkdj4kqtYKg55q97GCoB5bdAZ_1yj8wc06cQAUCJr4DOU11AssiNVXF5sAM01v7lT3wL_TfxvXw=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.studioadept.engine",
+      "credit": "Mamboo Entertainment / Google Play",
+      "caption": "Idle Engine Simulator: Tycoon 的 Google Play 商店展示画面 1"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/s4Tq-NzegPpGOhegE8a1v50nE3leffnRQGGhnTXsf_Op4a7hNsBJJ6BLTCyPKDFqxmw36rom1Asf-Ix4KRWw18I=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.studioadept.engine",
+      "credit": "Mamboo Entertainment / Google Play",
+      "caption": "Idle Engine Simulator: Tycoon 的 Google Play 商店展示画面 2"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/qi4BncQfAGvqApM7H6JXXsac8ThY6iaTTeDJ6qWfxYAq84kqVSkYkDdqCmIxw9d7IwzIdt29VBJySa-spsIzHEw=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.studioadept.engine",
+      "credit": "Mamboo Entertainment / Google Play",
+      "caption": "Idle Engine Simulator: Tycoon 的 Google Play 商店展示画面 3"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/n5TwWUA-AULt5oaEfS3w-Gu75K8aaY3P6zWkfhV6s83lw5YFLMejig9AIB4v5RL9bX47xTgtbb7hUaOHVkHtRxE=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.studioadept.engine",
+      "credit": "Mamboo Entertainment / Google Play",
+      "caption": "Idle Engine Simulator: Tycoon 的 Google Play 商店展示画面 4"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/hpJLmAjNsJCODfyXdLQQnWI7294Yal25vLHhUqqDt38NebUBHcE1H804_h-RmTinNpQRk0km9YAJlKIS2VgvDro=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.studioadept.engine",
+      "credit": "Mamboo Entertainment / Google Play",
+      "caption": "Idle Engine Simulator: Tycoon 的 Google Play 商店展示画面 5"
+    },
+    {
+      "url": "https://play-lh.googleusercontent.com/UlFKvnbS1z9guGluIowdt2qogY58S71p_xaSK8ePMmdX1nQhCpGQpckWOK5OVDbNhjMs58w5DphQ6pqhFYyetV0=w1052-h592",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.studioadept.engine",
+      "credit": "Mamboo Entertainment / Google Play",
+      "caption": "Idle Engine Simulator: Tycoon 的 Google Play 商店展示画面 6"
+    }
+  ],
+  "ratingSnapshotDate": "2026-12-21"
+}

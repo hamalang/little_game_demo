@@ -1,0 +1,133 @@
+{
+  "id": "steam-geometry-dash",
+  "market": "steam",
+  "rank": 8,
+  "rankContext": "固定美国休闲游戏研究队列原始位置 #8；快照日期 2026-12-21。",
+  "snapshotDate": "2026-12-21",
+  "title": "Geometry Dash",
+  "developer": "RobTop Games",
+  "storeUrl": "https://store.steampowered.com/app/322170/",
+  "genre": "节奏平台动作",
+  "subgenre": "随音乐节奏跳跃/飞行并挑战高难度平台关卡",
+  "summary": "《Geometry Dash》是节奏平台动作。控制方块在节奏关卡中跳跃、飞行和躲避障碍，失败后立即重试。 榜单队列第 8 位（快照 2026-12-21）。",
+  "rating": "Very Positive",
+  "ratingCount": "337,457 条 Steam 评价（315112 正面 / 22345 负面）",
+  "analysis": {
+    "coreLoop": "控制方块在节奏关卡中跳跃、飞行和躲避障碍，失败后立即重试。",
+    "onboarding": "官方商店页可确认的起始动作是：控制方块在节奏关卡中跳跃、飞行和躲避障碍，失败后立即重试。 商店描述以歌曲和点按音符作为入口。设计判断：先用单一节拍、明确判定线教学，再增加速度与轨道数；具体教程仍需实机验证。",
+    "progression": "设计推断：内容成长应扩展歌曲、速度和判定变化，先让玩家读懂音符再提高密度；连续演奏比单纯增加广告/复活提示更能支撑重试。 当前证据中，玩家喜欢音乐、挑战和大量社区关卡。",
+    "monetization": "Steam 商店将本作作为付费游戏发行；商店未标记应用内购买或广告；商业化应按一次性购买后的内容价值衡量。近期玩家反馈另外指出：大量重试与陡峭难度对休闲玩家可能造成挫败。",
+    "retention": "可见回访理由来自控制方块在节奏关卡中跳跃、飞行和躲避障碍，失败后立即重试。 玩家近期正面评价提到：玩家喜欢音乐、挑战和大量社区关卡。。 这是基于商店信息和有限评价样本的设计判断，不代表所有玩家的动机。",
+    "presentation": "官方商店图文把主要视觉焦点放在节奏平台动作的操作结果上；本作的辨识度由“控制方块在节奏关卡中跳跃、飞行和躲避障碍，失败后立即重试。”这一明确画面目标支撑。静态截图能证明主题与界面层级，不能证明动画手感、音效质量或帧率。",
+    "audience": "喜欢音乐反馈、练习准确率和重复挑战的玩家；对连续失误、广告插播或输入延迟敏感的人可能不适合。",
+    "strengths": [
+      "玩家喜欢音乐、挑战和大量社区关卡。",
+      "简单输入配合高熟练上限形成反复尝试。"
+    ],
+    "risks": [
+      "大量重试与陡峭难度对休闲玩家可能造成挫败。",
+      "当前负面样本多为短文本，不能概括具体主因。"
+    ],
+    "evidenceBasis": "玩法描述来自官方商店页及公开截图；玩家反馈来自下列注明日期的近期评价样本。首局流程与长期留存机制未能由静态商店信息完全验证，相关判断按设计推断理解。"
+  },
+  "feedback": {
+    "summary": "截至 2026-12-21，Steam 评价服务记录 337,457 条总体评价（Very Positive）；同时读取最近 20 条英文评价，并分别查看最多 4 条正面/负面近期样本。小样本和英文筛选不代表全部玩家。正面主题：玩家喜欢音乐、挑战和大量社区关卡。；简单输入配合高熟练上限形成反复尝试。；负面主题：大量重试与陡峭难度对休闲玩家可能造成挫败。；当前负面样本多为短文本，不能概括具体主因。",
+    "positiveThemes": [
+      "玩家喜欢音乐、挑战和大量社区关卡。",
+      "简单输入配合高熟练上限形成反复尝试。"
+    ],
+    "negativeThemes": [
+      "大量重试与陡峭难度对休闲玩家可能造成挫败。",
+      "当前负面样本多为短文本，不能概括具体主因。"
+    ],
+    "sample": {
+      "capturedAt": "2026-12-21",
+      "sampleSize": 20,
+      "method": "Steam 评价服务记录 337,457 条总体评价（Very Positive）；同时读取最近 20 条英文评价，并分别查看最多 4 条正面/负面近期样本。小样本和英文筛选不代表全部玩家。"
+    },
+    "sources": [
+      {
+        "label": "Steam Community 近期评价",
+        "url": "https://steamcommunity.com/app/322170/reviews/?filterLanguage=english&browsefilter=mostrecent",
+        "date": "2026-12-21 抽样",
+        "accessedAt": "2026-12-21",
+        "supports": "最近英文玩家评价；正负面样本用于发现主题，不代表总体比例。"
+      },
+      {
+        "label": "Steam 用户评价 API 文档",
+        "url": "https://partner.steamgames.com/doc/webapi/IUserReviewsService",
+        "date": "2026-12-21",
+        "accessedAt": "2026-12-21",
+        "supports": "评价总数、正负面合计及近期样本的官方接口说明。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "市场榜单来源",
+      "url": "https://steamdb.info/charts/?tagid=597",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "固定研究队列中的原始位置 #8。"
+    },
+    {
+      "label": "官方商店产品页",
+      "url": "https://store.steampowered.com/app/322170/",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "产品名称、开发者、商店描述、分类和公开素材入口。"
+    },
+    {
+      "label": "玩家评价入口",
+      "url": "https://steamcommunity.com/app/322170/reviews/?filterLanguage=english&browsefilter=mostrecent",
+      "date": "2026-12-21 页面抽样",
+      "accessedAt": "2026-12-21",
+      "supports": "读取 Steam Community 近期页面的 10 条可见评价（Recommended 9 / Not Recommended 1）；页面只显示月日，主题按文本归纳。"
+    }
+  ],
+  "artwork": {
+    "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322170/header.jpg?t=1775300400",
+    "sourceUrl": "https://store.steampowered.com/app/322170/",
+    "credit": "RobTop Games / Steam Store",
+    "alt": "Geometry Dash Steam 商店图"
+  },
+  "images": [
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322170/ss_05cb182b93131a5faf0516232a7ad27c83f2c0e8.1920x1080.jpg?t=1775300400",
+      "sourceUrl": "https://store.steampowered.com/app/322170/",
+      "credit": "RobTop Games / Steam Store",
+      "caption": "Geometry Dash 的 Steam 游戏画面 1"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322170/ss_5aa7c52b6f29b138712c0e89c7f9f2791ec289a9.1920x1080.jpg?t=1775300400",
+      "sourceUrl": "https://store.steampowered.com/app/322170/",
+      "credit": "RobTop Games / Steam Store",
+      "caption": "Geometry Dash 的 Steam 游戏画面 2"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322170/ss_267a8eff67ed643e4f1d49054da5102a07b7ffae.1920x1080.jpg?t=1775300400",
+      "sourceUrl": "https://store.steampowered.com/app/322170/",
+      "credit": "RobTop Games / Steam Store",
+      "caption": "Geometry Dash 的 Steam 游戏画面 3"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322170/ss_0e841fa6622be28851d8aa9624bb0d727c533029.1920x1080.jpg?t=1775300400",
+      "sourceUrl": "https://store.steampowered.com/app/322170/",
+      "credit": "RobTop Games / Steam Store",
+      "caption": "Geometry Dash 的 Steam 游戏画面 4"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322170/ss_1e5328e6955e4037c4e1dfbe761dbb34f3d293da.1920x1080.jpg?t=1775300400",
+      "sourceUrl": "https://store.steampowered.com/app/322170/",
+      "credit": "RobTop Games / Steam Store",
+      "caption": "Geometry Dash 的 Steam 游戏画面 5"
+    },
+    {
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322170/ss_d542f0b64117d289239b068582b7f94f2764063c.1920x1080.jpg?t=1775300400",
+      "sourceUrl": "https://store.steampowered.com/app/322170/",
+      "credit": "RobTop Games / Steam Store",
+      "caption": "Geometry Dash 的 Steam 游戏画面 6"
+    }
+  ],
+  "ratingSnapshotDate": "2026-12-21"
+}

@@ -9,12 +9,12 @@
   "seller": "SUPLIFE PTE. LTD.",
   "storeUrl": "https://apps.apple.com/us/app/tidy-house-clean-room-sort/id6829605223",
   "genre": "收纳解谜",
-  "subgenre": "寻找物件 / 类别收集 / 有限暂存空间",
-  "summary": "玩家从杂乱房间中找出目标类别的物品，点击后放入有限容量的暂存栏；在收齐目标数量前塞满暂存栏会导致本局提前结束。它把找物件、分类和排序压进短关卡，轻松的整理主题下藏着明显的空间规划约束。",
+  "subgenre": "在物品栏中找物、按类别收集并清空房间",
+  "summary": "《Tidy House: Clean Room Sort》是收纳解谜。从杂乱场景找出目标物品，把它们放进有限物品栏并满足类别数量。 榜单队列第 5 位（快照 2026-12-21）。",
   "rating": "4.9/5",
-  "ratingCount": "约 10K 条评分（美国 App Store 页面显示）",
+  "ratingCount": "10,967 条美国 App Store 评分",
   "analysis": {
-    "coreLoop": "每关展示一间摆满日常物件的房间与若干类别目标，玩家先观察目标，再点击对应物件，把它们放进顶部的临时暂存栏，凑齐指定数量后完成关卡。暂存栏容量有限，收错或选择顺序不当会占掉必要空间并提前结束。核心决策不是单纯点中物件，而是记住哪些目标还缺几件、先拿哪些、何时给难找的物品留空位。后半部分是基于官方规则的设计推断。",
+    "coreLoop": "从杂乱场景找出目标物品，把它们放进有限物品栏并满足类别数量。",
     "onboarding": "官方商店说明直接给出“看目标类别、点选物件、凑够数量”的操作，并称点击会立即产生视觉反馈，降低了第一次操作门槛。现有公开资料没有披露交互式教学的具体步骤，也没有说明初始关卡如何逐项教会容量限制。推断上，最清楚的教学顺序应是先让玩家完成无压力的目标，再用一次失败示范暂存栏满格的后果。",
     "progression": "公开商店版本记录显示，近期多个版本连续加入新关卡，当前还展示了圣诞收纳挑战活动。关卡目标数量、物品布局和暂存空间可以组合成难度变化，但页面没有说明章节地图、永久成长、关卡总数或难度曲线，不能把这些系统当作已确认内容。苹果页面支持 Game Center，因此有社交服务入口；其具体排行榜或成就配置需要实机核查。",
     "monetization": "Apple 商店标注包含广告，但没有展示应用内购买项目列表。公开评价对广告在局内的作用有明显分歧：有玩家说看广告可获得额外帮助或更多暂存位、并非必需；另一些玩家称某些关卡必须通过广告获得额外容量或清除道具才能过关。开发者回复承认玩家对广告依赖和难度曲线感到沮丧，并表示会调整关卡平衡。现有材料不足以判定广告是否在所有关卡都构成硬门槛。",
@@ -22,44 +22,44 @@
     "presentation": "商店文案和画面围绕房间杂物、衣物、手机、零食包装等熟悉物件，点击后进入暂存栏，目标是让房间逐渐变整齐。视觉反馈应承担物件类别辨认和收集进度表达两项工作；若小物件堆叠得过密或目标词语不清楚，搜索负担会直接转化成误选和暂存位压力。商店列出英文等十种语言、iOS 15 及以上兼容性和 4+ 年龄分级；页面尚未列出已申报的无障碍支持。",
     "audience": "适合喜欢收纳主题、找物件、轻度分类和短时规划的休闲玩家。简单点击与可见的整理目标容易上手，但有限暂存栏会把玩法推向试错和顺序规划，未必适合只想无压力点击或不喜欢失败重来的玩家。对广告容忍度较低的人也可能被局内额外栏位或清除道具的奖励广告打断。",
     "strengths": [
-      "日常物件和清理前后对比让关卡目标具体可见，整理完成能产生清楚的视觉收尾。",
-      "有限暂存栏在简单点击上增加了先后顺序和容量管理，提供比纯找物更明确的决策。",
-      "短关卡适合碎片时间，连续添加的新关卡和节日主题能持续扩充相同核心循环。",
-      "玩家反馈同时出现“广告可选”的体验，说明至少部分关卡能让玩家自行解决，而额外帮助留作选择。"
+      "玩家认可清理房间后的完成反馈。",
+      "轻松题材容易吸引短时游玩。"
     ],
     "risks": [
-      "如果关键物件被其他道具遮住，玩家可能为了寻找目标而先填满暂存栏，感觉失败来自布局而非判断。",
-      "广告体验在公开评论中高度分化：有人认为奖励广告可选，也有人认为额外格子和清除道具是过关前提；规则和难度的一致性值得重点核验。",
-      "玩家认为速度与星级奖励关系不清，可能削弱快速完成后的成就感。",
-      "评论提到长广告、奖励播放后未到账和广告中断声音等问题；这些是公开用户自述，不代表故障率或全体用户体验。"
-    ]
+      "评论称额外格位广告可超过一分钟且出现频率随进度增加。",
+      "部分玩家认为格位/布局限制会把关卡变成广告门槛。"
+    ],
+    "evidenceBasis": "玩法描述来自官方商店页及公开截图；玩家反馈来自下列注明日期的近期评价样本。首局流程与长期留存机制未能由静态商店信息完全验证，相关判断按设计推断理解。"
   },
   "feedback": {
-    "summary": "截至 2026-12-21 检查美国 App Store 页面，近期评价认可可爱题材、轻松感和找物收纳主意，但主要争议集中在广告是否只是可选助力、还是部分关卡的实际通关条件。另一条正向评价特别指出广告可换额外帮助和格位但玩家仍可自行通关；多条负向评价则描述重复失败、长广告或奖励未到账。开发者回复已承认广告依赖与难度平衡方面的挫败，因此这里把评价视为混合体验，不推断广告必然或普遍强制。",
+    "summary": "截至 2026-12-21，Apple 美国区近期顾客评价 RSS 返回 50 条书面评价；按 4–5 星与 1–2 星各抽取最多 3 条归纳主题。样本按近期/星级选取，非随机抽样。正面主题：玩家认可清理房间后的完成反馈。；轻松题材容易吸引短时游玩。；负面主题：评论称额外格位广告可超过一分钟且出现频率随进度增加。；部分玩家认为格位/布局限制会把关卡变成广告门槛。",
     "positiveThemes": [
-      "玩家喜欢轻松的房间整理题材、可爱的画面和不要求持续高强度操作的体验。",
-      "有玩家认为不用看广告也能通关，奖励广告提供额外空间或帮助，属于可选择的便利。",
-      "部分玩家喜欢短关卡和物品类别组合带来的简单找物挑战。"
+      "玩家认可清理房间后的完成反馈。",
+      "轻松题材容易吸引短时游玩。"
     ],
     "negativeThemes": [
-      "多条近期评论认为某些关卡需要额外暂存位或清除道具，并抱怨重复尝试仍无法通过。",
-      "玩家报告奖励广告较长、播放后道具没有到账，或者广告对其他音频造成干扰。",
-      "有玩家觉得无论多快完成都只获得一颗星，认为表现评价与熟练程度不匹配。"
+      "评论称额外格位广告可超过一分钟且出现频率随进度增加。",
+      "部分玩家认为格位/布局限制会把关卡变成广告门槛。"
     ],
+    "sample": {
+      "capturedAt": "2026-12-21",
+      "sampleSize": 50,
+      "method": "Apple 美国区近期顾客评价 RSS 返回 50 条书面评价；按 4–5 星与 1–2 星各抽取最多 3 条归纳主题。样本按近期/星级选取，非随机抽样。"
+    },
     "sources": [
       {
-        "label": "Apple App Store 美国用户评价与开发者回复",
+        "label": "Apple 顾客评价页",
         "url": "https://apps.apple.com/us/app/tidy-house-clean-room-sort/id6829605223?platform=iphone&see-all=reviews",
-        "date": "页面含 2026-12-12 及快照日前约 3–4 天发布的评价",
+        "date": "2026-12-21 抽样",
         "accessedAt": "2026-12-21",
-        "supports": "可选奖励广告与星级反馈、广告是否影响通关、额外槽位和清除道具、重复失败以及广告奖励未到账等主题；全部按主题转述。"
+        "supports": "美国区近期书面评价；归纳好评与批评主题，不将其视为总体统计。"
       },
       {
-        "label": "Apple App Store 产品页",
-        "url": "https://apps.apple.com/us/app/tidy-house-clean-room-sort/id6829605223",
-        "date": "2026-12-21 检查",
+        "label": "Apple 顾客评价 RSS",
+        "url": "https://itunes.apple.com/us/rss/customerreviews/id=6829605223/sortBy=mostRecent/json",
+        "date": "2026-12-21",
         "accessedAt": "2026-12-21",
-        "supports": "玩家评分概况、产品介绍、游戏规则、广告标记、Game Center 支持、活动和近期版本记录。"
+        "supports": "最多 50 条近期书面评价的抽样入口。"
       }
     ]
   },
@@ -92,5 +92,50 @@
       "accessedAt": "2026-12-21",
       "supports": "补充核对目标数量、暂存栏容量、物品搜索、点击收集和短局结构；该页面没有玩家评价，故未用于评价主题。"
     }
-  ]
+  ],
+  "artwork": {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/12/5b/23125b9d-2686-a983-a151-a85b5af79563/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "sourceUrl": "https://apps.apple.com/us/app/tidy-house-clean-room-sort/id6829605223",
+    "credit": "Shycheese / Apple App Store",
+    "alt": "Tidy House: Clean Room Sort 商店图标"
+  },
+  "images": [
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f4/56/03/f45603d3-9079-2e90-8b2d-d22fc26b0c2c/6.9-1_U4f4e_U9971_U548c__U82f1_U6587.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/tidy-house-clean-room-sort/id6829605223",
+      "credit": "Shycheese / Apple App Store",
+      "caption": "Tidy House: Clean Room Sort 的 App Store 游戏画面 1"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d1/c1/d8/d1c1d859-2d4f-6501-93f6-a80f45ec5645/5.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/tidy-house-clean-room-sort/id6829605223",
+      "credit": "Shycheese / Apple App Store",
+      "caption": "Tidy House: Clean Room Sort 的 App Store 游戏画面 2"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0a/b1/51/0ab15133-a503-39b1-2be3-887489be6e1a/4.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/tidy-house-clean-room-sort/id6829605223",
+      "credit": "Shycheese / Apple App Store",
+      "caption": "Tidy House: Clean Room Sort 的 App Store 游戏画面 3"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2f/ea/60/2fea603d-97c3-82b6-0b8e-2265bfbb9293/1.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/tidy-house-clean-room-sort/id6829605223",
+      "credit": "Shycheese / Apple App Store",
+      "caption": "Tidy House: Clean Room Sort 的 App Store 游戏画面 4"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/27/53/79275300-47e2-76ab-33d4-33bb9bb772c4/2.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/tidy-house-clean-room-sort/id6829605223",
+      "credit": "Shycheese / Apple App Store",
+      "caption": "Tidy House: Clean Room Sort 的 App Store 游戏画面 5"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/8f/12/ac8f1293-5a8d-ba95-7966-e11eb014ed90/3.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/tidy-house-clean-room-sort/id6829605223",
+      "credit": "Shycheese / Apple App Store",
+      "caption": "Tidy House: Clean Room Sort 的 App Store 游戏画面 6"
+    }
+  ],
+  "ratingSnapshotDate": "2026-12-21"
 }

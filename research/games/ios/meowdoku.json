@@ -8,12 +8,12 @@
   "developer": "Oakever Games",
   "storeUrl": "https://apps.apple.com/us/app/meowdoku/id6761760135",
   "genre": "逻辑谜题",
-  "subgenre": "区域约束 / 猫主题数独变体",
-  "summary": "一款以猫咪为主题的纯逻辑摆放谜题：每个彩色区域放一只猫，同时遵守行列唯一与猫咪不能相邻的规则。它把数独式排除推理包装成更直观、轻松的手机关卡；玩家反馈显示，核心谜题受欢迎，但关卡间广告、缺少候选标记和少数广告播放故障会损害连续游玩体验。",
+  "subgenre": "结合数独区域约束与扫雷式排除的猫主题逻辑题",
+  "summary": "《Meowdoku!》是逻辑谜题。根据数字和区域约束推断每只猫的唯一位置；目标是推理而非快速点击。 榜单队列第 3 位（快照 2026-12-21）。",
   "rating": "4.8/5",
-  "ratingCount": "约 513K",
+  "ratingCount": "513,977 条美国 App Store 评分",
   "analysis": {
-    "coreLoop": "每局给出一块按颜色划分区域的棋盘。玩家利用“每行一只、每列一只、每个彩色区域一只，且猫之间不能相接（含对角）”逐步排除不可能格，再双击格子放猫。放错会消耗容错机会；清完棋盘后进入下一题。该循环的乐趣来自局部线索不断传播，直到剩余候选唯一，而不是反应速度或资源经营。",
+    "coreLoop": "根据数字和区域约束推断每只猫的唯一位置；目标是推理而非快速点击。",
     "onboarding": "商店页用“每区一只猫”和“不能同行、同列或相邻”的短规则说明玩法，并直接说明双击落子。颜色区域和猫咪主题把抽象约束具体化，规则入口门槛较低。设计代价是玩家需要同时追踪区域、行、列和相邻关系；若没有候选格笔记或清晰的排除标记，局面变复杂时会增加工作记忆负担。",
     "progression": "主要进展以连续关卡推进，并提供每日谜题与排行榜，让玩家可以回到当天挑战并查看相对进度。Google Play 的商店说明还提到每关有三次错误机会。App Store 页面在快照时突出限时圣诞活动，以网格放置获得猫咪装扮，说明外围可用主题奖励给关卡循环加目标。公开资料没有给出完整关卡总数或难度曲线，因此不判断其长期难度是否稳定递增。",
     "monetization": "游戏下载免费，App Store 标注含广告和内购。快照页列出 Premium 与 Premium Plus 的周、月、年订阅，价格从 Premium 每周 3.99 美元到 Premium Plus 每年 69.99 美元。玩家评论反复提到关卡后强制广告，并有人表示找不到永久去广告选项；因此广告收入与订阅价值之间的边界没有被部分玩家清楚感知。评论只代表公开反馈样本，不能单独证明所有用户看到的广告频率或订阅功能。",
@@ -21,52 +21,44 @@
     "presentation": "商店文案把猫咪的“私人空间”作为规则隐喻，强化轻松、可爱的定位；彩色区域能让玩家快速辨别每个区域的约束。应用体量约 431 MB，兼容 iOS 15 及更新系统，商店标记年龄 13+，并注明仅提供英文。商店资料没有足够证据评估音效、动画质量或无障碍支持；Apple 页面显示开发者尚未申报无障碍特性。",
     "audience": "适合喜欢数独式排除、区域逻辑和轻松猫咪美术包装的手机玩家，尤其是想在碎片时间完成短题的人。若玩家重视高级候选笔记、无打断的长时间思考、稳定递增的难度或一次性买断去广告，现有公开反馈显示可能不合预期。",
     "strengths": [
-      "规则组合少而清晰，行、列、区域与相邻限制可以形成多步推理，不依赖复杂数值系统。",
-      "猫咪主题和区域配色降低传统逻辑题的冷硬感，较容易向休闲玩家解释。",
-      "美国 App Store 页面显示 4.8/5、约 513K 条评分，说明整体触达和满意度都很高；评分不等同于对广告体验的认可。",
-      "节日活动把同一网格交互延伸到装扮奖励，为核心谜题之外提供轻量目标。"
+      "猫主题和新颖的逻辑规则受到喜欢谜题的玩家肯定。",
+      "不少玩家觉得它容易开始且具有黏性。"
     ],
     "risks": [
-      "公开评论多次要求候选格笔记；缺少标记功能会让中后段推理更依赖记忆，也让熟悉数独的玩家感到功能不完整。",
-      "部分玩家描述前期广告较少、随后关卡间广告变密，节奏变化容易被理解为诱导式变现。",
-      "有评论报告广告无法正常结束、需要关闭并重启应用；即使只发生在部分广告网络或设备，也会直接破坏解题进度和信任。",
-      "玩家对下一局入口和“重试”统计有疑虑，表明关卡结算、返回主页与广告呈现的流程需要保持清楚。"
-    ]
+      "不少近期评论抱怨关卡之间广告频繁。",
+      "部分玩家希望难度继续上升，也有人要求暗色模式。"
+    ],
+    "evidenceBasis": "玩法描述来自官方商店页及公开截图；玩家反馈来自下列注明日期的近期评价样本。首局流程与长期留存机制未能由静态商店信息完全验证，相关判断按设计推断理解。"
   },
   "feedback": {
-    "summary": "Apple 美国评论页中的公开样本肯定可爱包装和谜题本身，但集中批评关卡间广告、候选笔记缺失，以及通关后回主页/重试统计流程。Google Play 与 Android Central 的跨平台观察也提到玩家喜欢核心逻辑谜题，同时被高频广告劝退。此处总结的是已公开评论主题，不代表完整或随机抽样的玩家调查。",
+    "summary": "截至 2026-12-21，Apple 美国区近期顾客评价 RSS 返回 50 条书面评价；按 4–5 星与 1–2 星各抽取最多 3 条归纳主题。样本按近期/星级选取，非随机抽样。正面主题：猫主题和新颖的逻辑规则受到喜欢谜题的玩家肯定。；不少玩家觉得它容易开始且具有黏性。；负面主题：不少近期评论抱怨关卡之间广告频繁。；部分玩家希望难度继续上升，也有人要求暗色模式。",
     "positiveThemes": [
-      "玩家称赞猫咪主题可爱，并认为规则带来有趣、适中的脑力挑战。",
-      "有评论者表示会每天游玩，说明短题循环对部分用户形成了稳定习惯。",
-      "媒体试玩认为谜题本身容易让人继续解下一关，核心约束玩法是主要吸引点。"
+      "猫主题和新颖的逻辑规则受到喜欢谜题的玩家肯定。",
+      "不少玩家觉得它容易开始且具有黏性。"
     ],
     "negativeThemes": [
-      "多位评论者认为在初期游玩后，关卡之间出现的强制广告过多或持续过久。",
-      "玩家希望增加候选猫咪/可能格笔记，以便记录排除过程。",
-      "有玩家报告长广告卡住、返回主页不顺或重试统计不符合预期。",
-      "部分评论认为后续关卡重复或挑战性不足；这属于评论者体验，当前公开商店资料没有提供可核验的难度曲线。"
+      "不少近期评论抱怨关卡之间广告频繁。",
+      "部分玩家希望难度继续上升，也有人要求暗色模式。"
     ],
+    "sample": {
+      "capturedAt": "2026-12-21",
+      "sampleSize": 50,
+      "method": "Apple 美国区近期顾客评价 RSS 返回 50 条书面评价；按 4–5 星与 1–2 星各抽取最多 3 条归纳主题。样本按近期/星级选取，非随机抽样。"
+    },
     "sources": [
       {
-        "label": "Apple App Store 美国评分与评论",
+        "label": "Apple 顾客评价页",
         "url": "https://apps.apple.com/us/app/meowdoku/id6761760135?platform=iphone&see-all=reviews",
-        "date": "评论样本包括 2026-12-02、2026-12-08 及快照日前约两天",
+        "date": "2026-12-21 抽样",
         "accessedAt": "2026-12-21",
-        "supports": "可爱主题与谜题正向反馈；强制广告、候选笔记、广告卡住和通关后主页/重试流程问题。"
+        "supports": "美国区近期书面评价；归纳好评与批评主题，不将其视为总体统计。"
       },
       {
-        "label": "Google Play 美国商店评论（跨平台补充）",
-        "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.oakever.meowdoku",
-        "date": "页面可见评论发表于 2026-09-16 至 2026-10-01；页面快照包含 2026-12-17 更新信息",
+        "label": "Apple 顾客评价 RSS",
+        "url": "https://itunes.apple.com/us/rss/customerreviews/id=6761760135/sortBy=mostRecent/json",
+        "date": "2026-12-21",
         "accessedAt": "2026-12-21",
-        "supports": "Android 玩家对核心玩法、强制广告、广告弹窗和部分广告后重启问题的反馈；不作为 iOS 玩家样本。"
-      },
-      {
-        "label": "Android Central 试玩评论",
-        "url": "https://www.androidcentral.com/apps-software/meowdoku-is-sudoku-with-cats-and-it-is-highly-addictive-but-it-has-one-big-problem",
-        "date": "2026 年约 9 月（页面显示发布约三个月前）",
-        "accessedAt": "2026-12-21",
-        "supports": "独立试玩者认为核心逻辑容易持续游玩，同时批评关卡间广告密度。"
+        "supports": "最多 50 条近期书面评价的抽样入口。"
       }
     ]
   },
@@ -113,5 +105,50 @@
       "accessedAt": "2026-12-21",
       "supports": "跨平台独立试玩者对核心玩法吸引力与广告摩擦的观察。"
     }
-  ]
+  ],
+  "artwork": {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/0d/01/0c0d014c-752e-65b4-27b7-c2d9b324dce6/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
+    "sourceUrl": "https://apps.apple.com/us/app/meowdoku/id6761760135",
+    "credit": "Oakever Games / Apple App Store",
+    "alt": "Meowdoku! 商店图标"
+  },
+  "images": [
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/61/fb/9f61fba0-1abe-8afa-4fee-98d9d4844126/1.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/meowdoku/id6761760135",
+      "credit": "Oakever Games / Apple App Store",
+      "caption": "Meowdoku! 的 App Store 游戏画面 1"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/14/b0/42/14b042eb-1a67-e3d4-c439-f5b3f884788a/2.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/meowdoku/id6761760135",
+      "credit": "Oakever Games / Apple App Store",
+      "caption": "Meowdoku! 的 App Store 游戏画面 2"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/88/26/b9/8826b9df-9f17-e37e-7360-fb828b7c12d6/3.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/meowdoku/id6761760135",
+      "credit": "Oakever Games / Apple App Store",
+      "caption": "Meowdoku! 的 App Store 游戏画面 3"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/de/0d/d2/de0dd242-5f25-55ff-dee1-199a4a3535ec/4.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/meowdoku/id6761760135",
+      "credit": "Oakever Games / Apple App Store",
+      "caption": "Meowdoku! 的 App Store 游戏画面 4"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/69/e8/c669e83e-2dc4-07d3-131e-ad0067d07e41/5.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/meowdoku/id6761760135",
+      "credit": "Oakever Games / Apple App Store",
+      "caption": "Meowdoku! 的 App Store 游戏画面 5"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4a/82/c2/4a82c2e6-d0af-3d4e-6e44-53f5aea4c4db/6.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/meowdoku/id6761760135",
+      "credit": "Oakever Games / Apple App Store",
+      "caption": "Meowdoku! 的 App Store 游戏画面 6"
+    }
+  ],
+  "ratingSnapshotDate": "2026-12-21"
 }

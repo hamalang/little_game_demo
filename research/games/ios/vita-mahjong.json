@@ -1,0 +1,133 @@
+{
+  "id": "ios-vita-mahjong",
+  "market": "ios",
+  "rank": 12,
+  "rankContext": "固定美国休闲游戏研究队列原始位置 #12；快照日期 2026-12-21。",
+  "snapshotDate": "2026-12-21",
+  "title": "Vita Mahjong",
+  "developer": "Vita Studio",
+  "storeUrl": "https://apps.apple.com/us/app/vita-mahjong/id6468921495",
+  "genre": "麻将配对",
+  "subgenre": "清除可匹配的麻将牌并完成大量牌局",
+  "summary": "《Vita Mahjong》是麻将配对。从可见且未被遮挡的牌中选择对子，管理空位和提示工具以清盘。 榜单队列第 12 位（快照 2026-12-21）。",
+  "rating": "4.9/5",
+  "ratingCount": "1,884,430 条美国 App Store 评分",
+  "analysis": {
+    "coreLoop": "从可见且未被遮挡的牌中选择对子，管理空位和提示工具以清盘。",
+    "onboarding": "官方商店页可确认的起始动作是：从可见且未被遮挡的牌中选择对子，管理空位和提示工具以清盘。 商店描述给出“识别目标—安排次序—完成布局”的基本规则。设计判断：首关应先教一个约束，再让玩家亲自完成一次；公开资料没有逐屏教程证据。",
+    "progression": "设计推断：后续关卡应逐步增加类别、遮挡、容量或规则组合；真正的成长来自新决策，而不是单纯堆更多物件。 当前证据中，玩家称其适合睡前或碎片时间，玩法有挑战性。",
+    "monetization": "近期玩家评价直接提及广告压力：近期评价反复报告长广告、广告无法关闭和重启后丢失进度。 这类摩擦会影响玩家是否愿意继续尝试；实际展示频次可能因地区、版本和是否购买而异。",
+    "retention": "可见回访理由来自从可见且未被遮挡的牌中选择对子，管理空位和提示工具以清盘。 玩家近期正面评价提到：玩家称其适合睡前或碎片时间，玩法有挑战性。。 这是基于商店信息和有限评价样本的设计判断，不代表所有玩家的动机。",
+    "presentation": "官方商店图文把主要视觉焦点放在麻将配对的操作结果上；本作的辨识度由“从可见且未被遮挡的牌中选择对子，管理空位和提示工具以清盘。”这一明确画面目标支撑。静态截图能证明主题与界面层级，不能证明动画手感、音效质量或帧率。",
+    "audience": "喜欢低门槛规则、整理/推理和短局完成感的玩家；不喜欢被误判或被广告打断的人可能不适合。",
+    "strengths": [
+      "玩家称其适合睡前或碎片时间，玩法有挑战性。",
+      "大牌面和熟悉的麻将规则便于休闲游玩。"
+    ],
+    "risks": [
+      "近期评价反复报告长广告、广告无法关闭和重启后丢失进度。",
+      "已购买去广告的玩家仍投诉广告时长或提示改动。"
+    ],
+    "evidenceBasis": "玩法描述来自官方商店页及公开截图；玩家反馈来自下列注明日期的近期评价样本。首局流程与长期留存机制未能由静态商店信息完全验证，相关判断按设计推断理解。"
+  },
+  "feedback": {
+    "summary": "截至 2026-12-21，Apple 美国区近期顾客评价 RSS 返回 50 条书面评价；按 4–5 星与 1–2 星各抽取最多 3 条归纳主题。样本按近期/星级选取，非随机抽样。正面主题：玩家称其适合睡前或碎片时间，玩法有挑战性。；大牌面和熟悉的麻将规则便于休闲游玩。；负面主题：近期评价反复报告长广告、广告无法关闭和重启后丢失进度。；已购买去广告的玩家仍投诉广告时长或提示改动。",
+    "positiveThemes": [
+      "玩家称其适合睡前或碎片时间，玩法有挑战性。",
+      "大牌面和熟悉的麻将规则便于休闲游玩。"
+    ],
+    "negativeThemes": [
+      "近期评价反复报告长广告、广告无法关闭和重启后丢失进度。",
+      "已购买去广告的玩家仍投诉广告时长或提示改动。"
+    ],
+    "sample": {
+      "capturedAt": "2026-12-21",
+      "sampleSize": 50,
+      "method": "Apple 美国区近期顾客评价 RSS 返回 50 条书面评价；按 4–5 星与 1–2 星各抽取最多 3 条归纳主题。样本按近期/星级选取，非随机抽样。"
+    },
+    "sources": [
+      {
+        "label": "Apple 顾客评价页",
+        "url": "https://apps.apple.com/us/app/vita-mahjong/id6468921495?platform=iphone&see-all=reviews",
+        "date": "2026-12-21 抽样",
+        "accessedAt": "2026-12-21",
+        "supports": "美国区近期书面评价；归纳好评与批评主题，不将其视为总体统计。"
+      },
+      {
+        "label": "Apple 顾客评价 RSS",
+        "url": "https://itunes.apple.com/us/rss/customerreviews/id=6468921495/sortBy=mostRecent/json",
+        "date": "2026-12-21",
+        "accessedAt": "2026-12-21",
+        "supports": "最多 50 条近期书面评价的抽样入口。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "市场榜单来源",
+      "url": "https://apps.apple.com/us/charts/iphone/top-free-games/6014",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "固定研究队列中的原始位置 #12。"
+    },
+    {
+      "label": "官方商店产品页",
+      "url": "https://apps.apple.com/us/app/vita-mahjong/id6468921495",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "产品名称、开发者、商店描述、分类和公开素材入口。"
+    },
+    {
+      "label": "玩家评价入口",
+      "url": "https://apps.apple.com/us/app/vita-mahjong/id6468921495?platform=iphone&see-all=reviews",
+      "date": "2026-12-21 页面可见内容",
+      "accessedAt": "2026-12-21",
+      "supports": "近期评价主题的可追溯入口；归纳结果已标注为反馈而非普遍性统计。"
+    }
+  ],
+  "artwork": {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/45/08/90/450890aa-0089-5303-a13c-441868ea599a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "sourceUrl": "https://apps.apple.com/us/app/vita-mahjong/id6468921495",
+    "credit": "Vita Studio / Apple App Store",
+    "alt": "Vita Mahjong 商店图标"
+  },
+  "images": [
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/08/62/6c/08626cfa-2349-3d85-eca8-939bda16370f/_U82f1_U8bed-_U622a_U5c4f-1.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/vita-mahjong/id6468921495",
+      "credit": "Vita Studio / Apple App Store",
+      "caption": "Vita Mahjong 的 App Store 游戏画面 1"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/a1/bf/d2a1bf71-8fa0-9d74-97f5-0d2bad4b48e1/_U82f1_U8bed-_U622a_U5c4f-2.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/vita-mahjong/id6468921495",
+      "credit": "Vita Studio / Apple App Store",
+      "caption": "Vita Mahjong 的 App Store 游戏画面 2"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/6a/d1/3a6ad199-8a97-376d-81a4-6aef41c9aa7d/_U82f1_U8bed-_U622a_U5c4f-3.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/vita-mahjong/id6468921495",
+      "credit": "Vita Studio / Apple App Store",
+      "caption": "Vita Mahjong 的 App Store 游戏画面 3"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b2/3f/a1/b23fa1af-939a-8568-a924-0bb2fcd2d4ad/_U82f1_U8bed-_U622a_U5c4f-4.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/vita-mahjong/id6468921495",
+      "credit": "Vita Studio / Apple App Store",
+      "caption": "Vita Mahjong 的 App Store 游戏画面 4"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/49/af/5e/49af5e21-2f39-1434-f1aa-0bf7aabc0560/_U82f1_U8bed-_U622a_U5c4f-5.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/vita-mahjong/id6468921495",
+      "credit": "Vita Studio / Apple App Store",
+      "caption": "Vita Mahjong 的 App Store 游戏画面 5"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/74/93/32/74933264-9f08-dfd8-463b-3d635e684f24/_U82f1_U8bed-_U622a_U5c4f-6.png/320x480bb.jpg",
+      "sourceUrl": "https://apps.apple.com/us/app/vita-mahjong/id6468921495",
+      "credit": "Vita Studio / Apple App Store",
+      "caption": "Vita Mahjong 的 App Store 游戏画面 6"
+    }
+  ],
+  "ratingSnapshotDate": "2026-12-21"
+}
