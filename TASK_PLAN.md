@@ -16,7 +16,8 @@
 3. Build paired playable studies. Complete: 10 browser prototypes cover five selected archetypes and are registered in demo/index.json.
 4. Create the report and daily archive pipeline. Complete: the catalog has 60/60 entries and the 2026-12-21 report records 20/20 deep-analysis coverage in each market.
 5. Publish and verify GitHub Pages. Complete: Pages is configured for workflow builds, and the first build/deploy run succeeded.
+6. Audit analysis quality after publication. Complete: rewrote onboarding, progression, retention, presentation, audience, and review summaries for the 49 less-detailed entries, while preserving the 11 deeper research records and their sourced monetization notes.
 
 ## Completion record
 
-Validation: catalog completeness, Python compilation, JavaScript syntax, image-source completeness, git whitespace checks, and a headless browser render passed. The live page returned HTTP 200 and rendered 60 game cards plus 10 prototype cards. The 2026-12-21 report covers all 60 games (20 per market). First Pages run 50864747714 completed successfully at 2026-12-21 18:04 UTC. Published at https://hamalang.github.io/little_game_demo/.
+Validation: catalog completeness, Python compilation, JavaScript syntax, image-source completeness, git whitespace checks, and a headless browser render passed. The analysis-quality audit confirms all 60 records meet required field lengths and removes repeated punctuation from review summaries. The live page returned HTTP 200 and rendered 60 game cards plus 10 prototype cards. The 2026-12-21 report covers all 60 games (20 per market). First Pages run 50864747714 completed successfully at 2026-12-21 18:04 UTC. Published at https://hamalang.github.io/little_game_demo/.
