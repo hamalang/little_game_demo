@@ -1,0 +1,127 @@
+{
+  "id": "ios-block-out",
+  "market": "ios",
+  "rank": 8,
+  "rankContext": "美国 Apple Top Free Games RSS 原始榜单第 8 位；这是本项目按休闲玩法筛选后的原始广义游戏榜位置，不等于独立 Casual 分类名次。",
+  "snapshotDate": "2026-12-21",
+  "title": "Block Out! - Color Sort Puzzle",
+  "developer": "Grand Games A.Ş.",
+  "storeUrl": "https://apps.apple.com/us/app/block-out-color-sort-puzzle/id6752672568",
+  "genre": "空间规划解谜",
+  "subgenre": "滑块归色 / 动态障碍 / 限时清盘",
+  "summary": "玩家把彩色方块滑向匹配颜色的出口，在有限空间中安排路径与顺序；移动电梯、方块生成器等动态元素会改变盘面。每关以清除方块为目标，部分关卡加入计时压力和助推器，形成易懂的归色操作与需要快速规划的短谜题。",
+  "rating": "4.7/5",
+  "ratingCount": "435,466 条美国 App Store 评分（2026-12-21 查询）",
+  "artwork": {
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/85/2f/a5852f29-81e0-a655-fff6-8bfa5a83cc0f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    "sourceUrl": "https://apps.apple.com/us/app/block-out-color-sort-puzzle/id6752672568",
+    "credit": "Grand Games A.Ş.，Apple App Store 产品图标"
+  },
+  "images": [
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/70/38/e5/7038e5dc-5fcf-26ab-6b29-69547f7a46aa/CLEARTHEBOARD.jpg/320x480bb.jpg",
+      "caption": "商店截图：将彩色方块滑向对应目标并清空盘面",
+      "sourceUrl": "https://apps.apple.com/us/app/block-out-color-sort-puzzle/id6752672568",
+      "credit": "Grand Games A.Ş. / Apple App Store"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a1/cd/b4/a1cdb409-726b-09db-fb67-e9131c9e5c46/CHALLENGEYOURSELF.jpg/320x480bb.jpg",
+      "caption": "商店截图：带有时间压力的挑战关卡",
+      "sourceUrl": "https://apps.apple.com/us/app/block-out-color-sort-puzzle/id6752672568",
+      "credit": "Grand Games A.Ş. / Apple App Store"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ac/fc/e7/acfce70d-5909-4a58-5f92-76493de32eb5/ACTIVATEBOOSTERS.jpg/320x480bb.jpg",
+      "caption": "商店截图：关卡中的助推器选择",
+      "sourceUrl": "https://apps.apple.com/us/app/block-out-color-sort-puzzle/id6752672568",
+      "credit": "Grand Games A.Ş. / Apple App Store"
+    },
+    {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b1/0f/17/b10f173c-189c-6537-af3a-9c046b5e18d5/UNIQUEOBSTACLES.jpg/320x480bb.jpg",
+      "caption": "商店截图：电梯、生成器等动态障碍",
+      "sourceUrl": "https://apps.apple.com/us/app/block-out-color-sort-puzzle/id6752672568",
+      "credit": "Grand Games A.Ş. / Apple App Store"
+    }
+  ],
+  "analysis": {
+    "coreLoop": "每关呈现彩色方块、匹配出口和会改变移动条件的机关。玩家滑动方块，让它们进入同色目标，逐步清空盘面；需要提前考虑方块路径、彼此占用的空间和先后顺序。官方介绍明确列出移动电梯与方块生成器，说明局面并非静态归色。关卡截图也展示倒计时和助推器入口。商店没有公开完整的失败条件或每种机关规则，因此不推断所有关卡都限时，也不把特定阻挡逻辑写成统一规则。",
+    "onboarding": "商店把基本操作归纳成滑动方块、匹配目标、清空盘面，并建议先从简单关卡开始，随后规划空间和应对动态挑战。单一滑动手势与色块目标足以建立最初理解，玩家很快能看到一次匹配带来的清除反馈。公开页面没有描述交互式教程的逐步脚本。合理的教学节奏是先教方向和同色目标，再分别引入电梯、生成器与计时限制；若这些规则一起出现，玩家可能把失败归因于不明机关，而非规划选择。",
+    "progression": "官方描述确认玩家会随关卡推进解锁新挑战，版本 1534 的 2026-12-11 更新说明新增关卡并改善体验；近期商店素材还使用圣诞主题启动画面。关卡可通过布局、目标位置、动态机关组合和可用时间改变难度。商店截图展示不同关卡编号与挑战标签，但没有公布总关卡量、章节地图、永久收集系统或完整难度曲线。助推器是局内恢复或优化选择的一部分；其确切效果需按游戏内说明核实，不从宣传图上的图标推断。",
+    "monetization": "美国 App Store 页面标注含广告与应用内购买，并列出金币包和多个礼包；Google Play 页面也标注含广告与内购。商店截图显示关卡中存在助推器，玩家评论则提到用金币购买额外时间。奖励广告和付费资源能让失败后的玩家再试一次，但计时关卡若持续要求额外时间，玩家会把广告与购买看作通关成本。评论还指出额外时间按钮容易误触且没有第二次确认；这属于玩家报告，应视为购买流程清晰度风险，而非已证实的普遍扣费问题。",
+    "retention": "清除色块的短目标、机关带来的布局变化和逐关解锁，让玩家可以快速完成一局后立即开始下一局。新关卡持续随版本加入，季节性启动画面也为熟悉的核心玩法提供轻量视觉更新。玩家评价把“升到新关卡”和换背景作为正向体验，说明进度反馈与主题变化具有吸引力。没有可靠公开信息证明游戏有签到、每日挑战或社交竞赛，因此留存判断限于连续关卡、难度挑战、助推器补救和定期内容更新。",
+    "presentation": "明亮高饱和色块、简洁目标和清除动画让规则容易扫读；商店截图突出方块落入出口、动态机关和完成关卡的视觉反馈。色彩承担主要分类信息，实际产品仍需用边框、纹理或位置辅助区分，避免相近颜色给辨色带来额外负担。不同季节背景让盘面主题更鲜明，但当前可核验的资料不足以评价游戏内音效、动画速度、色盲选项或无障碍功能。视觉清晰度与碰撞/滑动反馈的一致性尤其重要，因为玩家要在倒计时中迅速判断移动结果。",
+    "audience": "适合喜欢颜色归类、轻度空间规划、短局解谜和明确关卡目标的休闲玩家。简单滑动适合快速入门，电梯、生成器和较短倒计时则为愿意加快判断的玩家提供挑战。近期商店评分和正向评论显示有玩家把它当作放松和转移注意力的游戏；不过这份评价与计时关卡的实际体验并不完全一致。讨厌倒计时、长广告、反复重试或付费助推器的玩家更可能受到后期关卡挫败。App Store 年龄标签为 4+，只表示商店内容分级。",
+    "strengths": [
+      "滑动色块并匹配出口的目标直观，移动后立即清除能给每步带来可读反馈。",
+      "电梯和生成器让同一套归色规则产生动态局面，关卡变化不只依赖更换颜色。",
+      "短关卡、关卡编号和新关卡更新构成清楚的连续目标；部分玩家也会因升关和季节背景而回访。",
+      "助推器为卡关提供恢复选择，能在不增加基本操作复杂度的情况下增加策略层。"
+    ],
+    "risks": [
+      "计时关卡的可用时间若与盘面复杂度不匹配，规划谜题会变成操作速度竞赛；近期评论明确抱怨较难关卡时间太短。",
+      "玩家报告每关后广告频繁且部分广告很长，商业化可能压过几分钟一局的轻快节奏。",
+      "如果额外时间或助推器在关键关卡成为常用解法，金币、奖励广告和购买会让挑战显得不公平。",
+      "玩家称购买额外时间的按钮容易误触、缺少二次确认；界面需要让消耗金币的后果清楚可见。",
+      "公开商店没有详述机关规则、教程节奏和关卡总量，当前的长期进度分析仍需实机观察。"
+    ]
+  },
+  "feedback": {
+    "summary": "2026-12-18 至 12-19 的 Apple 美国商店近期评价中，正面主题包括容易沉浸、颜色和季节背景有趣、过关能放松并带来新关卡反馈；负面主题集中在较难关卡计时太短、额外时间广告过长且频繁，以及广告时间相对实际游玩占比过高。有玩家报告购买额外时间时按钮容易误触、没有二次确认。Google Play 2026-12-13 的评价也提到高关卡计时不足、广告可能长达数分钟；另一条负评称关后广告不断弹出。它们是近期自选公开评论样本，不能估算问题发生率，也不代表所有玩家体验。",
+    "positiveThemes": [
+      "玩家称归色解谜有趣、容易投入，也有人认为游戏能让自己冷静下来。",
+      "部分评价喜欢不同季节的背景、关卡布局变化和达到新关卡的进度感。",
+      "评论显示基础玩法有挑战性但容易理解，适合想做短时脑力活动的玩家。"
+    ],
+    "negativeThemes": [
+      "玩家称后期关卡倒计时过短，尤其在需要额外思考或处理动态机关时容易感到被催促。",
+      "多条近期评价抱怨关卡结束后广告太频繁或时长过长，认为广告时间超过实际游玩时间。",
+      "玩家报告额外时间购买入口容易误触且缺少确认步骤；评论没有证明此问题影响所有设备或所有购买。"
+    ],
+    "sources": [
+      {
+        "label": "Apple App Store 美国最新评论 RSS",
+        "url": "https://itunes.apple.com/us/rss/customerreviews/id=6752672568/sortBy=mostRecent/json",
+        "date": "检视 2026-12-18 至 2026-12-19 发布的近期评价",
+        "accessedAt": "2026-12-21",
+        "supports": "玩家对放松感、关卡挑战和季节背景的正向评价，以及计时压力、广告长度/频率和额外时间购买按钮的负面报告。"
+      },
+      {
+        "label": "Google Play 美国用户评价",
+        "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.grandgames.catblockjam",
+        "date": "可见近期评价包括 2026-12-13",
+        "accessedAt": "2026-12-21",
+        "supports": "跨平台评价补充：高关卡计时不足、广告较长和关卡完成后广告频率等玩家主题；Google Play 页面同时标注广告和应用内购买。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "Apple 美国 Top Free Games RSS",
+      "url": "https://itunes.apple.com/us/rss/topfreeapplications/limit=100/genre=6014/json",
+      "date": "2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "美国广义免费游戏榜原始顺序；本项目按原顺序筛选休闲游戏，Block Out! 位于第 8 位。"
+    },
+    {
+      "label": "Apple App Store 美国官方产品页",
+      "url": "https://apps.apple.com/us/app/block-out-color-sort-puzzle/id6752672568",
+      "date": "2026-12-21 页面内容",
+      "accessedAt": "2026-12-21",
+      "supports": "开发者、评分与评分数、免费状态、含广告与内购标记、金币和礼包、4+ 分级以及 2026-12-11 的关卡和节日主题更新说明。"
+    },
+    {
+      "label": "Apple iTunes Lookup API",
+      "url": "https://itunes.apple.com/lookup?id=6752672568&country=us",
+      "date": "2026-12-21 查询",
+      "accessedAt": "2026-12-21",
+      "supports": "商店正式描述中的滑动归色、移动电梯、方块生成器、离线可玩和逐关解锁说明；商店图标与官方截图 CDN 地址。"
+    },
+    {
+      "label": "Google Play 美国官方产品页",
+      "url": "https://play.google.com/store/apps/details?hl=en_US&id=com.grandgames.catblockjam",
+      "date": "2026-12-21 页面内容",
+      "accessedAt": "2026-12-21",
+      "supports": "Android 商店产品说明、广告与内购标签，以及跨平台评分和近期评价样本；不用于 iOS 榜单排名。"
+    }
+  ]
+}
