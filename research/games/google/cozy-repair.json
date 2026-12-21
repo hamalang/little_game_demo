@@ -1,0 +1,127 @@
+{
+  "id": "google-cozy-repair",
+  "market": "google",
+  "rank": 3,
+  "rankContext": "AppBrain 美国 Google Play Top Free Casual 榜单于 2026-12-20 更新时列第 3；Google Play 美国页面在 2026-12-21 检查时显示第 2。此处保留项目 cohort 的 2026-12-20 排名快照。",
+  "snapshotDate": "2026-12-20",
+  "title": "Cozy Repair",
+  "developer": "FALCON GAMES",
+  "storeUrl": "https://play.google.com/store/apps/details?id=com.fc.electronic.repair.shop.simulator",
+  "genre": "电子产品修复模拟",
+  "subgenre": "拆解清洁、故障修复微谜题与工作台装饰",
+  "summary": "顾客把损坏设备送到小修理店，玩家按螺丝位置拆开外壳、清理灰尘、定位故障件，再通过替换、焊接或接线小游戏完成修复、测试并交还。设备从脏旧到恢复工作的前后变化提供主要满足感；顾客故事、照片收藏和节日收集把一次次短修理串成轻度长期体验。产品最鲜明的张力在于，它用安静的 ASMR 修理来宣传，却有玩家报告广告打断了修理流程。",
+  "rating": "4.8",
+  "ratingCount": "Google Play 页面于 2026-12-21 显示约 40.6K 条评价",
+  "images": [
+    {
+      "label": "官方商店截图：修理玩具与拆装小车",
+      "url": "https://play-lh.googleusercontent.com/pcsb/AEecphYEhvaoBwkvU0D60XgJsTeFm6Z5YEwlylKEZdmS8klAf55Xyu27m5Mlphg0pTvrX0BME_GQJ2v4ur5_LaQqf6pqZXXTP9QN=w526-h296",
+      "source": "Google Play 官方商店页",
+      "credit": "FALCON GAMES；图片由 Google Play 托管",
+      "accessedAt": "2026-12-21"
+    },
+    {
+      "label": "官方商店截图：顾客与老式打字机清洁修复",
+      "url": "https://play-lh.googleusercontent.com/pcsb/AEecphZ6nBSEkeACwnBwKBTR3pP3_XZU5dlcvtrLT3pLmoh76rwzfC5k_cut6oK_QilHrDPNlnrylm04yF-r6b3_YoJyueFfJOtE=w526-h296",
+      "source": "Google Play 官方商店页",
+      "credit": "FALCON GAMES；图片由 Google Play 托管",
+      "accessedAt": "2026-12-21"
+    },
+    {
+      "label": "官方应用图标：维修中的复古相机",
+      "url": "https://play-lh.googleusercontent.com/pcsb/AEecphY4QJmnbDq3ETAlFyYp_-LWXV8NMoxl1EPXOj6pm-igwENBQVYXrS1wy1TWS259CW7fYF1p2ig1sRpBHqyhitPRzZJO5g=w240-h480",
+      "source": "Google Play 官方商店页",
+      "credit": "FALCON GAMES；图片由 Google Play 托管",
+      "accessedAt": "2026-12-21"
+    }
+  ],
+  "analysis": {
+    "coreLoop": "顾客队列给出一台待修设备，玩家依次拆螺丝、打开机壳、清掉灰尘和污垢、检查故障件，再替换部件、焊接或重新接线。组装后要测试设备并交还顾客。每个动作都把维修视频中的熟悉手势变成可操作的小任务；故障识别和焊接等环节为清洁、拆装之间加入轻谜题。商店资料确认设备类型包括手机、收音机、游戏机、复古电视和家电。玩家评论另提到螺丝必须回到特定位置、贴纸或涂装会影响结算，说明精确触点和外观收尾也会影响一单的体验。",
+    "onboarding": "官方把操作概括为一触式控制和按步骤修复，设备本身、螺丝和零件都在工作台上直接呈现，玩家可从可见动作理解下一步，不必先学习复杂菜单。商店页面没有公开新手教程逐屏内容，因此不能断言游戏怎样逐项教授故障判断或后期修理。评论揭示了易上手之外的门槛：螺丝放回原位的命中区域较严格，部分人不容易理解物件哪面算“背面”或贴纸应贴在哪里。设计上，早期工作应把容错边界做得可见，并让工具提示说明遗漏项，避免新玩家把精度判定误认为输入失灵。",
+    "progression": "官方商店宣称可升级工作台、解锁更好的工具和更大的工作；它没有披露升级数值、完整关卡数或长期难度曲线。顾客队列和各类电子设备提供可持续增加的新工作主题。当前的冬季活动要求从第 5 级起修复七件节日物品，奖励节日桌垫和贴纸包；它把限定收集附着在原有修理流程上。近期商店更新还加入完成回放、修复前后对比、收藏照片并分享，以及更换设备后恢复相册等功能。事实边界：公开页面没有证明工具升级会改变解题能力，或活动为所有地区和等级开放。",
+    "monetization": "Google Play 标记本作含广告和应用内购买。免费体验的主要摩擦来自插屏广告：多条商店评论描述修理途中或交单后连续出现广告，甚至在一单中遇到多段广告。玩家也提到去广告购买和用奖励广告获取提示或跳过困难步骤；因此付费大致围绕减少打断，奖励视频则可能换取便利。不能把个别评论的广告数量当作每局固定频率，也不能证明所有版本都将修理卡点设为广告门槛。公开反馈还包含购买去广告后仍见广告的个案；这是玩家报告，尚不足以判定普遍的结算故障。",
+    "retention": "每完成一台设备都会留下从损坏到可用的完整闭环，顾客队列继续提供下一件短任务。不同设备、故障类型、顾客对话和修理小游戏可以在重复骨架上轮换内容；升级工作台和更大工作给长期目标。冬季七件套、节日桌垫与贴纸包提供有截止日期的回访理由，照片相册和修复前后回放则让玩家积累可保存的成果。评论中有人把它当作睡前或身体不适时轻松消遣，也有人称重复修理和清洁渐渐变得单调。它的留存优势来自触觉完成感和内容收集，风险是任务外形变化不足，活动和广告又可能把舒缓体验变成打卡负担。",
+    "presentation": "商店截图强调暖色工作台、复古电子设备、工具和顾客，设备从脏污破损到清洁完整的变化是主要视觉奖赏。官方描述强调螺丝、点击、火花与轻柔清洁声等 ASMR 反馈；这些是开发者对产品的呈现主张，不等同于独立的音效质量评测。顾客插画和对话让维修桌带有轻叙事气氛，但一位玩家表示对话暗示未解谋杀案，与“cozy”期待冲突。另有评论指出，核心步骤有时更像反复刷洗，而故障修复占比不够。视觉和声音很容易传达主题，任务难度与故事语气则需要和舒缓承诺保持一致。",
+    "audience": "适合喜欢电子产品、修复视频、轻度操作谜题、整理清洁和 ASMR 反馈的玩家，也适合想在短时段完成一件有前后变化作品的人。无需复杂规划的逐步任务降低了第一次尝试成本，顾客故事和工作台装饰能满足想持续收集的玩家。对广告打断敏感、讨厌精细拖动和位置判定，或期待每关都有深入故障诊断的玩家可能失望。若玩家对“cozy”题材理解为纯温馨故事，顾客剧情中出现的悬疑内容也可能造成气氛落差。",
+    "strengths": [
+      "拆开、清洁、诊断、焊接/换件、重装和测试形成完整的修理仪式，操作直接对应玩家熟悉的修复视频体验。",
+      "损坏物件的前后变化和螺丝、清洁等细节反馈，让每单都有清楚可见的收尾奖励。",
+      "手机、收音机、游戏机和家电等设备主题能复用核心动作，同时改变外观、零件和小谜题。",
+      "顾客故事、工作台升级、照片收藏与季节修理活动为单次短局增加了轻量长期目标。"
+    ],
+    "risks": [
+      "玩家报告广告在修理或关卡之间密集出现，直接打断游戏主打的平静节奏；广告频率和去广告购买体验也会随个人会话或版本而异。",
+      "螺丝、焊接点或贴纸位置过于严格，会让失败看起来像触控识别问题；公开评论还描述因贴错位置而扣款或结算受损。",
+      "部分玩家认为清洁工作占比高、真正修理步骤少，重复数单后会感到单调；装饰收尾也可能替代而非补足故障诊断深度。",
+      "悬疑顾客剧情可能与温馨商店定位冲突，若商店宣传与实际故事气氛不一致，会降低主题信任。",
+      "商店未说明工作台升级的具体玩法收益、长期关卡数量或难度曲线，外部读者难以判断长期重复度和成长是否足够。"
+    ]
+  },
+  "feedback": {
+    "summary": "截至 2026-12-21，Google Play 美国页面显示 4.8 星、约 40.6K 条评价。近期评论认可修理概念、轻松感和节日工作带来的挑战，也提到睡前游玩和愿意购买完整体验；负面意见集中在广告打断、螺丝和热点位置的精度、奖励/结算对贴纸位置的判定，以及清洁重复、真实维修步骤偏少。另有玩家不喜欢顾客对话中的悬疑氛围。AppBrain 所列评论样本不是随机抽样；以下主题是公开评论的定性归纳，不代表全体用户或问题发生率。",
+    "positiveThemes": [
+      "玩家喜欢修复损坏电子设备的主题，认为拆装、清洁和恢复外观令人满足且容易理解。",
+      "部分玩家把游戏当作安静的睡前或短时消遣，并称顾客故事和节日修理增加了内容变化。",
+      "有玩家认为后期节日工作和部分主线修理加入了更有挑战的小谜题，愿意为继续体验付费。"
+    ],
+    "negativeThemes": [
+      "一些玩家称插屏广告打断每台设备的修理流程，且广告在短任务后连续出现会破坏舒缓感。",
+      "评论提到螺丝要放回精确位置、拖动时热点不明显，以及涂装/贴纸目标判定错误或结算扣款。",
+      "有玩家觉得实际过程以清洁为主，故障修理太少；重复的简单工作和谜题会逐渐变得乏味。",
+      "个别玩家认为顾客故事带有谋杀悬疑，与轻松维修主题不合；另有用户报告购买去广告后仍看到广告。"
+    ],
+    "sources": [
+      {
+        "label": "Google Play 美国页面：近期玩家评价与开发者回复",
+        "url": "https://play.google.com/store/apps/details?id=com.fc.electronic.repair.shop.simulator",
+        "date": "页面于 2026-12-21 检查；可见评价日期包括 2026-12-13、2026-12-18 和 2026-12-19",
+        "accessedAt": "2026-12-21",
+        "supports": "关于工作步骤、广告、精确螺丝控制、提示广告不可用、清洁占比、节日关卡挑战和故事氛围的直接用户反馈。"
+      },
+      {
+        "label": "AppBrain Cozy Repair 页面：Google Play 评价样本",
+        "url": "https://www.appbrain.com/app/cozy-repair/com.fc.electronic.repair.shop.simulator",
+        "date": "页面列出 2026-12-10 至 2026-12-16 的近期评论；访问于 2026-12-21",
+        "accessedAt": "2026-12-21",
+        "supports": "交叉查看广告频率、重复修理和小游戏反馈；AppBrain 为第三方汇总，评论并非随机样本。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "AppBrain 美国 Google Play Top Free Casual 榜",
+      "url": "https://www.appbrain.com/stats/google-play-rankings/top_free/casual/us",
+      "date": "榜单最后更新 2026-12-20",
+      "accessedAt": "2026-12-21",
+      "supports": "Cozy Repair 在美国 Top Free Casual 榜排名第 3；榜单说明每天从 Google Play 更新。"
+    },
+    {
+      "label": "Google Play 美国官方商店页",
+      "url": "https://play.google.com/store/apps/details?id=com.fc.electronic.repair.shop.simulator",
+      "date": "页面于 2026-12-21 检查，最新更新显示为 2026-12-19",
+      "accessedAt": "2026-12-21",
+      "supports": "官方标题、开发者、修理步骤、ASMR 宣传、单触操作、设备种类、工作台升级、广告和内购标记、评分、评论、应用更新及 #2 Top Free Casual 的当日页面排名。"
+    },
+    {
+      "label": "AppBrain Cozy Repair 产品资料",
+      "url": "https://www.appbrain.com/app/cozy-repair/com.fc.electronic.repair.shop.simulator",
+      "date": "版本 1.0.164，最近更新记录为 2026-12-14；页面访问于 2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "第三方评分和安装量量级、历史排名、开发者商店描述和近期评价样本。AppBrain 的统计和摘录不是发行商披露或随机评论抽样。"
+    },
+    {
+      "label": "Google Play 冬季限时活动：Bring Back the Sound of the 90s This Winter",
+      "url": "https://play.google.com/store/apps/eventdetails/4829290937354135229",
+      "date": "页面于 2026-12-21 检查，活动显示至 2027-01-02",
+      "accessedAt": "2026-12-21",
+      "supports": "限时修复 90 年代便携音乐播放器、逐颗螺丝拆解、清洁和内部谜题等主题活动内容。"
+    },
+    {
+      "label": "FALCON GAMES 官方网站",
+      "url": "https://falcongames.com/",
+      "date": "访问于 2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "开发商官方网站将 Cozy Repair 列为旗下游戏；商店截图仍以 Google Play 官方素材和其页面署名为准。"
+    }
+  ]
+}
