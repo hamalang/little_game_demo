@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T17:55:21Z",
+  "generatedAt": "2026-12-21T18:03:41Z",
   "title": "休闲游戏每日榜单观察",
   "summary": "本期跟踪固定研究队列中的 60 款游戏：App Store 与 Google Play 按各自公开榜单顺序回查样本，Steam 按该固定样本的实时在线人数排序。 Apple 当前榜单返回 99 条记录，Google Play 返回 100 条记录；Steam 当前在线人数成功读取 20 / 20 款。 当前深度分析覆盖 ios 20/20、google 20/20、steam 20/20 款；每日排名监控独立使用完整 60 款固定队列。",
   "signals": [
@@ -14,7 +14,7 @@
     },
     {
       "label": "STEAM",
-      "text": "跟踪的 Steam 休闲样本共有 20 款返回在线人数；当前领先为 Bongo Cat（192,896 人）。"
+      "text": "跟踪的 Steam 休闲样本共有 20 款返回在线人数；当前领先为 Bongo Cat（191,412 人）。"
     },
     {
       "label": "CROSS MARKET",
@@ -475,7 +475,7 @@
       "sourceRank": 1,
       "currentRank": 1,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 192896,
+      "currentPlayers": 191412,
       "previousRank": null,
       "movement": null
     },
@@ -486,7 +486,7 @@
       "sourceRank": 3,
       "currentRank": 2,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 59662,
+      "currentPlayers": 59231,
       "previousRank": null,
       "movement": null
     },
@@ -519,7 +519,7 @@
       "sourceRank": 8,
       "currentRank": 3,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 54603,
+      "currentPlayers": 55272,
       "previousRank": null,
       "movement": null
     },
@@ -530,7 +530,7 @@
       "sourceRank": 10,
       "currentRank": 6,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 23350,
+      "currentPlayers": 23376,
       "previousRank": null,
       "movement": null
     },
@@ -541,7 +541,7 @@
       "sourceRank": 15,
       "currentRank": 7,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 12661,
+      "currentPlayers": 12647,
       "previousRank": null,
       "movement": null
     },
@@ -552,7 +552,7 @@
       "sourceRank": 20,
       "currentRank": 10,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 9336,
+      "currentPlayers": 9335,
       "previousRank": null,
       "movement": null
     },
@@ -563,7 +563,7 @@
       "sourceRank": 23,
       "currentRank": 8,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 10113,
+      "currentPlayers": 10160,
       "previousRank": null,
       "movement": null
     },
@@ -574,7 +574,7 @@
       "sourceRank": 25,
       "currentRank": 12,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 8759,
+      "currentPlayers": 8441,
       "previousRank": null,
       "movement": null
     },
@@ -596,7 +596,7 @@
       "sourceRank": 29,
       "currentRank": 11,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 9328,
+      "currentPlayers": 9296,
       "previousRank": null,
       "movement": null
     },
@@ -607,7 +607,7 @@
       "sourceRank": 30,
       "currentRank": 13,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 7194,
+      "currentPlayers": 7195,
       "previousRank": null,
       "movement": null
     },
@@ -618,7 +618,7 @@
       "sourceRank": 31,
       "currentRank": 14,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 7109,
+      "currentPlayers": 7126,
       "previousRank": null,
       "movement": null
     },
@@ -627,9 +627,9 @@
       "title": "[WoG] War of Genesis: Idle Loot",
       "market": "steam",
       "sourceRank": 33,
-      "currentRank": 16,
+      "currentRank": 17,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 6319,
+      "currentPlayers": 6300,
       "previousRank": null,
       "movement": null
     },
@@ -662,7 +662,7 @@
       "sourceRank": 49,
       "currentRank": 15,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 6755,
+      "currentPlayers": 6774,
       "previousRank": null,
       "movement": null
     },
@@ -671,9 +671,9 @@
       "title": "Cell to Singularity: Evolution Never Ends",
       "market": "steam",
       "sourceRank": 51,
-      "currentRank": 17,
+      "currentRank": 16,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 6309,
+      "currentPlayers": 6345,
       "previousRank": null,
       "movement": null
     },
