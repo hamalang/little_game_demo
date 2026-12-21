@@ -1,0 +1,99 @@
+{
+  "id": "google-royal-smash",
+  "market": "google",
+  "rank": 1,
+  "snapshotDate": "2026-12-20",
+  "title": "Royal Smash! - Physics Puzzle",
+  "developer": "Cypher Games",
+  "storeUrl": "https://play.google.com/store/apps/details?id=com.cyphergames.royalsmash",
+  "genre": "物理解谜",
+  "subgenre": "炮击瞄准与连锁破坏",
+  "summary": "玩家调整皇家炮台的角度与力度，发射炮弹击倒罐子、石块和塔楼，利用一次命中引发连锁坍塌。它把短回合的瞄准谜题和夸张的 3D 破坏反馈结合起来；关卡逐步解锁，失败后的生命、金币和强化道具构成第二层续玩经济。",
+  "rating": "4.6",
+  "ratingCount": null,
+  "analysis": {
+    "coreLoop": "每关先观察由脆弱罐子、较重石块和皇家塔楼构成的场景，再调节炮台角度与力度并开火。玩家要在有限的炮弹或容错下找到能破坏关键支点的落点；命中后物件的物理碰撞可能继续触发连锁坍塌。关卡清空后进入下一座竞技场。商店描述明确强调瞄准、破坏、连锁反应和逐关解锁。",
+    "onboarding": "商店页把基本操作概括为瞄准角度和力度、开火、击倒目标，承诺数秒即可学会。单一炮台和清楚的破坏目标让第一分钟无需复杂规则教学。另一方面，Google Play 可见评价显示，有玩家到约第 20 关仍不清楚金币的用途；这说明核心射击操作容易上手，但外围货币、奖励翻倍和强化道具的说明可能没有同步讲清楚。",
+    "progression": "官方页面称游戏包含数百关，并以清理当前场景解锁下一个皇家竞技场。罐子、石块、塔楼及节庆场景为物件组合和视觉背景提供变化。公开玩家评价还提到金币、限量生命和强化道具参与失败后的续关；这表明关卡推进之外存在资源管理层，但公开商店资料没有完整说明资源产出、道具价格或后期难度曲线。",
+    "monetization": "Google Play 将其标记为免费、含广告和应用内购买。可见评价谈到关卡间插屏、观看奖励视频换强化道具，以及购买去广告或额外资源的选项；这些是玩家报告的体验，不等于每个地区、版本都采用相同广告频率。免费入口降低尝试门槛，奖励视频为失败后的补救提供选择，但当关卡难度、生命耗尽和广告奖励可靠性同时成为压力时，玩家容易把挑战解读成付费墙。",
+    "retention": "逐关解锁提供连续的短期目标，逐渐提高的瞄准要求让熟练度本身成为回访理由；一次射击拆掉整座塔的连锁反馈则提供即时满足。评价中出现的生命、强化道具和奖励视频会延长失败后的尝试链。商店描述未展示每日任务、签到或社交竞争系统，因此目前不把这些视为已证实的留存机制。",
+    "presentation": "官方将画面描述为高质量、风格化的 3D 王国，并提到动画节庆场景。核心表现依靠炮弹撞击、物件晃动、碎裂和连锁倒塌，让抽象的角度判断得到直接的视听回报。商店文案把这种破坏感作为主要卖点。部分玩家评价则认为后期碰撞结果不符合直觉，或反馈阶段重复；这些是体验感受，不能单独证明物理模拟本身存在程序错误。",
+    "audience": "适合希望快速开始、偏爱瞄准小谜题和解压式破坏反馈的休闲玩家，也适合愿意反复试角度、追求一次清场的轻度技巧玩家。Google Play 将内容评级列为 Everyone，并标注单人及离线可玩；这些标签支持低门槛定位，但不代表每位玩家都能接受广告或后期失败惩罚。",
+    "strengths": [
+      "把角度和力度这两个直观变量变成清晰的关卡谜题，操作目标容易理解。",
+      "命中后的连续碰撞能把解题正确性直接转成可见、可听的破坏反馈，单次成功的满足感强。",
+      "低门槛射击与需要观察支点的关卡形成轻技巧深度，能同时覆盖随手玩和反复优化解法两类动机。"
+    ],
+    "risks": [
+      "当后期炮弹数量、生命和强化道具不足时，难度上升可能被玩家感知为资源付费门槛；现有评论明确出现了这种归因。",
+      "广告频率或奖励广告失败会中断短回合节奏，尤其当玩家刚好需要道具通过当前关卡时，商业化和公平感会互相放大。",
+      "若关卡复用或碰撞结果难以预测，核心承诺的物理直觉会受损；需要持续检查关卡差异、可读性和碰撞一致性。"
+    ]
+  },
+  "feedback": {
+    "summary": "截至 2026-12-21，Google Play 页面显示约 4.6 星；AppBrain 的公开数据页记录约 58 万条评分。可见文字评价同时肯定容易理解、击倒物件的爽感、画面和逐步加难，也集中抱怨广告打断、奖励视频无法正常发放道具、金币用途说明不足，以及高关卡对炮弹数量和强化道具的压力。App Store 上同名游戏评价也出现广告、有限生命和重复关卡的相似主题，可作为跨平台佐证。评论页面只展示部分自选样本，主题归纳不代表随机抽样或全体玩家意见。",
+    "positiveThemes": [
+      "基础目标容易理解，短时间内就能开始射击和破坏。",
+      "物件倒塌和连续撞击带来放松、解压的即时反馈。",
+      "部分玩家喜欢逐渐变难的关卡，以及罐子、冰块等物件变化。"
+    ],
+    "negativeThemes": [
+      "玩家认为强制广告过多或过长，观看奖励广告时还可能卡住或没有收到奖励。",
+      "部分玩家认为高关卡炮弹或强化道具不足，失败后生命耗尽会迫使其观看广告、付费或停止游戏。",
+      "新手外围系统解释不清；部分评价认为碰撞不够可信，或后续关卡重复。"
+    ],
+    "sources": [
+      {
+        "label": "Google Play 玩家评价与评分",
+        "url": "https://play.google.com/store/apps/details?hl=en&id=com.cyphergames.royalsmash",
+        "date": "可见评价主要发表于 2026-09 至 2026-12",
+        "accessedAt": "2026-12-21",
+        "supports": "评分和评价主题：上手与破坏反馈、金币说明、广告频率、奖励视频和后期难度。"
+      },
+      {
+        "label": "AppBrain 游戏页（转述 Google Play 评价）",
+        "url": "https://www.appbrain.com/app/royal-smash-physics-puzzle/com.cyphergames.royalsmash",
+        "date": "页面动态数据，访问于 2026-12-21",
+        "accessedAt": "2026-12-21",
+        "supports": "用户评价样本、Google Play 评分量级、下载趋势和该游戏的历史分类榜记录。"
+      },
+      {
+        "label": "Apple App Store 跨平台评价",
+        "url": "https://apps.apple.com/gb/app/royal-smash-physics-puzzle/id6780891673?platform=ipad&see-all=reviews",
+        "date": "可见评价发表于 2026-09 至 2026-11",
+        "accessedAt": "2026-12-21",
+        "supports": "作为跨平台补充，评价主题涉及广告、有限生命、奖励视频以及关卡重复。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "label": "Google Play US Top Free Casual 榜单",
+      "url": "https://www.appbrain.com/stats/google-play-rankings/top_free/casual/us",
+      "date": "2026-12-20",
+      "accessedAt": "2026-12-21",
+      "supports": "美国 Google Play 免费休闲游戏榜第 1 位；AppBrain 说明榜单每日从 Google Play 更新。"
+    },
+    {
+      "label": "Google Play 官方商店页",
+      "url": "https://play.google.com/store/apps/details?hl=en&id=com.cyphergames.royalsmash",
+      "date": "页面标注最近更新 2026-12-16",
+      "accessedAt": "2026-12-21",
+      "supports": "开发者、玩法描述、场景和物件、数百关、单人和离线标签、广告与应用内购买、内容评级及商店评分。"
+    },
+    {
+      "label": "AppBrain Google Play 游戏资料页",
+      "url": "https://www.appbrain.com/app/royal-smash-physics-puzzle/com.cyphergames.royalsmash",
+      "date": "页面动态数据，访问于 2026-12-21",
+      "accessedAt": "2026-12-21",
+      "supports": "商店信息交叉核对、公开评分统计、更新记录、用户评价样本和历史分类榜记录。"
+    },
+    {
+      "label": "Apple App Store 用户评价（跨平台补充）",
+      "url": "https://apps.apple.com/gb/app/royal-smash-physics-puzzle/id6780891673?platform=ipad&see-all=reviews",
+      "date": "可见评价发表于 2026 年秋季",
+      "accessedAt": "2026-12-21",
+      "supports": "同名产品在另一商店的广告体验、生命机制、奖励视频和关卡重复反馈；不用于 Google Play 榜单排名。"
+    }
+  ]
+}
