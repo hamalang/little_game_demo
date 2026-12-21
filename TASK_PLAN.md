@@ -7,7 +7,7 @@
 - [x] Select five broad prototype directions and make two original, playable browser games for each. Record the reference titles in the prototype manifest.
 - [x] Build the static report app with market/date/genre/search filters, detail and comparison views, source links, an archive selector, and prototype links.
 - [x] Add a daily workflow that refreshes rankings and Steam player counts, archives a dated report, and publishes the site through GitHub Pages.
-- [ ] Publish the first Pages deployment and confirm the live URL and workflow result.
+- [x] Publish the first Pages deployment and confirm the live URL and workflow result.
 
 ## Work sequence
 
@@ -15,8 +15,8 @@
 2. Research the 60 games. Complete: each market has 20 validated JSON analyses with store and dated player-feedback sources.
 3. Build paired playable studies. Complete: 10 browser prototypes cover five selected archetypes and are registered in demo/index.json.
 4. Create the report and daily archive pipeline. Complete: the catalog has 60/60 entries and the 2026-12-21 report records 20/20 deep-analysis coverage in each market.
-5. Publish and verify GitHub Pages. In progress: workflow is committed locally and Pages still needs its first configured deployment.
+5. Publish and verify GitHub Pages. Complete: Pages is configured for workflow builds, and the first build/deploy run succeeded.
 
 ## Completion record
 
-Validation before publication: catalog completeness, Python compilation, JavaScript syntax, image-source completeness, and git whitespace checks passed. The daily preview for 2026-12-21 returned the full 60-game cohort and live ranking/player signals. Record the deployed URL and workflow run after publication is verified.
+Validation: catalog completeness, Python compilation, JavaScript syntax, image-source completeness, git whitespace checks, and a headless browser render passed. The live page returned HTTP 200 and rendered 60 game cards plus 10 prototype cards. The 2026-12-21 report covers all 60 games (20 per market). First Pages run 50864747714 completed successfully at 2026-12-21 18:04 UTC. Published at https://hamalang.github.io/little_game_demo/.

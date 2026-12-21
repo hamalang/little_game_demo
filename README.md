@@ -2,6 +2,8 @@
 
 记录美国 App Store、Google Play 与 Steam 休闲游戏样本，分析玩法结构和公开玩家评价，并提供可游玩的原创浏览器原型。研究与应用界面使用中文。
 
+线上报告：[hamalang.github.io/little_game_demo](https://hamalang.github.io/little_game_demo/)
+
 ## 项目结构
 
 - research/cohort.json 和 research/markets.json 保存三市场各 20 款固定样本、榜单位置、来源和筛选规则。
