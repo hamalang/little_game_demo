@@ -4,7 +4,8 @@
       "title": "Shelf Sprint",
       "genre": "收纳与规划解谜",
       "status": "PLAYABLE",
-      "description": "把散落物件送进对应的货架，利用有限的暂存位完成连续整理。",
+      "description": "在五间房里找出未被遮挡的物件，把同类三件归架；有限托盘让取物顺序成为关键。",
+      "controls": "鼠标或触屏点选物件与托盘；Tab、Enter 和空格可操作按钮。",
       "path": "demo/shelf-sprint/index.html",
       "references": [
         "Tidy Room!",
@@ -15,7 +16,8 @@
       "title": "Pantry Parade",
       "genre": "收纳与规划解谜",
       "status": "PLAYABLE",
-      "description": "在移动的厨房传送带上配对食材，连成三组即可清空一轮。",
+      "description": "观察乘客队列、车头方向和停车场阻挡，规划五条巴士路线的出站顺序。",
+      "controls": "点击或触屏选择车辆并调度；Tab/Enter 操作，U 撤销、H 提示、R 重试。",
       "path": "demo/pantry-parade/index.html",
       "references": [
         "Bus Fever Party!",
@@ -26,7 +28,8 @@
       "title": "Pocket Orchard",
       "genre": "经营与生活模拟",
       "status": "PLAYABLE",
-      "description": "点击果树收获种子，把同级果实合成更高一级的树，扩张一座小果园。",
+      "description": "安排播种、浇水、收获和磨坊加工，按季节交付五份订单并扩建田地。",
+      "controls": "鼠标或触屏选择作物、田块和农场操作；结束一天推进作物生长并恢复精力。",
       "path": "demo/pocket-orchard/index.html",
       "references": [
         "Township",
@@ -37,7 +40,8 @@
       "title": "Lighthouse Ledger",
       "genre": "经营与生活模拟",
       "status": "PLAYABLE",
-      "description": "修复灯塔的房间，收集零件并把收入投入下一次升级。",
+      "description": "逐步检查、拆解、清洁、更换零件并测试顾客设备，再升级工作台和布置工作室。",
+      "controls": "点击委托、匹配工具并依序完成维修台动作；选错三次会重置当前委托。",
       "path": "demo/lighthouse-ledger/index.html",
       "references": [
         "Cozy Repair",
@@ -48,7 +52,8 @@
       "title": "Cloud Counter",
       "genre": "放置与增量成长",
       "status": "PLAYABLE",
-      "description": "点击云朵收集水滴，用自动收集器把短暂操作变成持续增长。",
+      "description": "点击产水、购买四种天气设备、升级产量并达成里程碑；积累星尘后可重新校准天空。",
+      "controls": "点击云朵采水，购买建筑和升级；500 滴后可选择重置本轮换取永久星尘。",
       "path": "demo/cloud-counter/index.html",
       "references": [
         "Cookie Clicker",

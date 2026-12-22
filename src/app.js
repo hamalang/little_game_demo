@@ -394,6 +394,7 @@ async function loadPrototypes() {
       top.append(el('span', 'prototype-type', prototype.genre || 'PLAY STUDY'), el('span', 'prototype-status', prototype.status || 'PLAYABLE'));
       const body = el('div');
       body.append(art, top, el('h3', '', prototype.title), el('p', '', prototype.description || ''));
+      if (prototype.controls) body.append(el('p', 'prototype-controls', '操作：' + prototype.controls));
       if (arr(prototype.references).length) body.append(el('p', 'prototype-reference', '参考：' + prototype.references.join(' · ')));
       const link = el('a', 'prototype-link', '开始体验');
       link.href = new URL('../' + prototype.path, import.meta.url).href;

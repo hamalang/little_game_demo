@@ -28,11 +28,13 @@ The first prototypes are short sketches and several use nearly identical click-t
 
 ### Batch 1 — first five prototypes
 
-1. **Shelf Sprint** — rebuild around the room-clearing, drag-to-place sorting loop of Tidy Room! / Tidy House. Add object placement constraints, occupied-space blockers, level goals, undo/retry, and at least five authored rooms.
-2. **Pantry Parade** — build a bus/queue traffic-jam puzzle based on Bus Fever Party! / Bus Crowd. Add colored passenger groups, vehicle capacity, exit order, blocked lanes, limited moves, and at least five levels.
-3. **Pocket Orchard** — make a farming and delivery loop informed by Township / Stardew Valley: plant, wait or accelerate growth, harvest, fill orders, earn coins, and expand the field. Include a clear day/season progression and saved state.
-4. **Lighthouse Ledger** — replace the passive counter with a repair-and-design workshop inspired by Cozy Repair / Dressmaker. Give players material-gated repair actions, customer commissions, visible restoration stages, and cosmetic design choices.
-5. **Cloud Counter** — make a recognizable clicker/incremental loop informed by Cookie Clicker / Idle Engine Simulator: active clicks, buildings, upgrades, production rates, milestones, and an optional reset-for-bonus choice. Distinguish its economy from Tiny Foundry.
+1. [x] **Shelf Sprint** — five room-clearing, tap-to-collect sorting rooms with hidden-object blockers, limited tray, category goals, undo/retry, and saved stars.
+2. [x] **Pantry Parade** — five bus/queue traffic-jam routes with colored passenger groups, capacity, exit order, blocked lanes, limited moves, hints, undo/retry, and saved unlocks.
+3. [x] **Pocket Orchard** — farming and delivery loop with planting, watering, harvesting, milling, orders, coins, seasonal crops, field expansion, and saved progress.
+4. [x] **Lighthouse Ledger** — customer repair commissions with material-gated, ordered tool actions, visible restoration stages, workshop upgrades, and saved cosmetic choices.
+5. [x] **Cloud Counter** — active clicks, four weather buildings, upgrades, variable production, milestones, offline earnings, and reset-for-permanent-bonus progression.
+
+Batch 1 acceptance passed on 2026-12-22: JavaScript syntax, catalog build, asset/path checks, and whitespace validation passed. Chromium checks covered Shelf Sprint’s full-tray recovery, Pocket Orchard planting/day/harvest, Lighthouse Ledger’s full repair and failure path, Cloud Counter’s offline accrual and prestige reset, and all five Pantry Parade routes through final completion. No browser exceptions were observed. The homepage lists the actual controls for these prototypes.
 
 ### Batch 2 — remaining five prototypes
 

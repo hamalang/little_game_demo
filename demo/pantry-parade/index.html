@@ -1,4 +1,45 @@
 <!doctype html>
 <html lang="zh-CN">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pantry Parade · 游研原型</title><link rel="stylesheet" href="../game.css"></head>
-<body><main class="game"><header class="top"><div><h1>Pantry Parade</h1><p>连续选出三种相同食材，清空传送带。</p></div><a class="back" href="../../index.html#prototypes">返回报告</a></header><section class="panel"><div class="stats"><div class="stat"><small>连组</small><b id="score">0</b></div><div class="stat"><small>步数</small><b id="moves">0</b></div><button id="restart">重新摆盘</button></div><p id="notice" class="notice">每次选三件相同食材，错误选择会清空当前组合。</p><div class="board"><div id="items" class="items"></div></div></section></main><script type="module" src="./game.js"></script></body></html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#193c3e">
+  <title>Pantry Parade · 巴士调度站</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="game">
+    <header class="page-header">
+      <a class="brand" href="../../index.html#prototypes" aria-label="返回研究报告"><span class="brand-mark">P</span><span>游研 / PLAY LAB</span></a>
+      <a class="back" href="../../index.html#prototypes">返回报告 ↗</a>
+    </header>
+    <div class="title-row"><div><p class="eyebrow">A LITTLE TRAFFIC, A LOT OF THINKING</p><h1>Pantry Parade<span>巴士调度站</span></h1></div><button class="icon-button" id="sound" aria-pressed="false" title="切换音效">音效 关</button></div>
+    <section class="dashboard" aria-label="游戏状态">
+      <div><small>当前路线</small><strong id="level">01 / 05</strong></div>
+      <div><small>剩余调度</small><strong id="moves">—</strong></div>
+      <div><small>已送达乘客</small><strong id="served">0 / 0</strong></div>
+      <div class="route-progress"><small id="level-name">第一班车</small><div class="progress-track"><i id="progress"></i></div></div>
+    </section>
+    <div class="play-layout">
+      <section class="station" aria-label="巴士调度场">
+        <div class="queue-panel"><div class="section-label"><h2>候车队列</h2><span>从队首依次上车</span></div><div class="queue-track"><span class="queue-front">队首<br>↓</span><div id="passengers" class="passengers" aria-label="乘客队列"></div></div><p id="queue-caption" class="queue-caption"></p></div>
+        <div class="platform"><div class="section-label"><h2>上客区</h2><span id="bay-count">3 个车位</span></div><div id="bays" class="bays"></div></div>
+        <div class="road"><span>← 出站通道</span><i></i><span>满座自动出发 →</span></div>
+        <div class="lot-wrap"><div class="lot-axis north">↑ 出口</div><div id="lot" class="lot" role="group" aria-label="停车场，点击巴士沿箭头驶出"></div><div class="lot-axis south">出口 ↓</div></div>
+        <div class="lot-footer"><span><i class="legend ready"></i> 路线畅通</span><span><i class="legend blocked"></i> 被其他车辆挡住</span><span>车身数字 = 座位数</span></div>
+      </section>
+      <aside class="side-panel">
+        <div class="dispatch-note"><span class="note-icon">↗</span><p class="eyebrow">DISPATCH BRIEF</p><h2 id="brief-title">先看路，再看队列</h2><p id="brief"></p></div>
+        <p class="notice" id="notice" role="status" aria-live="polite">选择一辆路线畅通的巴士。</p>
+        <button id="dispatch" class="dispatch-action" disabled>选择车辆后调度 <kbd>Enter</kbd></button>
+        <div class="tools"><button id="undo" class="secondary" disabled>↶ 撤销 <kbd>U</kbd></button><button id="hint" class="secondary">✧ 提示 <kbd>H</kbd></button><button id="restart" class="secondary">↻ 重试 <kbd>R</kbd></button></div>
+        <div class="rules"><h3>调度员手册</h3><ol><li>点巴士，沿车头箭头驶入上客区。路上有车就不能通行。</li><li>队首乘客只上同色车。座位坐满，巴士自动出站。</li><li>车位用完却接不到队首乘客，便会堵车。提前留好缓冲位。</li></ol><p>触屏点选 · Tab / Enter 操作 · 数字键选择前九辆车</p></div>
+        <div class="level-picker" id="level-picker" aria-label="选择路线"></div>
+      </aside>
+    </div>
+    <footer class="page-footer">五条手工路线 · 原创画面与关卡 · 进度自动保存在本机</footer>
+  </main>
+  <div class="modal-backdrop" id="overlay"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><div class="modal-art" aria-hidden="true"><i></i><span>↗</span><i></i></div><p class="eyebrow" id="modal-kicker">WELCOME TO YOUR NEXT SHIFT</p><h2 id="modal-title">下一班车，准备出发</h2><p id="modal-copy">观察巴士方向与候车颜色，把每一位乘客送上车。五条路线，越往后越需要提前规划。</p><div id="modal-stars" class="modal-stars"></div><button id="primary" class="primary">开始调度 →</button><button id="modal-secondary" class="text-button" hidden>重新挑战</button><small id="modal-footnote">没有倒计时，慢慢想好每一步。</small></section></div>
+  <script type="module" src="./game.js"></script>
+</body>
+</html>

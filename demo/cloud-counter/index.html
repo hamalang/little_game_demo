@@ -1,4 +1,36 @@
 <!doctype html>
 <html lang="zh-CN">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cloud Counter · 游研原型</title><link rel="stylesheet" href="../game.css"></head>
-<body><main class="game"><header class="top"><div><h1>Cloud Counter</h1><p>点击云朵收集水滴，购买自动收集器。</p></div><a class="back" href="../../index.html#prototypes">返回报告</a></header><section class="panel"><div class="stats"><div class="stat"><small>水滴</small><b id="drops">0</b></div><div class="stat"><small>每秒</small><b id="rate">0</b></div><button id="upgrade">购买收集器（10）</button></div><p id="notice" class="notice">点击云朵。自动收集器会在离开按钮后继续工作。</p><div class="board" style="display:grid;place-items:center"><button id="cloud" style="font-size:5rem;border-radius:50%;width:180px;height:180px">☁️</button></div></section></main><script type="module" src="./game.js"></script></body></html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#d9eeff">
+  <title>Cloud Counter · 云上气象站</title>
+  <link rel="stylesheet" href="../game.css">
+  <style>
+    body{background:radial-gradient(circle at 88% 0,#b9e3ff,transparent 36%),linear-gradient(#ecf7ff,#fff7e2);color:#244058}.game{width:min(100%,980px);padding:18px}.top h1{color:#234967}.panel{background:#fafdff;border-color:#244058;box-shadow:7px 7px 0 #244058}.stats{align-items:stretch}.stat{background:#e2f1fc}.stat b{font-size:1.18rem}.sky{position:relative;min-height:215px;display:grid;place-items:center;overflow:hidden;border:2px solid #436b83;border-radius:18px;background:linear-gradient(#83c7f4 0%,#d6f2ff 72%,#c9e9d3 72%);margin:12px 0}.sky:after{content:'☁';position:absolute;font-size:6rem;color:#fff;opacity:.55;right:8%;top:-28px}.cloud{position:relative;z-index:1;width:min(48vw,180px);height:min(48vw,180px);max-height:180px;max-width:180px;border-radius:50%;font-size:4rem;background:#fff;border-color:#356c91;box-shadow:0 9px 0 #8db9ce,5px 6px 0 #244058;touch-action:manipulation}.cloud:active{transform:translateY(5px);box-shadow:0 4px 0 #8db9ce,3px 3px 0 #244058}.weather{position:absolute;left:12px;top:12px;z-index:2;background:#fffde2;border:1px solid #45677b;border-radius:999px;padding:6px 10px;font-weight:800}.cloud-label{position:absolute;bottom:12px;left:0;right:0;text-align:center;font-weight:700;color:#30566a}.columns{display:grid;grid-template-columns:1.2fr .8fr;gap:14px}.card{border:2px solid #244058;border-radius:15px;background:#eef7fc;padding:14px}.card h2{font-size:1.1rem;margin:0 0 10px}.buildings{display:grid;gap:9px}.building{width:100%;display:grid;grid-template-columns:1fr auto;gap:4px 12px;text-align:left;background:#fff;padding:10px 12px}.building small{display:block;color:#587180}.building strong{font-size:.98rem}.building .owned{grid-column:1/-1;color:#376b63}.upgrades{display:grid;gap:9px}.upgrade{background:#fff0bd;text-align:left}.milestone{margin:9px 0}.milestone .track{height:14px}.event{min-height:30px;color:#547486}.muted{color:#617987;font-size:.9rem}.reset{background:#e8e4df}.spark{color:#a85a1a}.toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:4;background:#25455d;color:white;padding:11px 16px;border-radius:12px;box-shadow:0 4px 18px #152c3b55}.toast[hidden]{display:none}.button-row{display:flex;flex-wrap:wrap;gap:8px}.stat-wide{flex:1}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}button:focus-visible{outline:3px solid #17867b;outline-offset:2px}@media(max-width:700px){.columns{grid-template-columns:1fr}.game{padding:12px}.panel{padding:12px}.stat{min-width:74px;padding:8px}.cloud{font-size:3rem}.sky{min-height:185px}}
+  </style>
+</head>
+<body>
+  <main class="game">
+    <header class="top"><div><h1>Cloud Counter</h1><p>亲手点亮一片云，再挑选合适的气象设备，让小小的降雨汇成天气循环。</p></div><a class="back" href="../../index.html#prototypes">返回报告</a></header>
+    <section class="panel" aria-label="云上气象站">
+      <div class="stats">
+        <div class="stat"><small>本轮水滴</small><b id="drops">0</b></div>
+        <div class="stat"><small>每秒产量</small><b id="rate">0</b></div>
+        <div class="stat"><small>永久星尘</small><b class="spark" id="sparks">0</b></div>
+        <div class="stat stat-wide"><small>累计收集</small><b id="lifetime">0</b></div>
+        <button id="click-upgrade">升级云朵 · 30</button>
+        <button class="reset" id="reset">重新校准天气</button>
+      </div>
+      <div class="sky"><div class="weather" id="weather">☀️ 晴朗 · x1</div><button class="cloud" id="cloud" type="button" aria-label="点击云朵收集水滴">☁️</button><div class="cloud-label" id="cloud-label">点击收集水滴</div></div>
+      <p class="event" id="notice" role="status" aria-live="polite">购买设备会自动产水；天气每 30 秒变化一次。</p>
+      <div class="columns">
+        <section class="card"><h2>气象设备</h2><p class="muted">选择不同价格和产量的设备，收入会持续累积。</p><div class="buildings" id="buildings"></div></section>
+        <aside class="card"><h2>研究与天气记录</h2><div id="upgrades" class="upgrades"></div><div class="milestone"><strong>本轮目标 · 收集 250 滴</strong><div class="track"><i id="goal-bar"></i></div><small id="goal-text">0 / 250</small></div><p class="muted" id="offline">关闭页面时会保留设备产量（最多补算 8 小时）。</p><p class="muted">水滴会自动保存。达到 500 滴可重新校准，换取永久星尘倍率。</p></aside>
+      </div>
+    </section>
+  </main>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <script type="module" src="./game.js"></script>
+</body>
+</html>

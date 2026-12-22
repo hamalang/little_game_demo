@@ -1,4 +1,98 @@
 <!doctype html>
 <html lang="zh-CN">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pocket Orchard · 游研原型</title><link rel="stylesheet" href="../game.css"></head>
-<body><main class="game"><header class="top"><div><h1>Pocket Orchard</h1><p>收获种子，把同级果树合成更高一级。</p></div><a class="back" href="../../index.html#prototypes">返回报告</a></header><section class="panel"><div class="stats"><div class="stat"><small>种子</small><b id="seeds">3</b></div><div class="stat"><small>最高树级</small><b id="best">1</b></div><button id="harvest">收获种子</button></div><p id="notice" class="notice">先种下两棵树，再点击它们进行合成。</p><div class="board"><div id="orchard" class="items"></div></div></section></main><script type="module" src="./game.js"></script></body></html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#d9efd2">
+  <title>Pocket Orchard · 游研原型</title>
+  <link rel="stylesheet" href="../game.css">
+  <style>
+    body { background: radial-gradient(circle at 20% 0%, #d7efd5, transparent 36%), #edf3df; }
+    .game { width: min(100%, 1080px); }
+    .panel { background: #fffdf3; border-color: #31482c; box-shadow: 8px 8px 0 #31482c; }
+    .top h1 { color: #294f31; }
+    .top p { max-width: 55ch; }
+    .stats { align-items: stretch; }
+    .stat { min-width: 96px; background: #e7f0d9; border: 1px solid #c4d6b7; }
+    .stat b { color: #294f31; }
+    .season { display:flex; align-items:center; justify-content:space-between; gap:12px; margin:2px 0 16px; padding:12px 15px; border-radius:14px; background:#dff0d7; color:#294f31; }
+    .season strong { font-size:1.1rem; }
+    .season small { color:#526b4b; }
+    .progress { width:min(230px, 45vw); height:10px; overflow:hidden; border:1px solid #66825c; border-radius:99px; background:#f6faef; }
+    .progress i { display:block; height:100%; background:#73aa5e; transition:width .25s; }
+    .farm-layout { display:grid; grid-template-columns:minmax(0,1.25fr) minmax(270px,.75fr); gap:16px; align-items:start; }
+    .farm-board { min-height:0; padding:16px; border-radius:18px; background:linear-gradient(145deg,#d8eac9,#e9f0d6); border:1px solid #c2d5ae; }
+    .plot-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; }
+    .plot { position:relative; display:flex; min-width:0; min-height:102px; flex-direction:column; align-items:center; justify-content:center; gap:5px; padding:8px; border:2px solid #9a7148; border-radius:15px; background:#c99c64; color:#33291e; box-shadow:inset 0 -7px 0 #b5834f, 2px 3px 0 #725336; touch-action:manipulation; }
+    .plot:hover { background:#d5ad78; }
+    .plot[data-selected="true"] { outline:3px solid #4b9657; outline-offset:2px; }
+    .plot .crop-icon { font-size:2rem; line-height:1; }
+    .plot small { font-size:.72rem; font-weight:750; }
+    .plot .plot-id { position:absolute; top:5px; left:8px; font-size:.62rem; opacity:.7; }
+    .plot.locked { background:#b7b9a2; border-color:#838675; box-shadow:inset 0 -7px 0 #a4a791; color:#505447; }
+    .plot.ready { background:#e8c66c; border-color:#9d7432; animation:bob 1s ease-in-out infinite alternate; }
+    @keyframes bob { to { transform:translateY(-2px); } }
+    .field-hint { margin:12px 0 0; color:#526b4b; font-size:.88rem; }
+    .side-stack { display:grid; gap:12px; }
+    .mini-panel { padding:14px; border:1px solid #d4dfc4; border-radius:16px; background:#f4f7e9; }
+    .mini-panel h2 { margin:0 0 9px; font-size:1rem; color:#31583a; }
+    .mini-panel p { margin:7px 0; }
+    .crop-list { display:grid; gap:7px; }
+    .crop-choice { display:flex; justify-content:space-between; align-items:center; gap:8px; width:100%; min-height:48px; padding:8px 10px; text-align:left; background:#fffdf3; border-color:#9cac85; box-shadow:2px 2px 0 #889874; font-size:.88rem; }
+    .crop-choice[aria-pressed="true"] { background:#d6edce; outline:2px solid #4b9657; }
+    .crop-choice:disabled { opacity:.48; }
+    .crop-name { display:flex; align-items:center; gap:8px; }
+    .crop-name b { font-size:1.35rem; }
+    .crop-meta { color:#63705c; font-size:.74rem; text-align:right; }
+    .order-card { padding:12px; border-radius:12px; background:#fffdf3; border:1px solid #d3dfc2; }
+    .order-card strong { color:#3c683d; }
+    .order-rows { display:flex; flex-wrap:wrap; gap:6px; margin:8px 0; }
+    .order-rows span { padding:4px 8px; border-radius:99px; background:#e7f0d9; font-size:.8rem; }
+    .action-row { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+    .action-row button { flex:1; min-width:110px; background:#f4d878; }
+    .action-row .secondary { background:#d9ebd3; }
+    .inventory { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:5px 10px; font-size:.83rem; }
+    .inventory span { display:flex; justify-content:space-between; gap:6px; padding:4px 0; border-bottom:1px dotted #d3dfc2; }
+    .goal { color:#526b4b; font-size:.82rem; }
+    .notice { min-height:26px; color:#5b713e; }
+    .notice[data-kind="good"] { color:#2e7439; font-weight:700; }
+    .notice[data-kind="warn"] { color:#a54e30; font-weight:700; }
+    .win-banner { display:none; margin:10px 0; padding:12px; border:1px solid #76a561; border-radius:12px; background:#e5f5db; color:#2c6234; font-weight:700; }
+    .win-banner.show { display:block; }
+    .muted { color:#6e7864; font-size:.8rem; }
+    @media(max-width:760px) { .farm-layout { grid-template-columns:1fr; } .plot-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } .plot { min-height:88px; } }
+    @media(max-width:420px) { .plot-grid { gap:7px; } .plot { min-height:78px; padding:5px; } .plot .crop-icon { font-size:1.65rem; } .season { align-items:flex-start; flex-direction:column; } .progress { width:100%; } }
+    @media(prefers-reduced-motion:reduce) { *,*::before,*::after { animation-duration:.01ms !important; transition-duration:.01ms !important; } }
+  </style>
+</head>
+<body>
+  <main class="game">
+    <header class="top">
+      <div><h1>Pocket Orchard</h1><p>经营一小片农场：播种、安排每日精力、收获，再把作物装进城镇订单。</p></div>
+      <a class="back" href="../../index.html#prototypes">返回报告</a>
+    </header>
+    <section class="panel" aria-label="Pocket Orchard 农场">
+      <div class="stats" aria-label="农场资源">
+        <div class="stat"><small>金币</small><b id="coins">40</b></div>
+        <div class="stat"><small>今日精力</small><b id="energy">8 / 8</b></div>
+        <div class="stat"><small>声望</small><b id="level">1</b></div>
+        <div class="stat"><small>交付订单</small><b id="deliveries">0</b></div>
+      </div>
+      <div class="season"><div><strong id="season-name">春季 · 第 1 天</strong><br><small id="season-note">柔和的日光适合萝卜与麦苗生长。</small></div><div><small id="season-progress-label">本季 1 / 5 天</small><div class="progress"><i id="season-progress"></i></div></div></div>
+      <p id="notice" class="notice" role="status" aria-live="polite">选择作物，再点一块空地播种。今天结束时，田里的作物会生长一天。</p>
+      <div id="win-banner" class="win-banner" role="status"></div>
+      <div class="farm-layout">
+        <section class="farm-board" aria-label="农田"><div id="plot-grid" class="plot-grid"></div><p class="field-hint">点空地播种；点作物查看或收获。选中生长中的作物后可浇水加速。</p></section>
+        <aside class="side-stack">
+          <section class="mini-panel"><h2>种子与田地</h2><div id="crop-list" class="crop-list"></div><div class="action-row"><button id="expand-field" class="secondary">扩建田地 · 75 金币</button></div><p id="field-note" class="muted"></p></section>
+          <section class="mini-panel"><h2>镇上订单</h2><div class="order-card"><div id="order-title"></div><div id="order-rows" class="order-rows"></div><div id="order-reward" class="muted"></div><div class="action-row"><button id="deliver">打包交付</button><button id="mill" class="secondary">磨坊加工</button></div></div><p id="mill-note" class="muted"></p></section>
+          <section class="mini-panel"><h2>仓库</h2><div id="inventory" class="inventory"></div><p id="goal" class="goal"></p></section>
+          <div class="action-row"><button id="water" class="secondary">浇灌选中田块 · 2 精力</button><button id="sleep">结束今天 ↵</button></div>
+          <div class="action-row"><button id="reset" class="secondary">重新开始</button></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="./game.js"></script>
+</body>
+</html>

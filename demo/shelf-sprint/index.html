@@ -1,4 +1,84 @@
 <!doctype html>
 <html lang="zh-CN">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shelf Sprint · 游研原型</title><link rel="stylesheet" href="../game.css"></head>
-<body><main class="game"><header class="top"><div><h1>Shelf Sprint</h1><p>点击物件，再点对应货架。</p></div><a class="back" href="../../index.html#prototypes">返回报告</a></header><section class="panel"><div class="stats"><div class="stat"><small>得分</small><b id="score">0</b></div><div class="stat"><small>剩余</small><b id="left">9</b></div><button id="restart">重新开始</button></div><p id="notice" class="notice">先观察颜色和图标，再安排点击顺序。</p><div class="board"><div id="items" class="items"></div><div id="bins" class="bins"></div></div></section></main><script type="module" src="./game.js"></script></body></html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5efe3">
+  <title>Shelf Sprint · 整理时光</title>
+  <link rel="stylesheet" href="../game.css">
+  <link rel="stylesheet" href="./shelf.css">
+</head>
+<body>
+  <main class="game shelf-game" id="shelf-game">
+    <header class="top shelf-header">
+      <div>
+        <a class="back" href="../../index.html#prototypes">← 返回游研报告</a>
+        <h1>Shelf Sprint <span>整理时光</span></h1>
+        <p>慢慢找出被遮住的杂物，凑齐同类，再让房间恢复清爽。</p>
+      </div>
+      <div class="quiet-badge" aria-label="无计时压力">无计时 · 轻松整理</div>
+    </header>
+
+    <nav class="room-map" id="room-map" aria-label="房间关卡"></nav>
+
+    <section class="shelf-layout" aria-label="整理关卡">
+      <div class="play-column">
+        <div class="room-heading">
+          <div><span class="eyebrow">正在整理</span><h2 id="room-name">玄关</h2></div>
+          <div class="room-stat"><span>整理进度</span><strong id="room-progress">0%</strong></div>
+        </div>
+        <div class="progress-track" aria-hidden="true"><span id="progress-bar"></span></div>
+
+        <div class="room-scene" id="room-scene">
+          <div class="scene-label" id="scene-label">玄关 · 晨光</div>
+          <div class="clutter-grid" id="items" role="group" aria-label="房间里可以整理的物品"></div>
+          <div class="scene-tip">提示：灰色物品被挡住，先移开前面的物品</div>
+        </div>
+
+        <div class="play-controls">
+          <div class="score-readout"><span>本局步数</span><strong id="moves">0</strong><small>最佳 <b id="best">—</b></small></div>
+          <div class="control-buttons">
+            <button class="soft-button" id="undo" type="button">↶ 撤销一步</button>
+            <button class="soft-button" id="restart" type="button">↻ 重来</button>
+          </div>
+        </div>
+      </div>
+
+      <aside class="sort-column">
+        <section class="basket-card" aria-labelledby="basket-heading">
+          <div class="section-heading"><div><span class="eyebrow">分类收纳</span><h2 id="basket-heading">整理篮</h2></div><span class="basket-count" id="basket-count">0 / 4</span></div>
+          <p class="basket-help">每种物品收齐三件，就会自动放上对应货架。</p>
+          <div class="target-list" id="targets"></div>
+        </section>
+
+        <section class="tray-card" aria-labelledby="tray-heading">
+          <div class="section-heading"><div><span class="eyebrow">顺序很重要</span><h2 id="tray-heading">暂存托盘</h2></div><span class="tray-count" id="tray-count">0 / 5</span></div>
+          <p class="tray-help">同类三件会离开托盘。空间满时，可以撤销上一步重新规划。</p>
+          <div class="tray-slots" id="tray" role="list" aria-label="暂存托盘内容"></div>
+          <p class="notice shelf-notice" id="notice" role="status" aria-live="polite">先从未被遮挡的物品开始整理。</p>
+        </section>
+      </aside>
+    </section>
+
+    <footer class="shelf-footer">
+      <span>提示：被挡住的物品不能移动。观察类别与遮挡关系，给托盘留出空间。</span>
+      <span>进度保存在此设备</span>
+    </footer>
+  </main>
+
+  <div class="modal-scrim" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-card">
+      <div class="modal-art" id="modal-art">整</div>
+      <p class="eyebrow" id="modal-kicker">整理时光</p>
+      <h2 id="modal-title">准备好开始了吗？</h2>
+      <p id="modal-copy">把三件同类物品收进货架，留意遮挡和暂存空间。</p>
+      <div class="modal-actions">
+        <button id="modal-primary" type="button">开始整理</button>
+        <button id="modal-secondary" class="soft-button" type="button">返回房间</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./game.js"></script>
+</body>
+</html>
