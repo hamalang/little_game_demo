@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generatedAt": "2026-12-22T02:02:34Z",
+  "generatedAt": "2026-12-22T03:37:38Z",
   "title": "休闲游戏每日榜单观察",
   "summary": "本期跟踪固定研究队列中的 60 款游戏：App Store 与 Google Play 按各自公开榜单顺序回查样本，Steam 按该固定样本的实时在线人数排序。 Apple 当前榜单返回 99 条记录，Google Play 返回 100 条记录；Steam 当前在线人数成功读取 20 / 20 款。 当前深度分析覆盖 ios 20/20、google 20/20、steam 20/20 款；每日排名监控独立使用完整 60 款固定队列。 自上一份存档以来，榜单内最大上升来自 Vita Mahjong，提升 2 位。",
   "signals": [
@@ -14,7 +14,7 @@
     },
     {
       "label": "STEAM",
-      "text": "跟踪的 Steam 休闲样本共有 20 款返回在线人数；当前领先为 Bongo Cat（178,181 人）。"
+      "text": "跟踪的 Steam 休闲样本共有 20 款返回在线人数；当前领先为 Bongo Cat（183,154 人）。"
     },
     {
       "label": "CROSS MARKET",
@@ -96,13 +96,19 @@
       "id": "steam-banana",
       "title": "Banana",
       "market": "steam",
-      "text": "Banana 在本市场榜单上升 2 位（#19 → #17）。"
+      "text": "Banana 在本市场榜单上升 1 位（#19 → #18）。"
+    },
+    {
+      "id": "steam-bloons-td-6",
+      "title": "Bloons TD 6",
+      "market": "steam",
+      "text": "Bloons TD 6 在本市场榜单下降 1 位（#8 → #9）。"
     },
     {
       "id": "steam-cell-to-singularity",
       "title": "Cell to Singularity: Evolution Never Ends",
       "market": "steam",
-      "text": "Cell to Singularity: Evolution Never Ends 在本市场榜单下降 2 位（#16 → #18）。"
+      "text": "Cell to Singularity: Evolution Never Ends 在本市场榜单下降 1 位（#16 → #17）。"
     },
     {
       "id": "steam-cookie-clicker",
@@ -120,7 +126,7 @@
       "id": "steam-deskrawl",
       "title": "Deskrawl: Idle ARPG",
       "market": "steam",
-      "text": "Deskrawl: Idle ARPG 在本市场榜单上升 1 位（#10 → #9）。"
+      "text": "Deskrawl: Idle ARPG 在本市场榜单上升 2 位（#10 → #8）。"
     },
     {
       "id": "steam-dub-night-live",
@@ -606,7 +612,7 @@
       "sourceRank": 1,
       "currentRank": 1,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 178181,
+      "currentPlayers": 183154,
       "previousRank": 1,
       "movement": 0
     },
@@ -617,7 +623,7 @@
       "sourceRank": 3,
       "currentRank": 2,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 56147,
+      "currentPlayers": 57819,
       "previousRank": 2,
       "movement": 0
     },
@@ -628,7 +634,7 @@
       "sourceRank": 6,
       "currentRank": 3,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 39994,
+      "currentPlayers": 46706,
       "previousRank": 4,
       "movement": 1
     },
@@ -639,7 +645,7 @@
       "sourceRank": 7,
       "currentRank": 4,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 39986,
+      "currentPlayers": 40000,
       "previousRank": 5,
       "movement": 1
     },
@@ -650,7 +656,7 @@
       "sourceRank": 8,
       "currentRank": 5,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 38519,
+      "currentPlayers": 34340,
       "previousRank": 3,
       "movement": -2
     },
@@ -661,7 +667,7 @@
       "sourceRank": 10,
       "currentRank": 6,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 21774,
+      "currentPlayers": 21247,
       "previousRank": 6,
       "movement": 0
     },
@@ -672,7 +678,7 @@
       "sourceRank": 15,
       "currentRank": 7,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 15292,
+      "currentPlayers": 14591,
       "previousRank": 7,
       "movement": 0
     },
@@ -681,22 +687,22 @@
       "title": "Deskrawl: Idle ARPG",
       "market": "steam",
       "sourceRank": 20,
-      "currentRank": 9,
+      "currentRank": 8,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 9626,
+      "currentPlayers": 9918,
       "previousRank": 10,
-      "movement": 1
+      "movement": 2
     },
     {
       "id": "steam-bloons-td-6",
       "title": "Bloons TD 6",
       "market": "steam",
       "sourceRank": 23,
-      "currentRank": 8,
+      "currentRank": 9,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 9855,
+      "currentPlayers": 9216,
       "previousRank": 8,
-      "movement": 0
+      "movement": -1
     },
     {
       "id": "steam-dub-night-live",
@@ -705,7 +711,7 @@
       "sourceRank": 25,
       "currentRank": 10,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 8122,
+      "currentPlayers": 9048,
       "previousRank": 12,
       "movement": 2
     },
@@ -716,7 +722,7 @@
       "sourceRank": 26,
       "currentRank": 11,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 8075,
+      "currentPlayers": 7896,
       "previousRank": 9,
       "movement": -2
     },
@@ -727,7 +733,7 @@
       "sourceRank": 29,
       "currentRank": 12,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 7701,
+      "currentPlayers": 7497,
       "previousRank": 11,
       "movement": -1
     },
@@ -738,7 +744,7 @@
       "sourceRank": 30,
       "currentRank": 14,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 6676,
+      "currentPlayers": 6721,
       "previousRank": 14,
       "movement": 0
     },
@@ -749,7 +755,7 @@
       "sourceRank": 31,
       "currentRank": 13,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 7340,
+      "currentPlayers": 7468,
       "previousRank": 13,
       "movement": 0
     },
@@ -760,7 +766,7 @@
       "sourceRank": 33,
       "currentRank": 15,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 6308,
+      "currentPlayers": 6547,
       "previousRank": 17,
       "movement": 2
     },
@@ -771,7 +777,7 @@
       "sourceRank": 41,
       "currentRank": 16,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 5654,
+      "currentPlayers": 5653,
       "previousRank": 18,
       "movement": 2
     },
@@ -780,11 +786,11 @@
       "title": "Banana",
       "market": "steam",
       "sourceRank": 46,
-      "currentRank": 17,
+      "currentRank": 18,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 5544,
+      "currentPlayers": 5018,
       "previousRank": 19,
-      "movement": 2
+      "movement": 1
     },
     {
       "id": "steam-slime-rancher",
@@ -793,7 +799,7 @@
       "sourceRank": 49,
       "currentRank": 19,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 4337,
+      "currentPlayers": 4770,
       "previousRank": 15,
       "movement": -4
     },
@@ -802,11 +808,11 @@
       "title": "Cell to Singularity: Evolution Never Ends",
       "market": "steam",
       "sourceRank": 51,
-      "currentRank": 18,
+      "currentRank": 17,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 5113,
+      "currentPlayers": 5132,
       "previousRank": 16,
-      "movement": -2
+      "movement": -1
     },
     {
       "id": "steam-mahjong-soul",
@@ -815,7 +821,7 @@
       "sourceRank": 53,
       "currentRank": 20,
       "rankMeasure": "cohortRank",
-      "currentPlayers": 3276,
+      "currentPlayers": 4253,
       "previousRank": 20,
       "movement": 0
     }
