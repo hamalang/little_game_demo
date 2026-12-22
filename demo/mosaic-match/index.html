@@ -1,4 +1,27 @@
 <!doctype html>
 <html lang="zh-CN">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mosaic Match · 游研原型</title><link rel="stylesheet" href="../game.css"></head>
-<body><main class="game"><header class="top"><div><h1>Mosaic Match</h1><p>翻开方块找相同图案，完成一面小马赛克。</p></div><a class="back" href="../../index.html#prototypes">返回报告</a></header><section class="panel"><div class="stats"><div class="stat"><small>步数</small><b id="moves">0</b></div><div class="stat"><small>配对</small><b id="pairs">0 / 8</b></div><button id="restart">重新洗牌</button></div><p id="notice" class="notice">一次翻两张，记住位置会更快。</p><div class="board"><div id="cards" class="cards"></div></div></section></main><script type="module" src="./game.js"></script></body></html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#efece4">
+  <title>Mosaic Match · 猫咪逻辑与文字拼图</title>
+  <link rel="stylesheet" href="./mosaic.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="top"><a href="../../index.html#prototypes">← 返回游研报告</a><span>游研 / PLAY LAB</span></header>
+    <section class="hero"><div><p class="eyebrow">观察 · 排除 · 拼出答案</p><h1>Mosaic <em>Match</em></h1><p>五道逻辑题：在彩色区域中安排猫咪，再沿相邻字母拼出目标单词。每题都有三次失误机会、提示和清楚的重试入口。</p></div><div class="mosaic-art" aria-hidden="true"><i>🐈</i><i>A</i><i>✦</i><i>R</i><i>🐈</i><i>O</i><i>2</i><i>T</i><i>✦</i></div></section>
+    <section class="game-card">
+      <div class="game-head"><div><span class="eyebrow">当前谜题</span><h2 id="puzzle-title">数字花园 01</h2></div><div class="stats"><span>步数 <b id="moves">0</b></span><span>失误 <b id="mistakes">0 / 3</b></span><span>提示 <b id="hints">0</b></span></div></div>
+      <p id="rules" class="rules"></p>
+      <nav id="levels" class="levels" aria-label="谜题进度"></nav>
+      <div class="puzzle-layout">
+        <section id="board-wrap" class="board-wrap" aria-label="谜题棋盘"><div id="board" class="board"></div></section>
+        <aside class="side"><div class="target-card"><span class="eyebrow">目标</span><div id="targets" class="targets"></div></div><p id="notice" class="notice" role="status" aria-live="polite"></p><div id="keypad" class="keypad"><button id="place-cat" type="button" disabled>放置小猫</button></div><div class="actions"><button id="hint" class="quiet">✧ 给我一点提示</button><button id="submit-word" class="primary compact" hidden>提交单词 ↵</button><button id="clear-path" class="quiet" hidden>清除当前单词</button><button id="restart" class="quiet">↻ 重试本题</button></div></aside></div>
+      <footer>猫咪题：双击空格或选中后放置 · 字母题：连接相邻字母并按 Enter 提交 · Backspace 撤回当前路径</footer>
+    </section>
+  </main>
+  <div id="result" class="overlay" hidden><section class="result-card" role="dialog" aria-modal="true" aria-labelledby="result-title"><div id="result-mark" class="result-mark">✦</div><p class="eyebrow" id="result-kicker">谜题完成</p><h2 id="result-title">拼图完成</h2><p id="result-copy"></p><button id="result-primary" class="primary">下一题 →</button><button id="result-secondary" class="quiet">重玩本题</button></section></div>
+  <script type="module" src="./game.js"></script>
+</body>
+</html>

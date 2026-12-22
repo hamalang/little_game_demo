@@ -64,56 +64,61 @@
       "title": "Tiny Foundry",
       "genre": "放置与增量成长",
       "status": "PLAYABLE",
-      "description": "生产金属、解锁工位，再把工厂调成一个会自己运转的小循环。",
+      "description": "从采矿、熔炼到组装与发货完成五项目标，招募工人自动化生产并领取离线产出。",
       "path": "demo/tiny-foundry/index.html",
       "references": [
         "Revolution Idle",
         "Melvor Idle 2: A RuneScape Adventure"
-      ]
+      ],
+      "controls": "点击或按空格采矿，按配方熔炼、组装、招募工人并配送；重置会清空本机班次。"
     },
     {
       "title": "Orbit Pop",
       "genre": "短局街机与反应",
       "status": "PLAYABLE",
-      "description": "点击绕轨道飞行的光点，在它们缩小前累积分数和连击。",
+      "description": "操控星体穿越环场，收集小于自己的碎星并逐级成长；用护盾避开彗星，完成 45 秒挑战并刷新纪录。",
       "path": "demo/orbit-pop/index.html",
       "references": [
         "Sled Surfers",
         "Hole.io - Original Hole Game"
-      ]
+      ],
+      "controls": "方向键/WASD 或拖动操控；空格或触屏翻滚按钮加速，触屏方向键移动；每局 45 秒。"
     },
     {
       "title": "Skyline Swipe",
       "genre": "短局街机与反应",
       "status": "PLAYABLE",
-      "description": "左右移动小车穿过城市缺口，越过的楼层越多，速度越快。",
+      "description": "在 12×12 城市地图上离开安全区画出暴露尾迹，躲避巡逻信号后接回领地圈住街区。",
       "path": "demo/skyline-swipe/index.html",
       "references": [
         "Paper.io 2",
         "Geometry Dash"
-      ]
+      ],
+      "controls": "方向键/WASD 或点击相邻格移动；方向按钮支持触屏，空格等待一拍，R 重新开始。"
     },
     {
       "title": "Beat Bloom",
       "genre": "节奏与模式记忆",
       "status": "PLAYABLE",
-      "description": "记住花瓣亮起的顺序，按键跟上节拍，把一段旋律种进花园。",
+      "description": "在三首原创短曲中跟踪四条音轨，踩准判定线建立连击并获得曲目等级。",
       "path": "demo/beat-bloom/index.html",
       "references": [
         "Rhythm Tiles: Pop Songs",
         "Magic Tiles 3: Piano Game"
-      ]
+      ],
+      "controls": "D/F/J/K 或点按对应音轨；选曲后开始，漏拍与空拍会影响准确率，成绩按曲目保存在本机。"
     },
     {
       "title": "Mosaic Match",
-      "genre": "节奏与模式记忆",
+      "genre": "逻辑与文字拼图",
       "status": "PLAYABLE",
-      "description": "翻开颜色方块寻找成对图案，在有限步数里完成一面马赛克。",
+      "description": "根据每行、每列、彩色区域与相邻规则安排猫咪，再连接相邻字母拼词；五道原创谜题逐关解锁。",
       "path": "demo/mosaic-match/index.html",
       "references": [
         "Meowdoku!",
         "Word Tiles - Relaxing Puzzle"
-      ]
+      ],
+      "controls": "猫咪题：双击空格或选中后点“放置小猫”，Enter 放置；字母题：点相邻字母后 Enter 提交，Backspace 撤回。"
     }
   ]
 }

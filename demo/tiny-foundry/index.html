@@ -1,4 +1,54 @@
 <!doctype html>
-<html lang="zh-CN">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tiny Foundry · 游研原型</title><link rel="stylesheet" href="../game.css"></head>
-<body><main class="game"><header class="top"><div><h1>Tiny Foundry</h1><p>点火生产金属，用工位把操作变成自动循环。</p></div><a class="back" href="../../index.html#prototypes">返回报告</a></header><section class="panel"><div class="stats"><div class="stat"><small>金属</small><b id="metal">0</b></div><div class="stat"><small>工位</small><b id="workers">0</b></div><button id="hire">购买工位（12）</button></div><p id="notice" class="notice">点击熔炉生产金属，自动工位会持续工作。</p><div class="board" style="display:grid;place-items:center"><button id="forge" style="font-size:4rem;width:210px;height:150px">🔥</button></div></section></main><script type="module" src="./game.js"></script></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#132521">
+  <title>Tiny Foundry · The Little Works</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="workshop">
+    <header class="topbar">
+      <a class="brand" href="../../index.html#prototypes"><span class="brand-mark">TF</span><span><b>TINY FOUNDRY</b><small>THE LITTLE WORKS · SHIFT 01</small></span></a>
+      <a class="back" href="../../index.html#prototypes">Back to the report <span>↗</span></a>
+    </header>
+    <section class="intro">
+      <div><p class="eyebrow">A QUIET FACTORY, BUILT ONE LINK AT A TIME</p><h1>Make a little.<br><em>Make it flow.</em></h1><p class="lede">Mine raw ore, turn it into ingots, and assemble a proper shipment. Hire a small crew when the workbench is ready.</p></div>
+      <div class="shift-stamp"><span>FOUNDRY LOG</span><b id="shift-number">01</b><small>Local progress</small></div>
+    </section>
+    <section class="resource-strip" aria-label="Factory inventory">
+      <article class="resource ore"><span class="resource-icon">◈</span><div><small>Raw ore</small><strong id="ore">0</strong></div><span class="resource-unit">ORE</span></article>
+      <article class="resource ingot"><span class="resource-icon">▰</span><div><small>Smelted ingots</small><strong id="ingots">0</strong></div><span class="resource-unit">BAR</span></article>
+      <article class="resource gear"><span class="resource-icon">⚙</span><div><small>Machine parts</small><strong id="gears">0</strong></div><span class="resource-unit">PART</span></article>
+      <article class="resource credits"><span class="resource-icon">¢</span><div><small>Workshop credits</small><strong id="credits">0</strong></div><span class="resource-unit">CRED</span></article>
+    </section>
+    <div class="factory-grid">
+      <section class="floor panel" aria-labelledby="floor-heading">
+        <div class="panel-heading"><div><p class="eyebrow">THE PRODUCTION LINE</p><h2 id="floor-heading">Today on the floor</h2></div><span class="live-indicator"><i></i> LINE STATUS <b id="line-status">READY</b></span></div>
+        <p class="notice" id="notice" role="status" aria-live="polite">Start with the ore pile. Your first order is to get 8 pieces to the sorting table.</p>
+        <div class="stations">
+          <article class="station mine" id="mine-station"><div class="station-top"><span class="station-no">01 / EXTRACTION</span><span class="station-icon">⛏</span></div><h3>Ore yard</h3><p>Break down the hillside and sort clean chunks for the furnace.</p><div class="station-output"><span>Output</span><b>+1 raw ore</b></div><button class="primary-action" id="mine" type="button">Mine a batch <kbd>SPACE</kbd></button><div class="worker-line"><span><b id="mine-workers">0</b> pick crew</span><button type="button" data-hire="mine" disabled>Hire · 10 cr</button></div></article>
+          <div class="flow-arrow" aria-hidden="true">→</div>
+          <article class="station furnace locked" id="furnace-station"><div class="station-top"><span class="station-no">02 / SMELTING</span><span class="station-icon">♨</span></div><h3>Brick furnace</h3><p>Fuse three ore into two clean ingots for the assembly bench.</p><div class="station-output"><span>Recipe</span><b>3 ore → 2 ingots</b></div><button class="primary-action" id="smelt" type="button" disabled>Smelt a batch</button><div class="worker-line"><span><b id="smelt-workers">0</b> furnace hands</span><button type="button" data-hire="smelt" disabled>Hire · 10 cr</button></div><span class="lock-label" id="furnace-lock">LOCKED · COMPLETE ORE YARD GOAL</span></article>
+          <div class="flow-arrow" aria-hidden="true">→</div>
+          <article class="station assembly locked" id="assembly-station"><div class="station-top"><span class="station-no">03 / ASSEMBLY</span><span class="station-icon">⚙</span></div><h3>Bench 3</h3><p>Shape four ingots into two sturdy machine parts.</p><div class="station-output"><span>Recipe</span><b>4 ingots → 2 parts</b></div><button class="primary-action" id="assemble" type="button" disabled>Assemble a pair</button><div class="worker-line"><span><b id="assemble-workers">0</b> bench hands</span><button type="button" data-hire="assemble" disabled>Hire · 10 cr</button></div><span class="lock-label" id="assembly-lock">LOCKED · COMPLETE THE FURNACE GOAL</span></article>
+        </div>
+        <div class="shift-footer"><span>Production carries on while this page is open. Crew output is also saved when you leave.</span><button id="reset" type="button">Reset this shift</button></div>
+      </section>
+      <aside class="briefing panel">
+        <div class="panel-heading"><div><p class="eyebrow">THE WORK ORDER</p><h2>One thing at a time</h2></div><span class="order-seal">✳</span></div>
+        <div class="objective-count"><span>OBJECTIVE</span><strong id="objective-number">01 <i>/ 05</i></strong></div>
+        <h3 id="objective-title">Stock the ore table</h3><p class="objective-copy" id="objective-copy">Mine 8 raw ore. Click the mine button or press Space.</p>
+        <div class="goal-track"><div><span id="objective-progress">0 / 8 ore</span><b id="objective-percent">0%</b></div><span class="track"><i id="objective-bar"></i></span></div>
+        <div class="reward"><span>SHIFT REWARD</span><b id="objective-reward">+6 credits</b></div>
+        <div class="ladder-label">THE BUILD PLAN <span>01—05</span></div><ol class="ladder" id="ladder"></ol>
+        <div class="order-card"><span class="order-icon">↗</span><div><b>Harbor machine order</b><small id="delivery-status">Shipping opens after the first crew is hired.</small></div><button id="deliver" type="button" disabled>Pack 5 parts</button></div>
+      </aside>
+    </div>
+    <footer class="footer"><span>Designed for a calm pace. No countdown, no lost materials on a failed recipe.</span><span>Save stored in this browser</span></footer>
+  </main>
+  <div class="result-backdrop" id="result" hidden><section class="result-card" role="dialog" aria-modal="true" aria-labelledby="result-title"><span class="result-emblem">⚙</span><p class="eyebrow">END OF THE FIRST SHIFT</p><h2 id="result-title">A working little factory</h2><p id="result-copy">The harbor order is complete. Keep the line running, or reset for a fresh shift.</p><button id="result-close" type="button">Keep the line running</button></section></div>
+  <script type="module" src="./game.js"></script>
+</body>
+</html>

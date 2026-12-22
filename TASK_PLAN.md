@@ -38,11 +38,13 @@ Batch 1 acceptance passed on 2026-12-22: JavaScript syntax, catalog build, asset
 
 ### Batch 2 — remaining five prototypes
 
-6. **Tiny Foundry** — build an idle production/progression game informed by Revolution Idle / Melvor Idle 2, with material chains, unlocks, automated workers, and an objective ladder.
-7. **Orbit Pop** — build a short arcade survival/collection game informed by Sled Surfers / Hole.io. Use player-controlled movement, hazards and collectible growth, escalating pressure, round scoring, and a results/retry flow.
-8. **Skyline Swipe** — build a territory-drawing and timing game informed by Paper.io 2 / Geometry Dash. Add a claimable grid, exposed trails, moving hazards, safe returns, and readable round goals.
-9. **Beat Bloom** — build a lane-based rhythm game informed by Rhythm Tiles / Magic Tiles 3, with notes approaching a hit line, timing judgments, streaks, multiple chart patterns, and a graded song result.
-10. **Mosaic Match** — replace basic memory pairs with a number-and-word logic puzzle informed by Meowdoku! / Word Tiles. Provide a small playable puzzle campaign, rule explanation, mistake/move feedback, hints, and progression.
+6. [x] **Tiny Foundry** — build an idle production/progression game informed by Revolution Idle / Melvor Idle 2, with material chains, unlocks, automated workers, and an objective ladder.
+7. [x] **Orbit Pop** — build a short arcade survival/collection game informed by Sled Surfers / Hole.io. Use player-controlled movement, hazards and collectible growth, escalating pressure, round scoring, and a results/retry flow.
+8. [x] **Skyline Swipe** — build a territory-drawing and timing game informed by Paper.io 2 / Geometry Dash. Add a claimable grid, exposed trails, moving hazards, safe returns, and readable round goals.
+9. [x] **Beat Bloom** — build a lane-based rhythm game informed by Rhythm Tiles / Magic Tiles 3, with notes approaching a hit line, timing judgments, streaks, multiple chart patterns, and a graded song result.
+10. [x] **Mosaic Match** — replace basic memory pairs with a Meowdoku-inspired region, row, column, and adjacency puzzle followed by Word Tiles-inspired adjacent-letter paths. Provide hints, limited mistakes, retry, and saved level unlocks.
+
+Batch 2 acceptance passed on 2026-12-22. JavaScript syntax, catalog build, local asset/route checks, and whitespace validation passed. Browser QA verified Tiny Foundry's full shipment loop, crew/offline production and reset; Orbit Pop's movement, collection, score, shield-failure result and retry; Skyline Swipe's territory capture, hazard failure, keyboard/directional/touch movement and retry; Beat Bloom's 100% timing run and missed-note result; and all five Mosaic Match levels, three-error retry, hints, unlock persistence and mobile layout. No page exceptions were observed in the new Mosaic Match and Beat Bloom runs; tested mobile layouts had no horizontal overflow. The prototype catalog now lists each game's actual controls.
 
 ### Batch acceptance gates
 

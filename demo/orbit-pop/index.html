@@ -1,4 +1,54 @@
 <!doctype html>
 <html lang="zh-CN">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Orbit Pop · 游研原型</title><link rel="stylesheet" href="../game.css"></head>
-<body><main class="game"><header class="top"><div><h1>Orbit Pop</h1><p>点击缩小前的光点，保持连击。</p></div><a class="back" href="../../index.html#prototypes">返回报告</a></header><section class="panel"><div class="stats"><div class="stat"><small>得分</small><b id="score">0</b></div><div class="stat"><small>连击</small><b id="combo">0</b></div><button id="restart">重新开始</button></div><p id="notice" class="notice">光点会移动并缩小，错过后连击归零。</p><div id="board" class="board" style="position:relative;height:360px;overflow:hidden"><button id="target" style="position:absolute;border-radius:50%;width:70px;height:70px;font-size:1.8rem">✦</button></div></section></main><script type="module" src="./game.js"></script></body></html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#121d36">
+  <title>Orbit Pop · 星环漂流</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="game">
+    <header class="top">
+      <div class="brand"><span class="brand-icon">✦</span><div><h1>Orbit Pop</h1><p>星环漂流 · 45 秒收集挑战</p></div></div>
+      <a class="back" href="../../index.html#prototypes">返回游研报告 ↗</a>
+    </header>
+    <section class="panel" aria-label="星环漂流游戏">
+      <div class="hud" aria-live="polite">
+        <div class="stat score-stat"><small>本轮得分</small><b id="score">0</b></div>
+        <div class="stat"><small>星体级别</small><b id="tier">新月</b></div>
+        <div class="stat"><small>剩余时间</small><b id="time">45</b></div>
+        <div class="stat"><small>护盾</small><b id="shield">◆ ◆</b></div>
+        <div class="stat best-stat"><small>个人最佳</small><b id="best">0</b></div>
+      </div>
+      <div class="arena-wrap">
+        <canvas id="arena" aria-label="移动方向键或拖动指针控制星体，收集比自己小的光点，避开彗星。"></canvas>
+        <div class="arena-hint" id="arena-hint">← → ↑ ↓ / WASD 移动　·　空格翻滚加速</div>
+        <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="overlay-title">
+          <div class="overlay-card">
+            <div class="overlay-mark" id="overlay-mark">✧</div>
+            <p class="eyebrow" id="overlay-kicker">星环入口 · 01</p>
+            <h2 id="overlay-title">长大一点，再吞掉更大的星体</h2>
+            <p id="overlay-copy">收集碎星让自己变大。体积够大后才能吞下岩块与卫星；红色彗星会击碎护盾。坚持 45 秒，看看能把星环扩张到多远。</p>
+            <button id="primary" type="button">进入星环 →</button>
+            <small id="overlay-foot">方向键 / WASD 移动 · 空格翻滚 · 触屏拖动也可控制</small>
+          </div>
+        </div>
+      </div>
+      <div class="bottom-bar">
+        <p class="notice" id="notice" role="status">先收集靠近的小碎星，成长后解锁更大的目标。</p>
+        <button id="restart" class="quiet-button" type="button">↻ 重新挑战</button>
+      </div>
+      <div class="touch-pad" aria-label="触屏方向控制">
+        <button type="button" data-dir="up" aria-label="向上移动">↑</button>
+        <button type="button" data-dir="left" aria-label="向左移动">←</button>
+        <button type="button" data-dir="down" aria-label="向下移动">↓</button>
+        <button type="button" data-dir="right" aria-label="向右移动">→</button>
+        <button type="button" class="flip-button" id="flip" aria-label="翻滚加速">✧ 翻滚</button>
+      </div>
+      <footer class="footer"><span>星环会逐渐变得危险 · 每局地图都会重新排列</span><span>进度保存在此设备</span></footer>
+    </section>
+  </main>
+  <script type="module" src="./game.js"></script>
+</body>
+</html>

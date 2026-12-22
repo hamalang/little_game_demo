@@ -1,4 +1,38 @@
 <!doctype html>
 <html lang="zh-CN">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Beat Bloom · 游研原型</title><link rel="stylesheet" href="../game.css"></head>
-<body><main class="game"><header class="top"><div><h1>Beat Bloom</h1><p>记住亮起顺序，再按相同节奏复现。</p></div><a class="back" href="../../index.html#prototypes">返回报告</a></header><section class="panel"><div class="stats"><div class="stat"><small>回合</small><b id="round">0</b></div><div class="stat"><small>最高</small><b id="best">0</b></div><button id="start">开始节奏</button></div><p id="notice" class="notice">点击开始，观察花瓣亮起的顺序。</p><div class="board"><div id="pad" class="pad"></div></div></section></main><script type="module" src="./game.js"></script></body></html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111a28">
+  <title>Beat Bloom · 节拍花园</title>
+  <link rel="stylesheet" href="./beat.css">
+</head>
+<body>
+  <main class="game">
+    <header><a href="../../index.html#prototypes">← 返回游研报告</a><span>PLAY LAB · RHYTHM STUDY</span></header>
+    <section class="intro"><div><p class="eyebrow">看准落点，跟上节拍</p><h1>Beat Bloom</h1><p class="lead">四条花径，一段旋律。音符抵达判定线时敲击对应花瓣，积累连击，完成一首短曲。</p></div><div class="bloom-mark" aria-hidden="true">✿</div></section>
+    <section class="scoreboard" aria-label="乐曲成绩">
+      <div><small>得分</small><strong id="score">0</strong></div><div><small>连击</small><strong id="combo">0</strong></div><div><small>最佳连击</small><strong id="best-combo">0</strong></div><div><small>准确率</small><strong id="accuracy">—</strong></div>
+      <label>选择曲目<select id="chart"><option value="garden">晨光花园 · 慢拍</option><option value="city">雨夜车站 · 中速</option><option value="neon">星火舞会 · 快拍</option></select></label>
+      <button id="start" class="start">开始演奏</button>
+    </section>
+    <p id="notice" class="notice" role="status" aria-live="polite">选一首曲目，按 D F J K 或点按花瓣接拍。</p>
+    <section class="stage" aria-label="节奏轨道">
+      <div class="track-top"><span id="song-title">晨光花园</span><span id="judgement" aria-live="polite">READY</span></div>
+      <div class="playfield" id="playfield">
+        <div class="hit-line"><span>敲击线</span></div>
+        <div class="lanes" id="lanes">
+          <button class="lane lane-0" data-lane="0" aria-label="第一轨，D 键"><span class="lane-key">D</span></button>
+          <button class="lane lane-1" data-lane="1" aria-label="第二轨，F 键"><span class="lane-key">F</span></button>
+          <button class="lane lane-2" data-lane="2" aria-label="第三轨，J 键"><span class="lane-key">J</span></button>
+          <button class="lane lane-3" data-lane="3" aria-label="第四轨，K 键"><span class="lane-key">K</span></button>
+        </div>
+      </div>
+      <div class="legend"><span><i class="dot perfect"></i> PERFECT · ±70ms</span><span><i class="dot good"></i> GOOD · ±160ms</span><span><i class="dot miss"></i> MISS · 漏拍</span></div>
+    </section>
+    <footer>触屏点按或使用 D / F / J / K · 本机保存每首曲目的最好成绩</footer>
+  </main>
+  <div id="result" class="result-backdrop" hidden><section class="result-card" role="dialog" aria-modal="true" aria-labelledby="result-title"><span class="result-flower">✿</span><p class="eyebrow">曲目完成</p><h2 id="result-title">花园亮起来了</h2><p id="result-copy"></p><div class="result-stats"><span>等级 <b id="grade">—</b></span><span>准确率 <b id="result-accuracy">0%</b></span><span>最高连击 <b id="result-combo">0</b></span></div><button id="again" class="start">再演奏一次</button><button id="close-result" class="quiet">返回曲目</button></section></div>
+  <script type="module" src="./game.js"></script>
+</body>
+</html>
