@@ -1,0 +1,955 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T08:36:48Z",
+  "title": "休闲游戏每日榜单观察",
+  "summary": "本期跟踪固定研究队列中的 60 款游戏：App Store 与 Google Play 按各自公开榜单顺序回查样本，Steam 按该固定样本的实时在线人数排序。 Apple 当前榜单返回 100 条记录，Google Play 返回 100 条记录；Steam 当前在线人数成功读取 20 / 20 款。 当前深度分析覆盖 ios 20/20、google 20/20、steam 20/20 款；每日排名监控独立使用完整 60 款固定队列。 自上一份存档以来，榜单内最大上升来自 Banana，提升 11 位。",
+  "signals": [
+    {
+      "label": "APP STORE",
+      "text": "研究样本中 20 / 20 款出现在当前前 100 名榜单。"
+    },
+    {
+      "label": "GOOGLE PLAY",
+      "text": "研究样本中 20 / 20 款出现在当前前 100 名榜单。"
+    },
+    {
+      "label": "STEAM",
+      "text": "跟踪的 Steam 休闲样本共有 20 款返回在线人数；当前领先为 Bongo Cat（188,516 人）。"
+    },
+    {
+      "label": "CROSS MARKET",
+      "text": "2 个游戏名称在不止一个市场的研究样本中出现。"
+    },
+    {
+      "label": "BIGGEST MOVE",
+      "text": "自上一份存档以来，榜单内最大上升来自 Banana，提升 11 位。"
+    }
+  ],
+  "changelog": [
+    {
+      "id": "google-bus-crowd",
+      "title": "Bus Crowd - Traffic Jam",
+      "market": "google",
+      "text": "Bus Crowd - Traffic Jam 在本市场榜单下降 3 位（#23 → #26）。"
+    },
+    {
+      "id": "google-bus-fever-party",
+      "title": "Bus Fever Party!",
+      "market": "google",
+      "text": "Bus Fever Party! 在本市场榜单下降 2 位（#4 → #6）。"
+    },
+    {
+      "id": "google-candy-crush-saga",
+      "title": "Candy Crush Saga",
+      "market": "google",
+      "text": "Candy Crush Saga 在本市场榜单上升 2 位（#6 → #4）。"
+    },
+    {
+      "id": "google-coin-bounce",
+      "title": "Coin Bounce",
+      "market": "google",
+      "text": "Coin Bounce 在本市场榜单上升 3 位（#45 → #42）。"
+    },
+    {
+      "id": "google-coin-master",
+      "title": "Coin Master - Board Adventure",
+      "market": "google",
+      "text": "Coin Master - Board Adventure 在本市场榜单下降 1 位（#28 → #29）。"
+    },
+    {
+      "id": "google-cozy-repair",
+      "title": "Cozy Repair",
+      "market": "google",
+      "text": "Cozy Repair 在本市场榜单下降 1 位（#2 → #3）。"
+    },
+    {
+      "id": "google-frost-valley",
+      "title": "Frost Valley: Merge & Story",
+      "market": "google",
+      "text": "Frost Valley: Merge & Story 在本市场榜单下降 4 位（#12 → #16）。"
+    },
+    {
+      "id": "google-glow-fashion-idol",
+      "title": "Glow Fashion Idol",
+      "market": "google",
+      "text": "Glow Fashion Idol 在本市场榜单下降 5 位（#19 → #24）。"
+    },
+    {
+      "id": "google-idle-engine",
+      "title": "Idle Engine Simulator: Tycoon",
+      "market": "google",
+      "text": "Idle Engine Simulator: Tycoon 在本市场榜单下降 1 位（#10 → #11）。"
+    },
+    {
+      "id": "google-my-talking-tom-2",
+      "title": "My Talking Tom 2: Pet Game",
+      "market": "google",
+      "text": "My Talking Tom 2: Pet Game 在本市场榜单上升 4 位（#16 → #12）。"
+    },
+    {
+      "id": "google-offline-games",
+      "title": "Offline Games - No Wifi Games",
+      "market": "google",
+      "text": "Offline Games - No Wifi Games 在本市场榜单上升 5 位（#15 → #10）。"
+    },
+    {
+      "id": "google-piano-cat",
+      "title": "Piano Cat: Music Games",
+      "market": "google",
+      "text": "Piano Cat: Music Games 在本市场榜单上升 1 位（#14 → #13）。"
+    },
+    {
+      "id": "google-satisfying-toys",
+      "title": "Satisfying Toys: Calm Games",
+      "market": "google",
+      "text": "Satisfying Toys: Calm Games 在本市场榜单下降 1 位（#13 → #14）。"
+    },
+    {
+      "id": "google-tidy-master",
+      "title": "Tidy Master Puzzle",
+      "market": "google",
+      "text": "Tidy Master Puzzle 在本市场榜单下降 3 位（#24 → #27）。"
+    },
+    {
+      "id": "google-township",
+      "title": "Township",
+      "market": "google",
+      "text": "Township 在本市场榜单上升 1 位（#3 → #2）。"
+    },
+    {
+      "id": "ios-base-demolish",
+      "title": "Base Demolish",
+      "market": "ios",
+      "text": "Base Demolish 在本市场榜单下降 4 位（#7 → #11）。"
+    },
+    {
+      "id": "ios-block-blast",
+      "title": "Block Blast!",
+      "market": "ios",
+      "text": "Block Blast! 在本市场榜单上升 1 位（#16 → #15）。"
+    },
+    {
+      "id": "ios-bus-fever-party",
+      "title": "Bus Fever Party!",
+      "market": "ios",
+      "text": "Bus Fever Party! 在本市场榜单下降 3 位（#15 → #18）。"
+    },
+    {
+      "id": "ios-gossip-harbor",
+      "title": "Gossip Harbor: Merge & Story",
+      "market": "ios",
+      "text": "Gossip Harbor: Merge & Story 在本市场榜单下降 5 位（#36 → #41）。"
+    },
+    {
+      "id": "ios-hole-it-3d",
+      "title": "Hole It 3D",
+      "market": "ios",
+      "text": "Hole It 3D 在本市场榜单下降 2 位（#26 → #28）。"
+    },
+    {
+      "id": "ios-magic-sort",
+      "title": "Magic Sort!",
+      "market": "ios",
+      "text": "Magic Sort! 在本市场榜单上升 1 位（#8 → #7）。"
+    },
+    {
+      "id": "ios-magic-tiles-3",
+      "title": "Magic Tiles 3: Piano Game",
+      "market": "ios",
+      "text": "Magic Tiles 3: Piano Game 在本市场榜单下降 5 位（#20 → #25）。"
+    },
+    {
+      "id": "ios-mahjong-blast",
+      "title": "Mahjong Blast",
+      "market": "ios",
+      "text": "Mahjong Blast 在本市场榜单上升 1 位（#28 → #27）。"
+    },
+    {
+      "id": "ios-meowdoku",
+      "title": "Meowdoku!",
+      "market": "ios",
+      "text": "Meowdoku! 在本市场榜单下降 1 位（#2 → #3）。"
+    },
+    {
+      "id": "ios-paper-io-2",
+      "title": "Paper.io 2",
+      "market": "ios",
+      "text": "Paper.io 2 在本市场榜单下降 4 位（#18 → #22）。"
+    },
+    {
+      "id": "ios-slice-away",
+      "title": "Slice Away! - Physics Puzzle",
+      "market": "ios",
+      "text": "Slice Away! - Physics Puzzle 在本市场榜单下降 4 位（#17 → #21）。"
+    },
+    {
+      "id": "ios-sort-streak",
+      "title": "Sort Streak: Color Puzzle",
+      "market": "ios",
+      "text": "Sort Streak: Color Puzzle 在本市场榜单上升 2 位（#10 → #8）。"
+    },
+    {
+      "id": "ios-tidy-house",
+      "title": "Tidy House: Clean Room Sort",
+      "market": "ios",
+      "text": "Tidy House: Clean Room Sort 在本市场榜单下降 5 位（#5 → #10）。"
+    },
+    {
+      "id": "ios-tidy-room",
+      "title": "Tidy Room!",
+      "market": "ios",
+      "text": "Tidy Room! 在本市场榜单下降 1 位（#1 → #2）。"
+    },
+    {
+      "id": "ios-township",
+      "title": "Township",
+      "market": "ios",
+      "text": "Township 在本市场榜单上升 2 位（#22 → #20）。"
+    },
+    {
+      "id": "ios-vita-mahjong",
+      "title": "Vita Mahjong",
+      "market": "ios",
+      "text": "Vita Mahjong 在本市场榜单下降 1 位（#11 → #12）。"
+    },
+    {
+      "id": "ios-word-tiles",
+      "title": "Word Tiles - Relaxing Puzzle",
+      "market": "ios",
+      "text": "Word Tiles - Relaxing Puzzle 在本市场榜单上升 1 位（#24 → #23）。"
+    },
+    {
+      "id": "steam-balatro",
+      "title": "Balatro",
+      "market": "steam",
+      "text": "Balatro 在本市场榜单下降 2 位（#15 → #17）。"
+    },
+    {
+      "id": "steam-banana",
+      "title": "Banana",
+      "market": "steam",
+      "text": "Banana 在本市场榜单上升 11 位（#19 → #8）。"
+    },
+    {
+      "id": "steam-cell-to-singularity",
+      "title": "Cell to Singularity: Evolution Never Ends",
+      "market": "steam",
+      "text": "Cell to Singularity: Evolution Never Ends 在本市场榜单下降 3 位（#16 → #19）。"
+    },
+    {
+      "id": "steam-cookie-clicker",
+      "title": "Cookie Clicker",
+      "market": "steam",
+      "text": "Cookie Clicker 在本市场榜单下降 1 位（#10 → #11）。"
+    },
+    {
+      "id": "steam-crab-game",
+      "title": "Crab Game",
+      "market": "steam",
+      "text": "Crab Game 在本市场榜单下降 1 位（#2 → #3）。"
+    },
+    {
+      "id": "steam-deskrawl",
+      "title": "Deskrawl: Idle ARPG",
+      "market": "steam",
+      "text": "Deskrawl: Idle ARPG 在本市场榜单下降 1 位（#8 → #9）。"
+    },
+    {
+      "id": "steam-mahjong-soul",
+      "title": "MahjongSoul",
+      "market": "steam",
+      "text": "MahjongSoul 在本市场榜单上升 1 位（#11 → #10）。"
+    },
+    {
+      "id": "steam-revolution-idle",
+      "title": "Revolution Idle",
+      "market": "steam",
+      "text": "Revolution Idle 在本市场榜单下降 3 位（#9 → #12）。"
+    },
+    {
+      "id": "steam-slime-rancher",
+      "title": "Slime Rancher",
+      "market": "steam",
+      "text": "Slime Rancher 在本市场榜单上升 1 位（#17 → #16）。"
+    },
+    {
+      "id": "steam-stardew-valley",
+      "title": "Stardew Valley",
+      "market": "steam",
+      "text": "Stardew Valley 在本市场榜单上升 2 位（#4 → #2）。"
+    },
+    {
+      "id": "steam-tbh-task-bar-hero",
+      "title": "TBH: Task Bar Hero",
+      "market": "steam",
+      "text": "TBH: Task Bar Hero 在本市场榜单下降 1 位（#3 → #4）。"
+    },
+    {
+      "id": "steam-war-of-genesis-idle-loot",
+      "title": "[WoG] War of Genesis: Idle Loot",
+      "market": "steam",
+      "text": "[WoG] War of Genesis: Idle Loot 在本市场榜单下降 3 位（#12 → #15）。"
+    }
+  ],
+  "metrics": {
+    "appleEntries": 100,
+    "googleEntries": 100,
+    "steamPlayersResponded": 20
+  },
+  "coverage": {
+    "cohort": {
+      "ios": 20,
+      "google": 20,
+      "steam": 20
+    },
+    "deepAnalyses": {
+      "ios": 20,
+      "google": 20,
+      "steam": 20
+    }
+  },
+  "sources": [
+    {
+      "label": "Apple App Store Top Free Games RSS",
+      "url": "https://itunes.apple.com/us/rss/topfreeapplications/limit=100/genre=6014/json",
+      "market": "ios"
+    },
+    {
+      "label": "AppBrain Google Play Top Free Casual",
+      "url": "https://www.appbrain.com/stats/google-play-rankings/top_free/casual/us",
+      "market": "google"
+    },
+    {
+      "label": "Steam current player count API",
+      "url": "https://partner.steamgames.com/doc/webapi/ISteamUserStats#GetNumberOfCurrentPlayers",
+      "market": "steam"
+    }
+  ],
+  "methodology": {
+    "ios": "当前 Apple US Top Free Games 排名；回查完整固定研究队列。缺失表示未出现在返回的前 100 条中。",
+    "google": "当前 AppBrain US Top Free Casual 排名；回查完整固定研究队列。",
+    "steam": "Steam 官方 API 当前在线人数；名次仅在本项目固定研究队列内部计算，不代表全站 Casual 榜单名次。"
+  },
+  "rankings": [
+    {
+      "id": "ios-tidy-room",
+      "title": "Tidy Room!",
+      "market": "ios",
+      "sourceRank": 2,
+      "currentRank": 2,
+      "rankMeasure": "appleChartRank",
+      "previousRank": 1,
+      "movement": -1
+    },
+    {
+      "id": "ios-meowdoku",
+      "title": "Meowdoku!",
+      "market": "ios",
+      "sourceRank": 3,
+      "currentRank": 3,
+      "rankMeasure": "appleChartRank",
+      "previousRank": 2,
+      "movement": -1
+    },
+    {
+      "id": "ios-tidy-house",
+      "title": "Tidy House: Clean Room Sort",
+      "market": "ios",
+      "sourceRank": 5,
+      "currentRank": 10,
+      "rankMeasure": "appleChartRank",
+      "previousRank": 5,
+      "movement": -5
+    },
+    {
+      "id": "ios-sort-streak",
+      "title": "Sort Streak: Color Puzzle",
+      "market": "ios",
+      "sourceRank": 7,
+      "currentRank": 8,
+      "rankMeasure": "appleChartRank",
+      "previousRank": 10,
+      "movement": 2
+    },
+    {
+      "id": "ios-block-out",
+      "title": "Block Out! - Color Sort Puzzle",
+      "market": "ios",
+      "sourceRank": 8,
+      "currentRank": 14,
+      "rankMeasure": "appleChartRank",
+      "previousRank": 14,
+      "movement": 0
+    },
+    {
+      "id": "ios-sled-surfers",
+      "title": "Sled Surfers",
+      "market": "ios",
+      "sourceRank": 9,
+      "currentRank": 13,
+      "rankMeasure": "appleChartRank",
+      "previousRank": 13,
+      "movement": 0
+    },
+    {
+      "id": "ios-magic-sort",
+      "title": "Magic Sort!",
+      "market": "ios",
+      "sourceRank": 10,
+      "currentRank": 7,
+      "rankMeasure": "appleChartRank",
+      "previousRank": 8,
+      "movement": 1
+    },
+    {
+      "id": "ios-bus-fever-party",
+      "title": "Bus Fever Party!",
+      "market": "ios",
+      "sourceRank": 11,
+      "currentRank": 18,
+      "rankMeasure": "appleChartRank",
+      "previousRank": 15,
+      "movement": -3
+    },
+    {
+      "id": "ios-vita-mahjong",
+      "title": "Vita Mahjong",
+      "market": "ios",
+      "sourceRank": 12,
+      "currentRank": 12,
+      "rankMeasure": "appleChartRank",
+      "previousRank": 11,
+      "movement": -1
+    },
+    {
+      "id": "ios-township",
+      "title": "Township",
+      "market": "ios",
+      "sourceRank": 13,
+      "currentRank": 20,
+      "rankMeasure": "appleChartRank",
+      "previousRank": 22,
+      "movement": 2
+    },
+    {
+      "id": "ios-word-tiles",
+      "title": "Word Tiles - Relaxing Puzzle",
+      "market": "ios",
+      "sourceRank": 14,
+      "currentRank": 23,
+      "rankMeasure": "appleChartRank",
+      "previousRank": 24,
+      "movement": 1
+    },
+    {
+      "id": "ios-block-blast",
+      "title": "Block Blast!",
+      "market": "ios",
+      "sourceRank": 15,
+      "currentRank": 15,
+      "rankMeasure": "appleChartRank",
+      "previousRank": 16,
+      "movement": 1
+    },
+    {
+      "id": "ios-paper-io-2",
+      "title": "Paper.io 2",
+      "market": "ios",
+      "sourceRank": 16,
+      "currentRank": 22,
+      "rankMeasure": "appleChartRank",
+      "previousRank": 18,
+      "movement": -4
+    },
+    {
+      "id": "ios-police-chief",
+      "title": "Police Chief",
+      "market": "ios",
+      "sourceRank": 17,
+      "currentRank": 31,
+      "rankMeasure": "appleChartRank",
+      "previousRank": 31,
+      "movement": 0
+    },
+    {
+      "id": "ios-slice-away",
+      "title": "Slice Away! - Physics Puzzle",
+      "market": "ios",
+      "sourceRank": 18,
+      "currentRank": 21,
+      "rankMeasure": "appleChartRank",
+      "previousRank": 17,
+      "movement": -4
+    },
+    {
+      "id": "ios-magic-tiles-3",
+      "title": "Magic Tiles 3: Piano Game",
+      "market": "ios",
+      "sourceRank": 20,
+      "currentRank": 25,
+      "rankMeasure": "appleChartRank",
+      "previousRank": 20,
+      "movement": -5
+    },
+    {
+      "id": "ios-gossip-harbor",
+      "title": "Gossip Harbor: Merge & Story",
+      "market": "ios",
+      "sourceRank": 21,
+      "currentRank": 41,
+      "rankMeasure": "appleChartRank",
+      "previousRank": 36,
+      "movement": -5
+    },
+    {
+      "id": "ios-hole-it-3d",
+      "title": "Hole It 3D",
+      "market": "ios",
+      "sourceRank": 22,
+      "currentRank": 28,
+      "rankMeasure": "appleChartRank",
+      "previousRank": 26,
+      "movement": -2
+    },
+    {
+      "id": "ios-base-demolish",
+      "title": "Base Demolish",
+      "market": "ios",
+      "sourceRank": 24,
+      "currentRank": 11,
+      "rankMeasure": "appleChartRank",
+      "previousRank": 7,
+      "movement": -4
+    },
+    {
+      "id": "ios-mahjong-blast",
+      "title": "Mahjong Blast",
+      "market": "ios",
+      "sourceRank": 25,
+      "currentRank": 27,
+      "rankMeasure": "appleChartRank",
+      "previousRank": 28,
+      "movement": 1
+    },
+    {
+      "id": "google-royal-smash",
+      "title": "Royal Smash! - Physics Puzzle",
+      "market": "google",
+      "sourceRank": 1,
+      "currentRank": 1,
+      "rankMeasure": "googleChartRank",
+      "previousRank": 1,
+      "movement": 0
+    },
+    {
+      "id": "google-township",
+      "title": "Township",
+      "market": "google",
+      "sourceRank": 2,
+      "currentRank": 2,
+      "rankMeasure": "googleChartRank",
+      "previousRank": 3,
+      "movement": 1
+    },
+    {
+      "id": "google-cozy-repair",
+      "title": "Cozy Repair",
+      "market": "google",
+      "sourceRank": 3,
+      "currentRank": 3,
+      "rankMeasure": "googleChartRank",
+      "previousRank": 2,
+      "movement": -1
+    },
+    {
+      "id": "google-bus-fever-party",
+      "title": "Bus Fever Party!",
+      "market": "google",
+      "sourceRank": 4,
+      "currentRank": 6,
+      "rankMeasure": "googleChartRank",
+      "previousRank": 4,
+      "movement": -2
+    },
+    {
+      "id": "google-angry-smash",
+      "title": "Angry Smash",
+      "market": "google",
+      "sourceRank": 5,
+      "currentRank": 8,
+      "rankMeasure": "googleChartRank",
+      "previousRank": 8,
+      "movement": 0
+    },
+    {
+      "id": "google-fast-cash-farkle",
+      "title": "Fast Cash Farkle",
+      "market": "google",
+      "sourceRank": 6,
+      "currentRank": 9,
+      "rankMeasure": "googleChartRank",
+      "previousRank": 9,
+      "movement": 0
+    },
+    {
+      "id": "google-candy-crush-saga",
+      "title": "Candy Crush Saga",
+      "market": "google",
+      "sourceRank": 7,
+      "currentRank": 4,
+      "rankMeasure": "googleChartRank",
+      "previousRank": 6,
+      "movement": 2
+    },
+    {
+      "id": "google-rhythm-tiles",
+      "title": "Rhythm Tiles: Pop Songs",
+      "market": "google",
+      "sourceRank": 8,
+      "currentRank": 5,
+      "rankMeasure": "googleChartRank",
+      "previousRank": 5,
+      "movement": 0
+    },
+    {
+      "id": "google-hole-io",
+      "title": "Hole.io - Original Hole Game",
+      "market": "google",
+      "sourceRank": 9,
+      "currentRank": 7,
+      "rankMeasure": "googleChartRank",
+      "previousRank": 7,
+      "movement": 0
+    },
+    {
+      "id": "google-idle-engine",
+      "title": "Idle Engine Simulator: Tycoon",
+      "market": "google",
+      "sourceRank": 10,
+      "currentRank": 11,
+      "rankMeasure": "googleChartRank",
+      "previousRank": 10,
+      "movement": -1
+    },
+    {
+      "id": "google-frost-valley",
+      "title": "Frost Valley: Merge & Story",
+      "market": "google",
+      "sourceRank": 11,
+      "currentRank": 16,
+      "rankMeasure": "googleChartRank",
+      "previousRank": 12,
+      "movement": -4
+    },
+    {
+      "id": "google-bus-crowd",
+      "title": "Bus Crowd - Traffic Jam",
+      "market": "google",
+      "sourceRank": 12,
+      "currentRank": 26,
+      "rankMeasure": "googleChartRank",
+      "previousRank": 23,
+      "movement": -3
+    },
+    {
+      "id": "google-coin-master",
+      "title": "Coin Master - Board Adventure",
+      "market": "google",
+      "sourceRank": 13,
+      "currentRank": 29,
+      "rankMeasure": "googleChartRank",
+      "previousRank": 28,
+      "movement": -1
+    },
+    {
+      "id": "google-satisfying-toys",
+      "title": "Satisfying Toys: Calm Games",
+      "market": "google",
+      "sourceRank": 14,
+      "currentRank": 14,
+      "rankMeasure": "googleChartRank",
+      "previousRank": 13,
+      "movement": -1
+    },
+    {
+      "id": "google-coin-bounce",
+      "title": "Coin Bounce",
+      "market": "google",
+      "sourceRank": 15,
+      "currentRank": 42,
+      "rankMeasure": "googleChartRank",
+      "previousRank": 45,
+      "movement": 3
+    },
+    {
+      "id": "google-offline-games",
+      "title": "Offline Games - No Wifi Games",
+      "market": "google",
+      "sourceRank": 16,
+      "currentRank": 10,
+      "rankMeasure": "googleChartRank",
+      "previousRank": 15,
+      "movement": 5
+    },
+    {
+      "id": "google-glow-fashion-idol",
+      "title": "Glow Fashion Idol",
+      "market": "google",
+      "sourceRank": 17,
+      "currentRank": 24,
+      "rankMeasure": "googleChartRank",
+      "previousRank": 19,
+      "movement": -5
+    },
+    {
+      "id": "google-tidy-master",
+      "title": "Tidy Master Puzzle",
+      "market": "google",
+      "sourceRank": 18,
+      "currentRank": 27,
+      "rankMeasure": "googleChartRank",
+      "previousRank": 24,
+      "movement": -3
+    },
+    {
+      "id": "google-my-talking-tom-2",
+      "title": "My Talking Tom 2: Pet Game",
+      "market": "google",
+      "sourceRank": 19,
+      "currentRank": 12,
+      "rankMeasure": "googleChartRank",
+      "previousRank": 16,
+      "movement": 4
+    },
+    {
+      "id": "google-piano-cat",
+      "title": "Piano Cat: Music Games",
+      "market": "google",
+      "sourceRank": 20,
+      "currentRank": 13,
+      "rankMeasure": "googleChartRank",
+      "previousRank": 14,
+      "movement": 1
+    },
+    {
+      "id": "steam-bongo-cat",
+      "title": "Bongo Cat",
+      "market": "steam",
+      "sourceRank": 1,
+      "currentRank": 1,
+      "rankMeasure": "cohortRank",
+      "currentPlayers": 188516,
+      "previousRank": 1,
+      "movement": 0
+    },
+    {
+      "id": "steam-tbh-task-bar-hero",
+      "title": "TBH: Task Bar Hero",
+      "market": "steam",
+      "sourceRank": 3,
+      "currentRank": 4,
+      "rankMeasure": "cohortRank",
+      "currentPlayers": 60145,
+      "previousRank": 3,
+      "movement": -1
+    },
+    {
+      "id": "steam-stardew-valley",
+      "title": "Stardew Valley",
+      "market": "steam",
+      "sourceRank": 6,
+      "currentRank": 2,
+      "rankMeasure": "cohortRank",
+      "currentPlayers": 78917,
+      "previousRank": 4,
+      "movement": 2
+    },
+    {
+      "id": "steam-crab-game",
+      "title": "Crab Game",
+      "market": "steam",
+      "sourceRank": 7,
+      "currentRank": 3,
+      "rankMeasure": "cohortRank",
+      "currentPlayers": 76773,
+      "previousRank": 2,
+      "movement": -1
+    },
+    {
+      "id": "steam-geometry-dash",
+      "title": "Geometry Dash",
+      "market": "steam",
+      "sourceRank": 8,
+      "currentRank": 5,
+      "rankMeasure": "cohortRank",
+      "currentPlayers": 26849,
+      "previousRank": 5,
+      "movement": 0
+    },
+    {
+      "id": "steam-melvor-idle-2",
+      "title": "Melvor Idle 2: A RuneScape Adventure",
+      "market": "steam",
+      "sourceRank": 10,
+      "currentRank": 6,
+      "rankMeasure": "cohortRank",
+      "currentPlayers": 19937,
+      "previousRank": 6,
+      "movement": 0
+    },
+    {
+      "id": "steam-dressmaker",
+      "title": "Dressmaker",
+      "market": "steam",
+      "sourceRank": 15,
+      "currentRank": 13,
+      "rankMeasure": "cohortRank",
+      "currentPlayers": 8022,
+      "previousRank": 13,
+      "movement": 0
+    },
+    {
+      "id": "steam-deskrawl",
+      "title": "Deskrawl: Idle ARPG",
+      "market": "steam",
+      "sourceRank": 20,
+      "currentRank": 9,
+      "rankMeasure": "cohortRank",
+      "currentPlayers": 9280,
+      "previousRank": 8,
+      "movement": -1
+    },
+    {
+      "id": "steam-bloons-td-6",
+      "title": "Bloons TD 6",
+      "market": "steam",
+      "sourceRank": 23,
+      "currentRank": 14,
+      "rankMeasure": "cohortRank",
+      "currentPlayers": 6966,
+      "previousRank": 14,
+      "movement": 0
+    },
+    {
+      "id": "steam-dub-night-live",
+      "title": "Dub Night Live",
+      "market": "steam",
+      "sourceRank": 25,
+      "currentRank": 7,
+      "rankMeasure": "cohortRank",
+      "currentPlayers": 14921,
+      "previousRank": 7,
+      "movement": 0
+    },
+    {
+      "id": "steam-cookie-clicker",
+      "title": "Cookie Clicker",
+      "market": "steam",
+      "sourceRank": 26,
+      "currentRank": 11,
+      "rankMeasure": "cohortRank",
+      "currentPlayers": 8144,
+      "previousRank": 10,
+      "movement": -1
+    },
+    {
+      "id": "steam-revolution-idle",
+      "title": "Revolution Idle",
+      "market": "steam",
+      "sourceRank": 29,
+      "currentRank": 12,
+      "rankMeasure": "cohortRank",
+      "currentPlayers": 8105,
+      "previousRank": 9,
+      "movement": -3
+    },
+    {
+      "id": "steam-abyssal-lapidary",
+      "title": "Abyssal Lapidary",
+      "market": "steam",
+      "sourceRank": 30,
+      "currentRank": 18,
+      "rankMeasure": "cohortRank",
+      "currentPlayers": 5432,
+      "previousRank": 18,
+      "movement": 0
+    },
+    {
+      "id": "steam-balatro",
+      "title": "Balatro",
+      "market": "steam",
+      "sourceRank": 31,
+      "currentRank": 17,
+      "rankMeasure": "cohortRank",
+      "currentPlayers": 6241,
+      "previousRank": 15,
+      "movement": -2
+    },
+    {
+      "id": "steam-war-of-genesis-idle-loot",
+      "title": "[WoG] War of Genesis: Idle Loot",
+      "market": "steam",
+      "sourceRank": 33,
+      "currentRank": 15,
+      "rankMeasure": "cohortRank",
+      "currentPlayers": 6616,
+      "previousRank": 12,
+      "movement": -3
+    },
+    {
+      "id": "steam-among-us",
+      "title": "Among Us",
+      "market": "steam",
+      "sourceRank": 41,
+      "currentRank": 20,
+      "rankMeasure": "cohortRank",
+      "currentPlayers": 2904,
+      "previousRank": 20,
+      "movement": 0
+    },
+    {
+      "id": "steam-banana",
+      "title": "Banana",
+      "market": "steam",
+      "sourceRank": 46,
+      "currentRank": 8,
+      "rankMeasure": "cohortRank",
+      "currentPlayers": 10727,
+      "previousRank": 19,
+      "movement": 11
+    },
+    {
+      "id": "steam-slime-rancher",
+      "title": "Slime Rancher",
+      "market": "steam",
+      "sourceRank": 49,
+      "currentRank": 16,
+      "rankMeasure": "cohortRank",
+      "currentPlayers": 6272,
+      "previousRank": 17,
+      "movement": 1
+    },
+    {
+      "id": "steam-cell-to-singularity",
+      "title": "Cell to Singularity: Evolution Never Ends",
+      "market": "steam",
+      "sourceRank": 51,
+      "currentRank": 19,
+      "rankMeasure": "cohortRank",
+      "currentPlayers": 5199,
+      "previousRank": 16,
+      "movement": -3
+    },
+    {
+      "id": "steam-mahjong-soul",
+      "title": "MahjongSoul",
+      "market": "steam",
+      "sourceRank": 53,
+      "currentRank": 10,
+      "rankMeasure": "cohortRank",
+      "currentPlayers": 8893,
+      "previousRank": 11,
+      "movement": 1
+    }
+  ]
+}
